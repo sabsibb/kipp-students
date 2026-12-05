@@ -1,8 +1,8 @@
 ---
 title: "Target–Attention Challenge"
 week: 6
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "20"
 assessor_score: "—"
 description: "Target map, attention pitch, response, dan state assessment."
 categories: [TAIDA, Attention]
@@ -22,4 +22,120 @@ Memilih target person yang tepat dan membuat issue diakui relevan melalui eviden
 [Buka contoh fiktif Minggu 6](../examples/week-06.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** 5 Desember 2026. Dua kali role-play lewat chat WhatsApp (teks): putaran pertama dengan pitch awal, lalu replay dengan pitch yang sudah diperbaiki. Pada tiap putaran saya mengirim tiga pitch, dan teman membalas sesuai peran masing-masing.
+
+**Persons dan relationship:** Seorang teman (N.) yang memerankan tiga pihak: teman sekelas (pengguna), dosen pengampu (pelaksana), dan ketua prodi atau wakil dekan (pengambil keputusan). Target nyata belum didekati. Role-play ini latihan sebelum pitch ke orang yang sebenarnya.
+
+**Objective dan initial state:** Objective: membuat target mengakui bahwa kebiasaan mengecek HP saat kelas relevan bagi kelasnya, lalu bersedia memeriksa data lebih lanjut atau membahas panduan penggunaan HP untuk aktivitas akademik. Saya tidak meminta pelarangan HP maupun persetujuan kebijakan pada percakapan pertama. State awal: unaware terhadap topik, karena teman hanya diberi tahu bahwa ini latihan pitch dan belum tahu isinya sebelum membaca pitch.
+
+## Evidence
+
+::: {.evidence-block}
+**Masalah kampus yang dipilih.** Dalam survei kami terhadap 30 mahasiswa ITB (angkatan 2025 dan 2026), 23 responden (76,7%) mengaku sering atau sangat sering mengecek HP saat kelas, dan 21 responden (70%) setuju bahwa hal itu membuat konsentrasi lebih sulit. Sampel kecil dan non-acak, sehingga tidak mewakili seluruh mahasiswa ITB.
+
+**Sumber data.** Survei Group 3 (2026), *Student Smartphone Use in Class Survey* (Google Sheets, tautan ada di daftar referensi essay), dan essay kelompok "Why Can't We Stop Checking Our Phones in Class?". Data survei adalah kerja kelompok. Penyusunan pitch dan pelaksanaan role-play adalah kontribusi saya.
+
+**Target map.**
+
+| Person | Relevance | Authority | Current state |
+|---|---|---|---|
+| Mahasiswa ITB, teman satu kelas | Pengguna langsung; mengalami sendiri gangguan fokus saat kelas | Dapat mengubah kebiasaan sendiri (notifikasi, penempatan HP) | Unaware (dalam role-play, belum tahu topik sebelum pitch) |
+| Dosen pengampu kelas | Menjalankan kelas dan menentukan ekspektasi penggunaan HP | Dapat menetapkan panduan penggunaan HP di kelasnya | Unaware (dalam role-play) |
+| Ketua prodi / wakil dekan akademik | Bertanggung jawab atas kebijakan pembelajaran | Dapat menetapkan panduan lintas kelas | Unaware (dalam role-play) |
+
+Target utama: dosen pengampu kelas. Alasan: dosen mengalami langsung dinamika kelas dan berwenang atas aturan di kelasnya, sehingga dapat memvalidasi apakah pola dalam survei juga terlihat di kelas yang nyata. Pitch kepada pengambil keputusan terlalu dini karena data masih berasal dari 30 responden. Pitch kepada teman sekelas relevan, tetapi mereka tidak punya wewenang mengubah ekspektasi kelas.
+
+**Attention pitch versi 1 (maks. 45 kata).**
+
+1. Pengguna, Versi Masalah (32 kata):
+   "Dalam survei kami, 18 dari 30 mahasiswa ITB (60%) mengaku pernah melewatkan penjelasan kelas karena mengecek HP, dan 15 (50%) butuh waktu untuk kembali fokus. Apakah ini juga kamu rasakan saat kuliah?"
+2. Pelaksana, Versi Peluang (37 kata):
+   "Dalam survei kami, hanya 6 dari 30 mahasiswa ITB (20%) memilih aturan HP yang lebih ketat, sedangkan 14 (46,7%) mengecek HP untuk keperluan akademik. Mungkin kelas bisa menentukan kapan HP dipakai belajar. Apakah Bapak/Ibu bersedia menelusurinya bersama?"
+3. Pengambil keputusan, Versi Masalah (36 kata):
+   "Dalam survei kami, 18 dari 30 mahasiswa ITB (60%) mengaku melewatkan informasi kelas karena mengecek HP. Penelitian Glass dan Kang (2019) menemukan perhatian terbagi menurunkan retensi jangka panjang. Apakah ini layak dipertimbangkan dalam panduan pembelajaran prodi?"
+
+**Attention pitch versi 2, setelah revisi (maks. 45 kata).**
+
+1. Pengguna, Versi Masalah (33 kata):
+   "Pernah niatnya cuma cek notifikasi sebentar, tapi penjelasan dosen keburu lewat? Di survei kami, 18 dari 30 mahasiswa ITB (60%) mengalaminya, dan 15 (50%) butuh waktu untuk kembali fokus. Kamu juga pernah begitu?"
+2. Pelaksana, Versi Peluang (37 kata):
+   "Di survei kami, hanya 6 dari 30 mahasiswa ITB (20%) memilih aturan HP lebih ketat, dan 14 (46,7%) memakai HP untuk keperluan akademik. Bolehkah kami melihat dulu kondisi kelas Bapak/Ibu untuk menimbang kesepakatan kapan HP dipakai belajar?"
+3. Pengambil keputusan, Versi Masalah (36 kata):
+   "Survei awal kami (30 mahasiswa ITB, masih terbatas) menemukan 18 (60%) melewatkan informasi kelas karena mengecek HP. Glass dan Kang (2019) menemukan perhatian terbagi menurunkan retensi jangka panjang. Layakkah uji coba panduan di beberapa kelas dipertimbangkan?"
+
+**Response dan state sesudah pitch: putaran 1 (pitch versi 1).**
+
+| | Teman sekelas | Dosen pengampu | Ketua prodi / wakil dekan |
+|---|---|---|---|
+| Respons verbal | Mengaku pernah mengalami: awalnya hanya cek notifikasi sebentar, lalu keterusan dan ada penjelasan dosen yang terlewat. Menyebut masalahnya "relate banget" dan 60% itu "lumayan banyak". | Bilang idenya cukup menarik dan HP tidak selalu berdampak buruk karena kadang dibutuhkan untuk akademik. Menentukan waktu penggunaan dinilai lebih fleksibel daripada melarang. Bersedia menelusuri lebih lanjut, tetapi perlu melihat data dan kondisi kelas secara lebih menyeluruh. | Bilang isu ini relevan karena berkaitan dengan efektivitas pembelajaran, dan menghargai adanya survei dan penelitian. Namun untuk dijadikan bahan panduan prodi, data masih perlu diperluas: survei 30 mahasiswa baru gambaran awal dan belum tentu mewakili seluruh mahasiswa ITB. |
+| Respons nonverbal | Tidak teramati (percakapan teks) | Tidak teramati (percakapan teks) | Tidak teramati (percakapan teks) |
+| State sebelum pitch | Unaware | Unaware | Unaware |
+| State sesudah pitch | Problem aware dan interest: mengenali pengalaman sendiri | Attention menuju interest: bersedia menelusuri, bersyarat melihat data dan kondisi kelas | Attention dengan reservation: isu diakui relevan, tetapi evidence dinilai belum cukup untuk kebijakan |
+
+Masukan keseluruhan dari teman pada putaran 1: bagian yang paling mudah dipahami adalah contoh dari data survei, terutama 18 dari 30 mahasiswa yang melewatkan penjelasan kelas, karena angkanya konkret. Ia sedikit ragu pada jumlah responden yang kecil dan hubungan penelitian Glass dan Kang dengan kondisi mahasiswa ITB yang belum dijelaskan. Ia juga menilai pendekatan yang berbeda untuk tiap orang sudah tepat.
+
+**Replay setelah revisi: putaran 2 (pitch versi 2).**
+
+| | Teman sekelas | Dosen pengampu | Ketua prodi / wakil dekan |
+|---|---|---|---|
+| Respons verbal | Mengaku pernah banget mengalaminya (cek notifikasi sebentar, lalu keterusan buka sosmed dan dosen sudah pindah materi). Menilai opening-nya "relate banget" dan angka survei menunjukkan banyak yang mengalami hal serupa. | Bilang usulannya cukup menarik dan setuju kondisi kelas dilihat dulu sebelum menentukan aturan, karena HP tidak selalu mengganggu dan kadang dibutuhkan untuk belajar. Dengan melihat kondisi kelas, solusi bisa lebih sesuai dan tidak terlalu membatasi mahasiswa. | Bilang isu ini layak dipertimbangkan karena berkaitan dengan efektivitas pembelajaran, dan data survei serta penelitian bisa jadi dasar awal. Karena responden masih terbatas, perlu pengumpulan data lebih lanjut sebelum panduan untuk banyak kelas. Uji coba di beberapa kelas dinilai langkah awal yang realistis. |
+| Respons nonverbal | Tidak teramati (percakapan teks) | Tidak teramati (percakapan teks) | Tidak teramati (percakapan teks) |
+| State sesudah pitch | Problem aware dan interest (sama seperti putaran 1, dengan opening yang lebih kuat) | Interest: setuju melihat kondisi kelas dulu, tanpa syarat tambahan seperti pada putaran 1 | Interest bersyarat: setuju uji coba di beberapa kelas, dengan syarat data diperluas |
+
+Masukan keseluruhan dari teman pada replay: ketiga pitch cukup mudah dipahami. Pitch 1 paling cepat ditangkap karena contoh niat "cek notifikasi sebentar" terasa relatable. Pitch 2 disukai karena tidak langsung mengusulkan larangan HP dan mau melihat kondisi kelas dulu, sehingga pendekatannya lebih terbuka. Pitch 3 cukup meyakinkan karena ada penelitian pendukung dan usulan uji coba. Ia masih sedikit ragu pada jumlah responden yang baru 30 mahasiswa, dan menilai data dari lebih banyak mahasiswa akan memperkuat.
+
+**Adaptation.** Dari putaran 1 saya mengubah tiga hal: (1) opening pitch 1 diganti dengan situasi yang akrab di kelas sebelum angka survei; (2) pitch 2 tidak lagi langsung menawarkan kesepakatan, tetapi meminta izin melihat kondisi kelas dulu; (3) pitch 3 menyebut batas sampel secara eksplisit dan mengusulkan uji coba di beberapa kelas, bukan langsung kebijakan prodi. Saya belum menjawab masukan tentang kaitan penelitian Glass dan Kang dengan mahasiswa ITB, dan pitch 3 masih menyebutnya tanpa penjelasan.
+
+**Lampiran.** Tangkapan layar percakapan WhatsApp:
+![Chat WhatsApp putaran 1 dengan pitch versi 1](bukti1.jpeg){width=80%}
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Target dipilih berdasarkan relevance dan authority, bukan karena paling mudah dihubungi. Keterbatasannya, ketiga peran dimainkan oleh satu teman yang bukan dosen atau pengambil keputusan sungguhan, sehingga responsnya belum tentu mewakili sikap mereka yang sebenarnya. |
+| Objective & state | Objective awal: target mengakui relevansi dan mau memeriksa data lebih lanjut. Pada putaran 1 state bergerak dari unaware ke attention atau interest, dan objective tercapai penuh hanya pada pitch 2. Setelah revisi, ketiga pihak berada di interest: teman sekelas mengenali pengalamannya, "dosen" setuju melihat kondisi kelas dulu, dan "kaprodi" setuju uji coba kecil asal data diperluas. Perubahan paling jelas ada pada pitch 3, dari attention dengan reservation menjadi interest bersyarat. |
+| Repertoire & language | Ketiga pitch memakai urutan observasi, dampak atau kemungkinan, lalu pertanyaan periksa, dan masing-masing di bawah 45 kata. Setiap pitch menyebut ukuran sampel (N = 30) agar tidak menggeneralisasi. Fokusnya disesuaikan: waktu dan fokus belajar untuk pengguna, kejelasan aturan di kelas untuk dosen, dan dampak jangka panjang serta batas data untuk pengambil keputusan. Setelah revisi, pitch 1 dibuka dengan situasi yang akrab bagi mahasiswa dan pitch 3 menyatakan batas survei di dalam pitch, dua hal yang dikomentari teman. Kelemahan yang tersisa: rujukan Glass dan Kang disebut tanpa dijelaskan kaitannya dengan mahasiswa ITB. |
+| Response & adaptation | Respons bersifat verbal saja. Respons cenderung positif dan mengikuti bahasa pitch, kemungkinan karena teman bersikap sopan, sehingga target nyata bisa lebih skeptis. Meski begitu, "dosen" dan "kaprodi" tetap menetapkan syarat (kondisi kelas, perluasan data), dan syarat itu memberi arah perbaikan. Saya mengubah pitch berdasarkan masukan putaran 1 dan menguji ulang, dan respons setelah perubahan lebih terarah (state pitch 3 naik, syarat pitch 2 berkurang). Satu masukan belum dijawab, yaitu kaitan Glass dan Kang dengan mahasiswa ITB. |
+| Agreement/action | Pada replay, "dosen" setuju kondisi kelas dilihat dulu sebelum menentukan aturan, dan "kaprodi" menilai uji coba di beberapa kelas langkah awal yang realistis dengan syarat data diperluas. Keduanya kesepakatan awal, belum ada jadwal, kelas, atau penanggung jawab. |
+| Relationship outcome | Percakapan berjalan santai dan teman bersedia membantu dua kali serta memberi masukan yang jujur, termasuk soal keterbatasan sampel. Tidak ada ketegangan atau penolakan. Relasi tetap baik, tetapi belum menguji relasi dengan target sungguhan. |
+
+## Penggunaan AI
+
+- Alat dan peran AI: Claude, dipakai untuk berdiskusi ide, menyusun dan memperbaiki kalimat pitch dari data survei.
+- Prompt atau instruksi penting: meminta AI berdiskusi isi template dengan merujuk lembar kerja namun tidak mengarang data.
+- Bagian output yang digunakan, diubah, atau ditolak: draf pitch versi 1 dan versi 2 saya pakai untuk role-play.
+- Pemeriksaan accuracy, privacy, dan authority: semua angka dalam pitch dicocokkan ulang (23/30, 21/30, 18/30, 15/30, 14/30, 6/30). Pitch tidak memuat nama atau data pribadi responden maupun target. 
+- Yang tetap saya pelajari sebagai manusia: menyesuaikan pitch dengan peran dan wewenang target, menyatakan batas data (N = 30) di dalam pitch, dan membaca respons target untuk memperbaiki pitch.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Putaran 1: sebagai teman sekelas, masalahnya relate dan angka 60% terasa besar; sebagai dosen, idenya menarik dan lebih fleksibel daripada melarang, tetapi perlu data dan kondisi kelas; sebagai kaprodi, isu relevan tetapi sampel 30 mahasiswa belum cukup mewakili ITB; secara keseluruhan contoh data survei paling mudah dipahami, dan teman ragu pada jumlah responden serta meminta penjelasan kaitan Glass dan Kang dengan mahasiswa ITB. Replay: ketiga pitch mudah dipahami, opening situasi sehari-hari paling cepat ditangkap, pendekatan yang mau melihat kondisi kelas dulu terasa terbuka, dan uji coba terasa meyakinkan. Keraguan yang tersisa hanya jumlah responden.
+
+**Adaptation/replay:** Dijelaskan di bagian Evidence. Setelah perubahan, respons target lebih terarah dan syarat berkurang pada pitch 2. Replay hanya dilakukan satu kali.
+
+**Next practice:** Setiap menyebut hasil penelitian dalam pitch, langsung menjelaskan dalam satu kalimat kaitannya dengan kondisi mahasiswa ITB, lalu mencoba pitch yang sama ke target nyata (dosen pengampu).
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Target dipilih dengan alasan relevance dan authority; keterbatasan role-play dinyatakan |
+| Objective & State | 4 | Objective dan state sebelum serta sesudah pitch dinilai per putaran, termasuk perubahan setelah revisi |
+| Repertoire, Language & AI | 4 | Pitch ringkas dengan evidence dan batas sampel; penggunaan AI dijelaskan |
+| Response & Adaptation | 4 | Pitch direvisi dari respons dan diuji ulang; nonverbal tidak teramati dan satu masukan belum dijawab |
+| Agreement, Action & Relationship | 4 | Kesepakatan awal pada replay (lihat kondisi kelas, uji coba kecil) tetapi belum ada tindakan terjadwal; relasi tetap baik |
+
+**Total:** 20 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20
+**Evidence yang mendukung:** —
+**Prioritas perbaikan:** —
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
