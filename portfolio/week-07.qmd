@@ -1,8 +1,8 @@
 ---
 title: "Problem–Solution Interest Pitch"
 week: 7
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "20"
 assessor_score: "—"
 description: "Problem–solution fit dan signal Interest."
 categories: [TAIDA, Interest]
@@ -22,4 +22,127 @@ Menghubungkan solution mechanism dengan problem, benefit, dan value yang relevan
 [Buka contoh fiktif Minggu 7](../examples/week-07.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** 5 Desember 2026. Role-play lewat chat WhatsApp (teks): saya mengirim pitch tertulis beserta empat pertanyaan, dan teman membalas dari sudut pandang dosen pengampu.
+
+**Persons dan relationship:** Seorang teman (N., orang yang sama dengan Minggu 6) yang memerankan dosen pengampu, dengan skenario bahwa ia sudah pernah mendengar tentang survei HP di kelas. Target nyata belum didekati.
+
+**Objective dan initial state:** Objective: membuat target melihat bahwa kesepakatan kelas tentang penggunaan HP adalah solusi yang menempel pada masalah HP di kelas, dan bersedia mencoba uji coba kecil. State awal: problem aware, karena dalam skenario target sudah mendengar tentang survei HP di kelas. Ini melanjutkan hasil Minggu 6, saat "dosen" dalam role-play sudah berada di interest bersyarat.
+
+## Evidence
+
+::: {.evidence-block}
+**Attention evidence.** Lihat [Target–Attention Challenge, Minggu 6](week-06.qmd). Pada role-play di sana, pitch tentang HP di kelas menghasilkan interest: "dosen" setuju kondisi kelas dilihat dulu sebelum menentukan aturan, dan "ketua prodi" menilai uji coba di beberapa kelas sebagai langkah awal yang realistis dengan syarat data diperluas.
+
+**Problem statement.** Mahasiswa ITB mengalami kebiasaan mengecek HP yang sering saat kelas berlangsung (23 dari 30 responden, 76,7%, mengaku sering atau sangat sering) ketika ada notifikasi atau penjelasan yang kurang menarik, sehingga sebagian melewatkan penjelasan (18 responden, 60%) dan butuh waktu untuk kembali fokus (15 responden, 50%). Mereka membutuhkan cara memakai HP secara terarah untuk keperluan akademik tanpa terdistraksi, dengan mempertimbangkan bahwa 14 responden (46,7%) juga memakai HP untuk keperluan akademik dan data survei baru berasal dari 30 responden. Sumber: survei Group 3 (2026) dan essay kelompok.
+
+**Problem–solution link dan detoks fitur.** Solusi yang ditawarkan: kesepakatan kelas tentang kapan HP boleh dipakai untuk aktivitas akademik dan kapan dipakai untuk fokus menyimak, dengan uji coba kecil di kelas sebelum diterapkan lebih luas.
+
+| No | Fitur | Manfaat langsung | Nilai relasional | Bukti | Keputusan |
+|:--:|:---|:---|:---|:---|:---|
+| 1 | Kesepakatan kelas: waktu HP untuk fokus menyimak dan waktu HP untuk aktivitas akademik | Aturan jelas tanpa melarang HP sepenuhnya | **Mahasiswa:** tetap bisa memakai HP untuk belajar dan tidak ketinggalan penjelasan. **Dosen:** ekspektasi kelas jelas tanpa perlu melarang atau mengawasi terus-menerus. | 14 dari 30 (46,7%) memakai HP untuk akademik; hanya 6 dari 30 (20%) memilih aturan ketat; Deng et al. (2026): penggunaan terarah oleh dosen meningkatkan performa dibanding tanpa batas | **Pertahankan** |
+| 2 | Anjuran mode DND atau mematikan notifikasi non-esensial dan menyimpan HP di tas saat penjelasan | Mengurangi pemicu mengecek HP | **Mahasiswa:** lebih mudah menahan dorongan mengecek. **Dosen:** tidak perlu menegur. | Notifikasi dipilih 24 dari 30 (80%) sebagai alasan; strategi tas dipilih 18 (60%), DND 12 (40%), mematikan notifikasi 9 (30%) | **Pertahankan** |
+| 3 | Uji coba dua pertemuan lalu evaluasi bersama | Risiko kecil dan keputusan berdasarkan hasil di kelas nyata | **Dosen:** tidak berkomitmen pada aturan permanen. **Prodi:** keputusan berbasis data yang lebih luas. | Survei baru 30 responden, tidak mewakili seluruh ITB | **Pertahankan** |
+| 4 | Program literasi digital dan manajemen atensi tingkat institusi | Kemampuan mahasiswa mengelola pemicu | Relevan jangka panjang, tetapi bukan untuk keputusan kelas saat ini | Disebut di essay sebagai saran institusi, belum teruji | **Pangkas** (tidak menempel pada masalah di kelas yang dibicarakan) |
+| 5 | Aturan lebih ketat atau larangan HP | Mengurangi pengecekan | Mengabaikan kebutuhan akademik mahasiswa | Hanya 6 dari 30 (20%) memilih aturan lebih ketat | **Pangkas** |
+
+**Interest pitch (versi lisan sekitar 60 detik, 92 kata).**
+
+> "Soal HP di kelas: dari survei kami terhadap 30 mahasiswa ITB, 18 orang (60%) pernah melewatkan penjelasan karena mengecek HP, tetapi 14 orang (46,7%) juga memakainya untuk keperluan akademik. Karena itu kami mengusulkan kesepakatan kelas sederhana: saat penjelasan, HP disimpan atau dalam mode DND; pada waktu tertentu, HP boleh dipakai untuk mencari materi atau mengerjakan latihan. Dengan begitu mahasiswa tetap bisa belajar dengan HP, dan Bapak/Ibu tidak perlu melarang total. Perlu diketahui, surveinya baru 30 responden dan belum terbukti efektif di kelas Bapak/Ibu. Bolehkah kita coba dua pertemuan dulu, lalu evaluasi bersama?"
+
+Pitch mengikuti lima langkah: menghubungkan kembali dengan masalah, memperkenalkan kemungkinan solusi, menjelaskan mekanisme dengan sederhana, menyatakan manfaat dan nilai, lalu mengundang tanggapan.
+
+**Batas dan catatan etis.** Solusi ini belum terbukti efektif di kelas nyata. Survei hanya 30 responden dan berdasarkan laporan diri. Kesepakatan kelas bergantung pada kemauan mahasiswa untuk menaatinya dan pada waktu dosen untuk menjelaskannya di awal. Batas sampel dan klaim efektivitas disebut di dalam pitch.
+
+**Response dan state sesudah pitch.** Setelah pitch, teman menjawab empat pertanyaan dari sudut pandang dosen:
+
+| Pertanyaan | Respons teman (ringkasan) |
+|---|---|
+| 1. Cara kerja solusi menurut kamu | Menjelaskan dengan kata-katanya sendiri dan tepat: saat dosen menjelaskan, mahasiswa menyimpan HP atau memakai DND, tetapi di waktu tertentu tetap boleh memakai HP untuk mencari materi atau mengerjakan latihan. Menekankan bahwa ini bukan melarang HP sepenuhnya, melainkan mengatur kapan HP boleh dipakai. |
+| 2. Untung dan repotnya | Untung: suasana kelas lebih kondusif, mahasiswa kurang terdistraksi, dan dosen tidak perlu terus menegur. Repot: dosen harus menentukan kapan HP boleh dipakai, mengingatkan, dan memastikan kesepakatan diikuti, padahal kondisi dan metode mengajar tiap kelas berbeda. |
+| 3. Ragu atau belum yakin | Ragu apakah mahasiswa konsisten (awalnya patuh, lalu kembali ke kebiasaan lama); kebutuhan HP tiap mahasiswa berbeda; mahasiswa bisa terganggu karena bolak-balik menyimpan dan mengambil HP; survei 30 responden belum menggambarkan semua kelas. |
+| 4. Jawaban terhadap usulan | Mau mencoba dulu selama dua pertemuan, lalu perlu evaluasi apakah mahasiswa lebih fokus atau muncul kendala baru. Kalau hasilnya bagus, baru dipertimbangkan untuk dilanjutkan. |
+
+Komentar keseluruhan teman: usulannya cukup realistis karena tidak langsung meminta perubahan aturan besar, menawarkan uji coba, dan terbuka pada evaluasi, sehingga dosen tidak harus langsung berkomitmen permanen.
+
+| | Hasil |
+|---|---|
+| Respons nonverbal | Tidak teramati (percakapan teks) |
+| State sebelum pitch | Problem aware |
+| State sesudah pitch | Interest bersyarat: paham mekanismenya, melihat manfaat, dan bersedia uji coba dua pertemuan dengan evaluasi |
+
+**Hidden concern.** Dari respons, kekhawatiran yang muncul di luar isi pitch: (1) kepatuhan mahasiswa yang bisa menurun seiring waktu; (2) kebutuhan HP yang berbeda-beda antar mahasiswa; (3) gangguan karena harus menyimpan dan mengambil HP berulang; (4) beban dosen untuk menentukan waktu, mengingatkan, dan memastikan kesepakatan diikuti. Kekhawatiran soal sampel kecil sudah saya sebut sendiri di pitch. Perlu dicatat bahwa kekhawatiran (1) sampai (4) muncul karena saya bertanya langsung apa yang membuat target ragu, termasuk hal yang mungkin tidak enak disampaikan. Dalam percakapan nyata, target mungkin tidak menyebutkannya.
+
+**Adaptation.** Dari respons ini saya mengubah pitch dengan tiga perubahan: (1) menjawab kekhawatiran kepatuhan dengan menyebut bahwa kesepakatan dibuat bersama mahasiswa di awal dan ditinjau di pertemuan kedua; (2) menyebut pengecualian bagi mahasiswa yang punya kebutuhan khusus memakai HP; (3) menjelaskan bahwa HP hanya disimpan saat dosen menjelaskan, bukan sepanjang kelas, agar tidak bolak-balik terus.
+
+**Interest pitch versi 2, setelah revisi (96 kata).**
+
+> "Soal HP di kelas: dari survei kami terhadap 30 mahasiswa ITB, 18 orang (60%) pernah melewatkan penjelasan karena mengecek HP, tetapi 14 orang (46,7%) juga memakainya untuk belajar. Kami mengusulkan kesepakatan sederhana yang dibuat bersama mahasiswa di awal: HP disimpan atau dalam mode DND hanya saat Bapak/Ibu menjelaskan, lalu boleh dipakai untuk mencari materi atau latihan, dengan pengecualian bagi yang punya kebutuhan khusus. Dengan begitu mahasiswa tetap bisa belajar dengan HP, dan Bapak/Ibu tidak perlu menegur terus-menerus. Surveinya baru 30 responden dan belum terbukti efektif. Bolehkah kita coba dua pertemuan, lalu meninjau bersama di pertemuan kedua?"
+
+**Replay setelah revisi.** Teman yang sama menjawab empat pertanyaan:
+
+| Pertanyaan | Respons teman (ringkasan) |
+|---|---|
+| 1. Cara kerja solusi menurut kamu | Menjelaskan dengan tepat: di awal kelas dosen dan mahasiswa membuat kesepakatan; saat dosen menjelaskan HP disimpan atau DND, tetapi boleh dipakai saat ada aktivitas yang membutuhkannya; ada pengecualian untuk kebutuhan khusus; setelah dua pertemuan dievaluasi bersama. Intinya mengatur penggunaan HP, bukan melarang sepenuhnya. |
+| 2. Apa yang terasa beda dibanding versi tadi | Versi baru lebih jelas dan realistis. Ia menyukai aturan yang dibuat bersama mahasiswa karena mahasiswa merasa dilibatkan dan mungkin lebih mau mengikuti, pengecualian kebutuhan khusus karena kondisi tiap mahasiswa berbeda, dan evaluasi yang kini lebih jelas. |
+| 3. Masih ada yang bikin ragu | Penasaran bagaimana memastikan mahasiswa benar-benar mengikuti kesepakatan tanpa terus diingatkan, karena dosen tidak mungkin mengawasi satu per satu saat menjelaskan. Perlu diperjelas juga kapan waktu penjelasan dianggap selesai dan kapan HP boleh dipakai lagi. |
+| 4. Jawaban terhadap usulan | Mau mencoba dua pertemuan dulu karena masih tahap uji coba dan bisa dievaluasi bersama. Penasaran apakah cara ini membuat mahasiswa lebih fokus atau muncul kendala lain. Kalau hasilnya bagus, baru dipertimbangkan untuk dilanjutkan. |
+
+| | Hasil replay |
+|---|---|
+| Respons nonverbal | Tidak teramati (percakapan teks) |
+| State sebelum pitch | Interest bersyarat (hasil pitch versi 1) |
+| State sesudah pitch | Interest bersyarat, dengan keraguan yang bergeser: kekhawatiran soal kebutuhan HP yang berbeda dan keterlibatan mahasiswa tidak muncul lagi, tetapi muncul dua keraguan baru, yaitu cara menegakkan kesepakatan tanpa pengawasan terus-menerus dan batas waktu penjelasan |
+
+**Lampiran.** Tangkapan layar percakapan WhatsApp (pitch versi 1 dan replay):
+![Chat WhatsApp minggu 7](week-07-bukti.jpeg){width=80%}
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Target adalah dosen pengampu karena berwenang atas aturan di kelasnya. Respons teman dari sudut pandang dosen menyoroti beban penerapan, hal yang belum saya hitung. Keterbatasannya, peran dimainkan oleh teman yang bukan dosen sungguhan, sehingga kendala dosen yang nyata mungkin berbeda. |
+| Objective & state | Objective tercapai sebagian. Target paham mekanismenya, melihat manfaat, dan bersedia uji coba dua pertemuan, jadi state naik dari problem aware ke interest bersyarat. Belum sampai desire atau action, karena persetujuannya masih bergantung pada evaluasi dan keraguan soal kepatuhan. Setelah revisi, state tetap interest bersyarat, tetapi keraguan bergeser dari kepatuhan jangka panjang dan kebutuhan HP yang berbeda ke cara menegakkan kesepakatan dan batas waktu penjelasan. |
+| Repertoire & language | Pitch memakai lima langkah dan komunikasi berlapis: kemungkinan yang memikat, mekanisme sederhana, lalu rincian bila ditanya. Fitur yang tidak menempel pada masalah (program literasi digital dan larangan HP) dipangkas. Nilai dibedakan per peran, dan batas solusi (30 responden, belum teruji) disebut di dalam pitch. Teman menjelaskan ulang mekanismenya dengan tepat dan menangkap bahwa solusinya bukan melarang HP, jadi mekanismenya jelas bagi pendengar awam. |
+| Response & adaptation | Respons bersifat verbal saja. Teman menjawab keempat pertanyaan secara runtut dan jujur, dan karena pertanyaannya langsung, hidden concern terungkap. Saya mengubah perhatian dari "apakah solusinya menarik" menjadi "apa yang menghalangi penerapannya". Setelah saya merevisi pitch dan mengujinya ulang dengan teman yang sama, ia menilai versi baru lebih jelas dan realistis, dan ia menyebut sendiri bagian yang berubah (kesepakatan dibuat bersama, pengecualian kebutuhan khusus, evaluasi yang jelas). Dua keraguan baru muncul dan belum dijawab: cara memastikan kesepakatan diikuti tanpa terus diingatkan, dan batas waktu penjelasan. |
+| Agreement/action | Dalam role-play, "dosen" menyatakan mau mencoba selama dua pertemuan lalu mengevaluasi hasilnya sebelum memutuskan melanjutkan. Itu kesepakatan awal bersyarat, belum ada jadwal atau kelas yang ditentukan. Pada replay, "dosen" kembali menyatakan mau mencoba dua pertemuan dan mengevaluasinya bersama. |
+| Relationship outcome | Percakapan berjalan santai, dan teman bersedia memberi keraguan secara terbuka. Tidak ada ketegangan atau penolakan. Relasi tetap baik, tetapi belum menguji relasi dengan dosen sungguhan. |
+
+## Penggunaan AI
+
+- Alat dan peran AI: Claude, dipakai untuk berdiskusi ide, merancang pertanyaan untuk teman, dan menyusun draf problem statement.
+- Prompt atau instruksi penting: meminta AI membuat pertanyaannya, serta tidak mengarang respons, data, atau evidence.
+- Bagian output yang digunakan, diubah, atau ditolak: draf pitch dan empat pertanyaan untuk teman dari AI saya pakai dan kirim ke teman.
+- Pemeriksaan accuracy, privacy, dan authority: angka dalam pitch dan matriks dicocokkan dengan essay final Group 3 (18/30, 15/30, 14/30, 6/30, 24/30, 23/30). Klaim dari literatur (Deng et al., 2026) dibatasi pada temuan yang tertulis di essay. Pitch tidak memuat nama atau data pribadi.
+- Yang tetap saya pelajari sebagai manusia: merancang solusi yang menempel pada masalah, membedakan manfaat per peran, menyatakan batas solusi sejak awal, dan menggali kekhawatiran target dengan bertanya langsung.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Dari teman yang memerankan dosen: cara kerja solusi dipahami jelas dan solusinya bukan melarang HP; manfaatnya suasana kelas lebih kondusif dan dosen tidak perlu terus menegur; keraguannya adalah konsistensi mahasiswa dari waktu ke waktu, kebutuhan HP yang berbeda, gangguan karena bolak-balik menyimpan HP, dan sampel survei yang kecil; usulannya dinilai realistis karena berupa uji coba dua pertemuan dengan evaluasi, bukan aturan permanen.
+
+**Adaptation/replay:** Pitch diubah seperti di bagian Evidence, lalu diuji ulang pada teman yang sama. Respons setelah perubahan: teman menilai versi baru lebih jelas dan realistis, menyukai aturan yang dibuat bersama mahasiswa dan pengecualian kebutuhan khusus, tetapi masih bertanya cara memastikan kesepakatan diikuti tanpa terus diingatkan dan kapan waktu penjelasan dianggap selesai.
+
+**Next practice:** Sebelum pitch ke target nyata, menyiapkan jawaban untuk cara memastikan kesepakatan diikuti tanpa pengawasan terus-menerus dan batas jelas kapan HP boleh dipakai, serta menutup pitch dengan bertanya langsung apa yang membuat target ragu.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Target dipilih berdasarkan wewenang atas kelas; respons menyoroti beban dosen yang belum saya hitung; keterbatasan role-play dinyatakan |
+| Objective & State | 4 | Objective dan state sebelum serta sesudah pitch dinilai; state naik ke interest bersyarat |
+| Repertoire, Language & AI | 4 | Fitur dipangkas, nilai dibedakan per peran, batas solusi disebut di pitch, mekanisme dipahami tepat; penggunaan AI dijelaskan |
+| Response & Adaptation | 4 | Hidden concern teridentifikasi, pitch direvisi dan diuji ulang dengan respons yang membaik; nonverbal tidak teramati dan dua keraguan baru belum dijawab |
+| Agreement, Action & Relationship | 4 | Kesepakatan awal bersyarat (uji coba dua pertemuan) dan relasi tetap baik, tetapi belum ada jadwal |
+
+**Total:** 20 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20
+**Evidence yang mendukung:** —
+**Prioritas perbaikan:** —
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
