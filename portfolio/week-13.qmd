@@ -1,8 +1,8 @@
 ---
 title: "Public Contribution Challenge"
 week: 13
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "20"
 assessor_score: "—"
 description: "Public artifact, evidence, context, response, dan reputation."
 categories: [Public, Contribution]
@@ -22,4 +22,182 @@ Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertang
 [Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** 6 Desember 2026. Artifact publik yang diuji: Format A (pitch 30 detik) ditambah satu kalimat analogi dari Format B. Pesan uji dikirim lewat chat WhatsApp pukul 12.55 WIB dan dibalas sebelum pukul 13.08 WIB. Artifact hanya diuji ke satu teman, dan tidak ada unggahan publik yang saya lampirkan.
+
+**Gagasan yang dikomunikasikan:** Temuan survei Group 3 (2026) tentang kebiasaan mengecek HP di kelas ([Minggu 6](week-06.qmd) sampai [Minggu 12](week-12.qmd) memakai topik yang sama). Semua angka berasal dari essay final Group 3 dan data survei kelompok.
+
+## Evidence
+
+::: {.evidence-block}
+**Public character, target, objective, dan peta TAIDA.**
+
+| Unsur | Isi |
+|---|---|
+| Karakter saya di ruang publik | Mahasiswa STI ITB, anggota Group 3 yang menulis essay survei. Saya berbicara sebagai peneliti survei kecil, bukan ahli. |
+| Target publik | Mahasiswa dan dosen ITB serta pembaca umum yang pernah bertanya mengapa mahasiswa sulit berhenti mengecek HP di kelas. |
+| Objective | Publik memahami temuan inti dengan benar (termasuk batasnya) dan mau mencoba satu perubahan kecil, tanpa merasa dituduh atau ditakut-takuti. |
+| TAIDA publik (perkiraan saya) | Target: belum peduli. Attention: sadar HP mengganggu tetapi belum menganggapnya masalah sendiri. Interest: tertarik temuan, belum tahu relevansinya. Desire: ingin fokus, khawatir dibatasi. Action: siap mencoba satu hal kecil. |
+
+**Makna inti yang tidak boleh berubah.** Di antara 30 mahasiswa ITB yang disurvei, mengecek HP saat kuliah sangat umum, dipicu terutama notifikasi dan rasa bosan, dan sebagian besar merasa itu menyulitkan konsentrasi. Tetapi sebagian pengecekan bersifat akademik, mayoritas responden tidak memilih aturan ketat, dan survei ini tidak membuktikan bahwa strategi apa pun efektif.
+
+**Detoks jargon.**
+
+| No | Jargon yang ditandai | Terjemahan bahasa publik |
+|---|---|---|
+| 1 | Pemicu eksternal (external trigger) | Hal dari luar yang menarik perhatian, misalnya notifikasi dan pesan |
+| 2 | Sampel non-acak | Responden tidak dipilih secara acak, jadi tidak mewakili semua mahasiswa |
+| 3 | Laporan diri (self-reported) | Berdasarkan pengakuan responden, bukan rekaman aktivitas HP |
+| 4 | Efektivitas strategi | Apakah cara itu benar-benar mengurangi gangguan, yang belum kami buktikan |
+
+**Format A: pitch 30 detik (36 kata).**
+
+> "Di kelas, 23 dari 30 mahasiswa ITB yang kami survei mengaku sering mengecek HP, paling sering karena notifikasi. Menyimpan HP di tas atau mode DND mungkin membantu fokus. Surveinya kecil, belum terbukti. Mau coba satu pertemuan?"
+
+**Format B: penjelasan 3 menit (analogi, mekanisme, batasan jujur).**
+
+> Bayangkan kamu sedang mencatat penjelasan dosen, lalu HP-mu bunyi. Kamu cuma melirik sebentar, tetapi saat kembali mencatat, kamu harus mencari lagi bagian yang tadi dijelaskan. Dosen mungkin sudah pindah ke contoh berikutnya.
+>
+> Pengalaman seperti itu ternyata tidak hanya terjadi pada satu orang. Dalam survei kami terhadap 30 mahasiswa ITB, 23 orang, atau 76,7 persen, mengaku sering atau sangat sering mengecek HP saat kuliah. Pemicu terbanyaknya notifikasi dan pesan, disebut 24 orang atau 80 persen, lalu rasa bosan, disebut 18 orang atau 60 persen.
+>
+> Mekanismenya sederhana. Notifikasi masuk, kita mengecek, perhatian pindah dari penjelasan dosen, lalu butuh waktu untuk kembali. Sebanyak 21 orang, atau 70 persen, mengatakan mengecek HP membuat sulit berkonsentrasi. Delapan belas orang, atau 60 persen, mengaku pernah melewatkan atau tidak paham sebagian penjelasan, dan 15 orang, atau 50 persen, butuh waktu untuk kembali fokus.
+>
+> Tetapi tidak semua pengecekan itu buruk. Empat belas orang, atau 46,7 persen, memakai HP untuk keperluan akademik, misalnya membuka materi. Jadi angka sering mengecek HP tidak otomatis berarti terganggu. Lima belas orang juga mengaku mengecek karena kebiasaan otomatis, bahkan tanpa ada hal penting yang menunggu. Analogi tadi tentu menyederhanakan, karena tidak semua notifikasi sama pentingnya, dan ada yang memang urusan mendesak.
+>
+> Karena itu, yang paling banyak dipilih mahasiswa bukan larangan. Hanya enam orang, atau 20 persen, memilih aturan kelas yang lebih ketat. Pilihan terbanyak adalah melatih kontrol diri, menyimpan HP di tas atau di luar jangkauan, memakai mode DND atau Focus, dan mematikan notifikasi. Semuanya mengurangi pemicu atau kebiasaan mengecek otomatis, sementara HP tetap bisa dipakai untuk belajar.
+>
+> Sekarang batasannya, dan ini penting. Respondennya hanya 30 mahasiswa, tidak dipilih secara acak, dan jawabannya berdasarkan pengakuan sendiri, bukan rekaman aktivitas HP. Jadi hasilnya tidak mewakili seluruh mahasiswa ITB. Kami juga belum membuktikan bahwa strategi tadi benar-benar efektif. Itu yang perlu diuji lebih lanjut, misalnya lewat uji coba kecil di kelas.
+>
+> Kalau kamu penasaran, coba satu hal saja pada pertemuan berikutnya, misalnya mode DND saat dosen menjelaskan, lalu lihat apakah ada bedanya.
+
+**Format C: ringkasan tertulis (sekitar 200 kata).**
+
+> Survei terhadap 30 mahasiswa ITB menunjukkan bahwa mengecek HP saat kuliah umum terjadi. Sebanyak 23 responden (76,7%) mengaku sering atau sangat sering melakukannya. Pemicu terbanyak adalah notifikasi dan pesan (80%), diikuti rasa bosan (60%).
+>
+> Pengecekan tidak selalu berkaitan dengan hal di luar kuliah: 14 responden (46,7%) memakai HP untuk keperluan akademik. Namun, sebagian besar merasakan dampaknya pada belajar. Sebanyak 70% setuju bahwa mengecek HP membuat sulit berkonsentrasi, dan 60% mengaku pernah melewatkan atau tidak memahami informasi kelas.
+>
+> Mengenai solusi, hanya 20% responden memilih aturan kelas yang lebih ketat. Mereka lebih banyak memilih meningkatkan kontrol diri (66,7%), menyimpan HP di tas atau di luar jangkauan (60%), memakai mode DND atau Focus (40%), dan mematikan notifikasi (30%).
+>
+> Bagi dosen dan mahasiswa, temuan ini menunjukkan bahwa tujuannya bukan menghapus HP dari kelas, melainkan mengurangi pengecekan yang tidak perlu sambil tetap membolehkan pemakaian untuk belajar.
+>
+> Hasil ini punya batas. Sampelnya kecil dan tidak acak, jawabannya berdasarkan pengakuan sendiri, dan survei tidak membuktikan bahwa strategi tersebut efektif. Kami mengusulkan uji coba kecil di kelas dengan evaluasi sederhana sebelum menarik kesimpulan lebih jauh.
+>
+> Sumber: Group 3 (2026), Student Smartphone Use in Class Survey.
+
+**Format D: rancangan visual.**
+
+| Bagian layout | Isi |
+|---|---|
+| Judul | Mengapa kita mengecek HP di kelas, dan apa yang bisa dicoba |
+| Blok 1 (angka utama) | 23 dari 30 mahasiswa ITB yang disurvei sering mengecek HP saat kuliah |
+| Blok 2 (pemicu) | Notifikasi dan pesan (80%), bosan (60%), kebiasaan otomatis (50%) |
+| Blok 3 (dampak) | 70% sulit berkonsentrasi, 60% pernah melewatkan penjelasan. Namun 46,7% juga memakai HP untuk keperluan akademik. |
+| Blok 4 (yang dipilih mahasiswa) | Kontrol diri (66,7%), simpan HP di tas (60%), DND atau Focus (40%), matikan notifikasi (30%). Hanya 20% memilih aturan lebih ketat. |
+| Blok 5 (kotak batas, diberi warna berbeda) | 30 responden, tidak acak, berdasarkan pengakuan sendiri. Strategi belum terbukti efektif. |
+| Alur panah | Notifikasi → cek HP → perhatian pindah → butuh waktu kembali fokus |
+
+Judul visual (tanpa clickbait): Mengapa kita mengecek HP di kelas, dan apa yang bisa dicoba
+
+Teks alternatif: Infografis tentang survei 30 mahasiswa ITB. Mayoritas sering mengecek HP saat kuliah, terutama karena notifikasi, dan sebagian besar merasa konsentrasi terganggu. Strategi yang paling dipilih adalah menyimpan HP, DND, dan mematikan notifikasi, dengan catatan bahwa hasil ini belum terbukti efektif.
+
+**Sumber evidence untuk setiap angka.**
+
+| Klaim | Angka | Sumber |
+|---|---|---|
+| Sering atau sangat sering mengecek HP | 23 dari 30 (76,7%) | Group 3 (2026), bagian Causes |
+| Pemicu: notifikasi dan pesan; bosan; kebiasaan otomatis | 24 (80%); 18 (60%); 15 (50%) | Group 3 (2026), bagian Causes |
+| Keperluan akademik | 14 (46,7%) | Group 3 (2026) |
+| Sulit konsentrasi; melewatkan informasi; butuh waktu kembali fokus | 21 (70%); 18 (60%); 15 (50%) | Group 3 (2026), bagian Effects on Learning |
+| Strategi yang dipilih | Kontrol diri 20 (66,7%); simpan HP 18 (60%); DND 12 (40%); matikan notifikasi 9 (30%); aturan ketat 6 (20%) | Group 3 (2026), bagian Solution |
+| Batas | 30 responden, tidak acak, laporan diri, strategi belum terbukti | Group 3 (2026), bagian Limitations |
+
+**Cek context collapse dan reputasi.**
+
+| Risiko salah tafsir bila pesan dipotong dari konteks | Pencegahan |
+|---|---|
+| "23 dari 30 mahasiswa ITB sering mengecek HP" dibaca sebagai gambaran seluruh mahasiswa ITB | Setiap format menyebut 30 responden dan "yang kami survei" |
+| "Sering mengecek HP" dibaca sebagai "terganggu" atau malas | Menyebut bahwa 46,7% memakai HP untuk akademik |
+| "Simpan HP di tas atau DND" dibaca sebagai larangan | Memakai kata "mungkin" dan "coba", dan menyebut hanya 20% memilih aturan ketat |
+| Potongan angka tanpa batasan beredar sendiri (screenshot) | Kotak batas ada di dalam visual, bukan di catatan kaki |
+| Reputasi: dikira ahli atau lembaga riset | Perkenalan diri sebagai mahasiswa dan kelompok survei kecil. Tidak ada nama atau data pribadi responden. |
+
+**Uji ke publik (rekan sebagai publik umum).** Penilai: satu teman (inisial Y). Format yang diuji: Format A dan analogi pintu diketuk (putaran 1). Skor dan catatan penilai (dari chat):
+
+| Dimensi | Skor | Catatan penilai |
+|---|---:|---|
+| Kejernihan esensi | 3 | Dari awal terlihat masalahnya, hasil survei, dan solusi yang mau dicoba |
+| Kemerdekaan audiens | 3 | Ajakan mencoba satu pertemuan disampaikan santai, tidak terasa menyuruh |
+| Kelenturan analogi | 2 | Analogi pintu diketuk cukup relate dan mudah dibayangkan, tetapi sedikit dramatis |
+| Kejujuran batas | 3 | Keterangan survei kecil dan belum terbukti membuat pesan lebih jujur dan tidak menggeneralisasi |
+
+Komentar umum penilai: pesan sudah oke, singkat, jelas, dan tidak terkesan menggurui. Total 11 dari 12.
+
+**Putaran 2: analogi revisi diuji ke orang lain.** Setelah analogi pintu diketuk dinilai sedikit dramatis, saya menggantinya dengan analogi yang lebih ringan (HP berbunyi saat mencatat penjelasan dosen) dan mengujinya ke penilai kedua, yaitu orang yang berbeda dari penilai putaran 1 (dikirim pukul 13.37, 6 Desember 2026, dibalas sebelum pukul 13.44). Perbandingan kedua putaran terbatas karena penilainya berbeda. Pesan yang dikirim hanya memuat analogi revisi dan angka 18 dari 30, bukan seluruh Format A.
+
+| Pertanyaan | Skor | Catatan penilai kedua |
+|---|---:|---|
+| Analogi mudah dibayangkan dan tidak berlebihan | 3 | Gampang dibayangkan dan cukup relate, karena banyak yang pernah mengalami HP bunyi saat mencatat |
+| Angka jelas dan tidak menggurui | 3 | Angka jelas, cara menyampaikannya tidak terkesan menggurui, hanya menyampaikan hasil survei |
+| Yang masih janggal | (tanpa skor) | Transisi dari analogi ke hasil survei agak mendadak, dan frasa "karena hal seperti ini" sedikit ambigu. Secara keseluruhan enak dibaca dan mudah dipahami |
+
+**Respons publik dan koreksi.** Ada dua respons, dari dua penilai berbeda. Tidak ada salah tafsir isi yang muncul. Putaran 1 menghasilkan masukan bahwa analogi pintu diketuk dramatis, dan saya menggantinya. Putaran 2 menghasilkan dua masukan baru, yaitu transisi yang mendadak dan frasa "karena hal seperti ini" yang ambigu. Koreksi yang saya terapkan di Format B: kalimat penghubung antara analogi dan survei ("Pengalaman seperti itu ternyata tidak hanya terjadi pada satu orang...") dan frasa ambigu tidak dipakai. Koreksi ini belum diuji ulang.
+
+**Lampiran.**
+
+![Screenshot uji pesan ke teman, 6 Desember 2026](week-13-bukti1.jpeg){width=60%}
+
+Screenshot memuat pertanyaan saya (pukul 12.55) dan jawaban penilai. Bagian saya: pesan uji dan keempat pertanyaan. Bagian teman: jawaban per dimensi dan komentar. Screenshot hanya memperlihatkan sebagian balasan, dan bagian sisanya saya salin dari chat.
+
+![Screenshot uji analogi revisi ke penilai kedua, 6 Desember 2026](week-13-bukti2.jpeg){width=60%}
+
+Screenshot putaran 2 memuat pesan saya (pukul 13.37) dan jawaban nomor 1 dan 2. Komentar nomor 3 terpotong di screenshot, jadi saya salin dari chat.
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Saya tampil sebagai mahasiswa dan anggota kelompok survei kecil, bukan ahli. Penilai tidak menyebut kesan menggurui atau terlalu percaya diri. |
+| Objective & state | Tujuannya publik memahami inti temuan dan bersedia mencoba satu hal kecil. Penilai menangkap masalah, hasil survei, dan solusi sejak awal (skor 3). |
+| Repertoire & language | Pitch 36 kata dengan angka konkret, ajakan santai, dan batas survei yang jujur. Analogi pintu diketuk dinilai sedikit dramatis (skor 2), lalu analogi revisi dinilai 3 oleh penilai kedua. |
+| Response & adaptation | Ada dua putaran: masukan "dramatis" mendorong penggantian analogi, lalu analogi baru diuji ke orang berbeda dan dinilai 3. Masukan putaran 2 (transisi mendadak, frasa ambigu) sudah diterapkan di Format B tetapi belum diuji ulang. |
+| Agreement/action | Penilai tidak diminta berkomitmen. Ajakan mencoba satu pertemuan hanya diuji sebagai pesan ke dua orang, bukan sebagai tindakan nyata. |
+| Relationship outcome | Penilai menyebut pesan tidak menggurui dan tidak memaksa. Karena hanya dua teman yang menilai, penilaian ini terbatas. |
+
+## Penggunaan AI
+
+- Alat dan peran AI: Claude, dipakai untuk menyusun pertanyaan
+- Prompt atau instruksi penting: meminta AI merujuk lembar kerja Bab 13 dan membuat pertanyaan, tanpa mengarang respons publik.
+- Bagian output yang digunakan, diubah, atau ditolak: pesan uji dari Claude saya kirim dengan sedikit penyesuaian (penomoran pertanyaan dihapus, kalimat penutup ditambah). Draf empat format dipakai sebagai dasar. Analogi pintu diketuk tidak saya ubah sebelum pengujian. Setelah dinilai sedikit dramatis, analogi diganti dengan versi yang lebih ringan (draf Claude), lalu saya uji ke orang lain. 
+- Pemeriksaan accuracy, privacy, dan authority: semua angka dicocokkan dengan essay final Group 3 saat draf disusun. Setelah itu saya memeriksa ulang sendiri angka di Format A, B, dan C terhadap bagian hasil survei di essay, dan semuanya cocok. Tidak ada nama atau data pribadi responden. Pesan uji saya kirim hanya ke dua teman (satu per putaran), dan dengan keterangan bahwa survei kecil serta belum membuktikan efektivitas strategi.
+- Yang tetap saya pelajari sebagai manusia: Analogi yang terasa pas bagi saya belum tentu terasa pas bagi orang lain, jadi perlu diuji ke pembaca dulu. Penilai pertama menganggap analogi pintu diketuk sedikit dramatis, sedangkan analogi sehari-hari tentang HP bunyi saat mencatat dinilai 3 oleh penilai kedua. Karena penilainya berbeda, ini bukan perbandingan langsung.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Penilai memberi skor 3, 3, 2, dan 3 untuk kejernihan, kemerdekaan audiens, analogi, dan kejujuran batas, dengan catatan bahwa pesan singkat, jelas, dan tidak menggurui. Satu masukan: analogi pintu diketuk sedikit dramatis. Putaran 2 (analogi revisi, penilai berbeda): skor 3 dan 3, dengan masukan bahwa transisi ke hasil survei agak mendadak dan frasa "karena hal seperti ini" sedikit ambigu.
+
+**Adaptation/replay:** Analogi pintu diketuk diganti dengan analogi yang lebih ringan dan diuji ke penilai kedua (skor 3 dan 3). Dua koreksi dari komentar penilai kedua sudah diterapkan di Format B dan belum diuji ulang.
+
+**Next practice:** Setiap analogi saya uji ke satu orang dulu, dan bila dinilai dramatis, saya ganti dengan contoh sehari-hari yang netral. Berikutnya saya uji ulang Format B yang sudah diperbaiki, lebih baik ke penilai yang sama agar bisa dibandingkan.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Karakter publik jelas (mahasiswa dan kelompok survei kecil) dan tidak menggurui. |
+| Objective & State | 4 | Penilai menangkap masalah, hasil survei, dan solusi sejak awal. |
+| Repertoire, Language & AI | 4 | Empat format, angka tersumber, batas survei jujur. Analogi pertama dinilai dramatis, analogi revisi dinilai 3. AI disebut jelas. |
+| Response & Adaptation | 4 | Dua putaran uji, analogi diganti dan diuji ke orang berbeda (3 dan 3). Koreksi tahap 2 belum diuji ulang. |
+| Agreement, Action & Relationship | 4 | Hanya diuji ke satu teman, belum ada tindakan publik. |
+
+**Total:** 20 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20
+**Evidence yang mendukung:** —
+**Prioritas perbaikan:** —
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

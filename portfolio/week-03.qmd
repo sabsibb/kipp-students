@@ -1,7 +1,7 @@
 ---
 title: "Relationship Conversation"
 week: 3
-status: "Siap dinilai (Revisi Tiket 786)"
+status: "Siap dinilai"
 self_score: "20"
 assessor_score: "—"
 description: "Evidence listening, complex weak signal detection, emotion validation, trade-off management, adaptation, dan repair."

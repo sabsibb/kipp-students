@@ -1,8 +1,8 @@
 ---
 title: "AI-Mediated Communication Design"
 week: 14
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "20"
 assessor_score: "—"
 description: "AI role, prompt, output, human revision, boundary, dan risk."
 categories: [AI, Ethics]
@@ -22,4 +22,136 @@ Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan r
 [Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** 6 Desember 2026. Kasus yang saya pilih adalah keraguan N. yang belum saya jawab di [Minggu 10](week-10.qmd): bagaimana bila dosen lupa mencatat teguran, atau kondisi kelas sebelum uji coba berbeda dari biasanya, sehingga hasil evaluasi kurang akurat. Pukul 14.25 saya meminta Claude menyiapkan draf balasan karena waktu saya terbatas. Pukul 14.59 saya mengirim balasan ke N. lewat WhatsApp, setelah mengubah draf ke bahasa saya sendiri. N. membalas sebelum pukul 15.12.
+
+**Gagasan yang dikomunikasikan:** Kesepakatan "Penggunaan HP di Kelas" dari Minggu 10 tetap bisa diuji dengan pencatatan sederhana, dan keraguan N. tentang akurasi dijawab dengan langkah nyata serta pengakuan batas, bukan klaim bahwa hasilnya pasti akurat. Topik besarnya sama dengan Minggu 6 sampai 13.
+
+## Evidence
+
+::: {.evidence-block}
+**Persons, characters, objective, dan state (tiga lapis komunikasi).**
+
+| Lapis | Isi |
+|---|---|
+| Nama pengguna | Saya (Sabrina) |
+| Target | N., teman sekelas yang memerankan dosen di Minggu 9 dan 10 |
+| Domain komunikasi | Rekan kerja dan pelanggan (profesional/akademik), dengan unsur relasi dekat |
+| Pribadi (dignity & history) | N. sudah dua kali memberi masukan pada kesepakatan saya dan menyetujui pencatatan satu pertemuan. Setelah draf terkirim ia mengajukan tiga pertanyaan, dan keraguan terakhirnya tentang akurasi evaluasi belum saya jawab. Jawaban itu saya anggap utang percakapan yang perlu dihormati. |
+| Kepribadian (trends) | Kritis dan teliti: ia memperhatikan kelemahan prosedur, bukan sekadar setuju. Nada yang cocok: konkret, mengakui keraguannya, tidak defensif. |
+| Peran naratif | Mahasiswa yang menanggapi keraguan dengan serius dan menawarkan langkah, bukan membela diri. Peran ini tidak saya delegasikan ke AI. |
+| Tujuan transisi (TAIDA) | Target: N. Attention dan Interest sudah ada. Yang dituju: Interest (N. melihat bahwa pencatatan sederhana cukup layak untuk uji coba) menuju Action (N. setuju lanjut atau memberi syarat yang jelas). |
+
+**Spesifikasi kopilot.**
+
+| Elemen | Spesifikasi saya |
+|---|---|
+| Peran AI | Kopilot (penyusun draf). Semula saya merancang AI sebagai pelatih atas draf saya sendiri, tetapi karena waktu terbatas saya meminta Claude menyusun draf, lalu saya yang merevisi dan memutuskan. |
+| Kewenangan | Menyusun draf pesan. Isi janji, nada, dan keputusan kirim tetap pada saya. |
+| Memori relasi | AI hanya mengetahui ringkasan keraguan N. dari Minggu 10. Riwayat relasi, gaya bicara saya dengan N., dan batas janji yang sanggup saya penuhi hanya saya yang tahu. |
+| Data minimum | Isi keraguan N. dan draf. Hanya memakai inisial N. Tidak ada data responden atau data pribadi lain. |
+| Larangan | AI tidak boleh bernada agresif atau defensif, tidak boleh menjanjikan hasil evaluasi yang pasti akurat, dan tidak boleh menilai karakter N. |
+| Mitigasi risiko | Klaim tentang akurasi yang tidak punya dasar saya hapus atau lunakkan. Langkah yang ditawarkan harus bisa benar-benar dilakukan. |
+| Tinjauan manusia | Saya membaca ulang pesan dari sudut pandang N., mengubahnya ke bahasa saya, lalu mengirimnya sendiri. |
+
+**Peta risiko (lampu lalu lintas).**
+
+| Bagian pekerjaan | Tingkat | Pilihan saya |
+|---|---|---|
+| Memeriksa kejelasan struktur balasan dan pilihan kata | Hijau | AI boleh membantu, hasilnya saya periksa sendiri |
+| Menyusun draf balasan atas keraguan N. tentang akurasi | Kuning | AI menyusun draf, saya merevisi dengan tinjauan manusia ketat atas nada dan asumsi |
+| Memutuskan janji mana yang saya ambil dan mengakui batas evaluasi | Merah (tanggung jawab relasi) | Saya yang memilih dari opsi yang ditawarkan dan menulis ulang dengan kata-kata saya. Opsi dan kerangka awal kalimatnya berasal dari AI. |
+
+**Draf, prompt, output, dan revisi.**
+
+| Tahap | Isi |
+|---|---|
+| Draf awal saya (tanpa AI) | Tidak ada. Saya meminta Claude menyusun draf karena waktu terbatas. |
+| Prompt ke AI | Pukul 14.25 saya meminta Claude segera memberi hasil yang bisa langsung saya pakai, karena saya bingung dan tidak punya waktu. Konteks keraguan N. sudah ada di portofolio Minggu 10. |
+| Keluaran AI | Pesan siap kirim ke N. dengan dua langkah: bagian yang lupa dicatat ditandai "tidak tercatat" (opsi A), dan pencatatan diulang di pertemuan berikutnya bila kondisi kelas tidak biasa (opsi C). Ada juga opsi B dan D yang tidak saya pakai. |
+| Yang saya ambil | Opsi A dan C. Dua langkah itu menurut saya bisa saya lakukan tanpa menambah beban dosen. |
+| Yang saya ubah | Seluruh pesan saya tulis ulang ke bahasa chat saya ("Eh N", "nggak tercatat", "diulang di pertemuan berikutnya"). "Tidak diisi tebakan" saya ganti menjadi "nggak perlu diisi pakai perkiraan sendiri". "Belum bisa menjamin hasil yang pasti akurat" saya ganti menjadi "belum tentu hasilnya akurat 100%". Pertanyaan penutup saya ubah dengan kata-kata saya. |
+| Yang saya tolak | Opsi B (pengingat ke dosen) dan D (baris catatan kondisi kelas). |
+| Kekeliruan yang terbawa | Kata "kemarin" ("soal yang kemarin kamu tanyain") berasal dari draf AI dan tidak saya koreksi. Pertanyaan N. sebenarnya diajukan pada 6 Desember pagi, bukan kemarin. |
+
+**Pesan final yang saya kirim ke N. (disalin dari screenshot, pukul 14.59).**
+
+> Eh N, soal yang kemarin kamu tanyain, kalau dosennya lupa nyatet teguran, nanti bagian itu ditandain aja sebagai "nggak tercatat", jadi nggak perlu diisi pakai perkiraan sendiri. Terus kalau kondisi kelasnya lagi nggak biasa, misalnya pas ujian atau kelasnya sepi banget, pencatatannya bisa diulang di pertemuan berikutnya.
+>
+> Memang evaluasinya masih sederhana dan belum tentu hasilnya akurat 100%, jadi aku masukin juga itu sebagai salah satu keterbatasannya. Menurutmu udah cukup belum, atau masih ada yang perlu ditambah?
+
+**Respons N. (disalin dari chat).**
+
+> Ohh iya, menurutku udah cukup sih. Soalnya kalau memang dosennya lupa nyatet, lebih baik ditandain nggak tercatat daripada malah nebak-nebak datanya. Terus kalau kondisi kelasnya lagi nggak biasa, pencatatan ulang di pertemuan berikutnya juga masuk akal. Paling mungkin tinggal dipastiin aja siapa yang bakal ngecek dan nyatet ulangnya, biar nggak kelewat. Selebihnya udah oke kok menurutku!
+
+**Daftar periksa etika (sebelum dan sesudah kirim).**
+
+| Pertanyaan | Hasil pemeriksaan |
+|---|---|
+| Saya tetap memegang tanggung jawab penuh atas dampak relasional pesan ini | Ya. Saya mengirim sendiri pesan akhir dan menanggung dua langkah yang saya tawarkan di dalamnya. |
+| Keluaran AI sudah saya periksa terhadap fakta, bias, dan nada | Sebagian. Klaim kepastian akurasi tidak saya pakai, dan nada saya sesuaikan. Satu kekeliruan lolos: kata "kemarin". |
+| Pesan menghormati N. sebagai pribadi | Pesan mengakui keraguannya dan meminta pendapatnya. Balasan N. tidak menunjukkan keberatan pada nada pesan. |
+| AI tidak dipakai untuk bagian merah (janji dan pengakuan saya) | Sebagian. Saya memilih janjinya (A dan C) dan menulis ulang kalimatnya, tetapi opsi dan kerangka awalnya dari AI. |
+| Data sensitif sudah disamarkan sebelum diproses AI | Ya. Hanya inisial N., tanpa data responden atau data pribadi lain. |
+
+**Pernyataan transparansi.** Draf balasan ini disusun dengan bantuan AI sebagai kopilot (penyusun draf), namun isi, keputusan akhir, dan tanggung jawab sepenuhnya berada pada Sabrina.
+
+**Alasan saya tidak memakai lebih banyak AI.** Pesan ini berisi janji kepada teman dan pengakuan bahwa evaluasi saya terbatas. AI tidak memikul tanggung jawab relasional atas janji itu, jadi pilihan janji dan pengiriman pesan tetap saya pegang. Saya juga tidak meminta AI menjawab pertanyaan lanjutan N. atau menilai niatnya.
+
+**Lampiran.**
+
+![Screenshot permintaan saya ke Claude, 6 Desember 2026](week-14-bukti1.png){width=60%}
+
+![Screenshot pesan ke N. (14.59) dan balasannya, 6 Desember 2026](week-14-bukti2.jpeg){width=60%}
+
+Screenshot pertama memuat permintaan saya ke Claude dan draf pesan yang diberikan, termasuk kata "kemarin". Tabel opsi A sampai D di bawah draf tidak terlihat di screenshot, dan waktu kirim juga tidak tampak. Screenshot kedua memuat pesan saya dan balasan N., tetapi balasan N. terpotong di kalimat "siapa yang bakal". Sisanya saya salin dari chat.
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Pesan memakai gaya santai yang biasa saya pakai dengan N. dan menjawab sifatnya yang teliti dengan langkah konkret. Balasan N. tidak menunjukkan keberatan. |
+| Objective & state | Tujuannya memindahkan N. dari ragu akan akurasi ke setuju atau memberi syarat. N. menjawab "udah cukup", dengan satu tambahan: tentukan siapa yang mengecek dan mencatat ulang. Tujuan tercapai secara bersyarat. |
+| Repertoire & language | Draf AI saya ubah ke bahasa saya ("nggak tercatat", "diulang di pertemuan berikutnya"), dan klaim akurasi saya lunakkan menjadi "belum tentu 100%". Pilihan kata ini membuat pesan terdengar sebagai suara saya, bukan suara AI. |
+| Response & adaptation | N. menerima jawaban dan menambah satu saran. Saran itu belum saya jawab saat bukti ini dicatat, jadi adaptasi lanjutan belum ada. |
+| Agreement/action | N. setuju bahwa dua langkah itu cukup, tetapi belum ada kesepakatan tentang siapa yang mengecek dan mencatat ulang. Tindak lanjut itu masih terbuka. |
+| Relationship outcome | N. membalas dengan ramah dan konstruktif ("Selebihnya udah oke kok menurutku!"). Relasi tetap terbuka untuk membahas penanggung jawab. |
+
+## Penggunaan AI
+
+- Alat dan peran AI: Claude, sebagai kopilot (penyusun draf) untuk balasan ke N., dan untuk menyusun struktur halaman portofolio ini dan spesifikasi kopilot. Tidak ada alat AI lain.
+- Prompt atau instruksi penting: saya meminta Claude segera menyiapkan pesan yang siap kirim, dengan konteks keraguan N. dari Minggu 10 (lihat tabel draf, prompt, output, dan revisi).
+- Bagian output yang digunakan, diubah, atau ditolak: opsi A dan C dipakai, opsi B dan D ditolak, seluruh kalimat ditulis ulang ke bahasa saya, dan dua klaim tentang akurasi saya ubah.
+- Pemeriksaan accuracy, privacy, dan authority: klaim kepastian akurasi dihapus, data hanya memakai inisial N., dan saya mengirim pesan sendiri. Satu kekeliruan, kata "kemarin", lolos dari pemeriksaan saya.
+- Yang tetap saya pelajari sebagai manusia: Celah yang paling penting justru ditemukan N., bukan oleh AI maupun draf saya, yaitu siapa yang bertanggung jawab mengecek dan mencatat ulang. Pertanyaan "siapa" hanya muncul dari percakapan dengan orangnya.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** N. menilai dua langkah (tandai "tidak tercatat" dan ulang pencatatan) sudah cukup, dan menyarankan agar ditentukan siapa yang mengecek dan mencatat ulang supaya tidak kelewat.
+
+**Adaptation/replay:** Belum dilakukan saat bukti ini dicatat. Rencana: menjawab saran N. dengan menyebut siapa penanggung jawabnya.
+
+**Next practice:** Setiap kali saya menawarkan langkah ke orang lain, saya menuliskan siapa yang melakukannya dan kapan, sebelum pesan dikirim.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Tiga lapis komunikasi N. dipetakan dan nada pesan sesuai karakternya. |
+| Objective & State | 4 | N. menjawab "udah cukup", dengan satu syarat tambahan. |
+| Repertoire, Language & AI | 4 | Peran AI dan batasnya jelas, draf direvisi ke suara saya, tetapi saya tidak menulis draf sendiri dulu dan satu kekeliruan ("kemarin") lolos. |
+| Response & Adaptation | 4 | Satu putaran. Saran N. soal penanggung jawab belum saya jawab. |
+| Agreement, Action & Relationship | 4 | N. setuju langkahnya cukup dan relasi tetap hangat, tetapi penanggung jawab belum disepakati. |
+
+**Total:** 20 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20
+**Evidence yang mendukung:** —
+**Prioritas perbaikan:** —
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

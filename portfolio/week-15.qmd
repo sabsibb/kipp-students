@@ -1,8 +1,8 @@
 ---
 title: "Capstone Performance Portfolio"
 week: 15
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "20"
 assessor_score: "—"
 description: "Integrated person-centered communication performance."
 categories: [Assessment, Capstone]
@@ -22,4 +22,108 @@ Mengintegrasikan person, character, objective, state, repertoire, language, resp
 [Buka contoh fiktif Minggu 15](../examples/week-15.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Performance yang dipilih:** deliberasi komunitas di grup WhatsApp pada 6 Desember 2026, kira-kira pukul 10.13 sampai 10.40 WIB, tentang kebisingan di lingkungan kos ([Minggu 12](week-12.qmd)). Pola yang sama muncul di negosiasi banyak pihak tentang HP di kelas ([Minggu 11](week-11.qmd)). Evidence pendukung berasal dari [Minggu 10](week-10.qmd), [Minggu 13](week-13.qmd), dan [Minggu 14](week-14.qmd).
+
+**Catatan lingkup:** Capstone ini merangkum evidence yang sudah ada di Minggu 10 sampai 14. Saya tidak menambahkan performance baru untuk Minggu 15. Kutipan dan jam pesan mengacu pada screenshot di Lampiran Minggu 12, dan di sini hanya diringkas.
+
+## Evidence
+
+::: {.evidence-block}
+**Person, character, dan state map.**
+
+| Pemeran | Peran | Posisi kekuasaan | State awal |
+|---|---|---|---|
+| Saya | Fasilitator, bukan pemilik aturan | Memandu proses | Ingin pilot yang bisa dijalankan tanpa menyalahkan satu pihak |
+| N. | Pengelola kos | Tinggi | Ingin aturan yang adil dan jelas |
+| A | Penghuni yang terganggu | Sedang | Merasa terganggu, belum pernah bicara langsung ke yang berisik |
+| B | Penghuni yang sering berkumpul | Rendah sampai sedang | Tidak sadar suaranya terdengar ke kamar lain |
+| C | Penghuni berjadwal berbeda | Rendah | Khawatir aturan terlalu ketat |
+
+**Objective:** memandu deliberasi sampai ada kesepakatan pilot yang bisa dijalankan dan dievaluasi, dengan mencatat hal yang belum disepakati. Semua pemeran adalah teman, sehingga konflik tajam tidak muncul. Itu keterbatasan evidence ini.
+
+**Performance plan.** Rencana fasilitasi disusun dengan bantuan Claude dan terdiri dari: pembukaan, fakta-cerita-posisi, kebutuhan di balik tuntutan, reframing, pembuatan opsi tanpa menilai, memunculkan suara pihak yang rentan, lalu kesepakatan pilot dan evaluasi. Pertanyaan yang dipakai saya tulis dengan kata-kata sendiri.
+
+**Decisive adaptation (10.28 sampai 10.36).** Saya melihat A dan B berbicara paling awal, sedangkan C berbicara dengan nada paling khawatir. Pada 10.28 saya bertanya khusus kepada C tentang penerapan aturan. C menjawab (10.29) bahwa jam tenang bisa terlalu kaku bagi penghuni berjadwal berbeda. N. lalu membedakan aktivitas biasa dari kegiatan yang menimbulkan suara berlebihan (10.30). Hasilnya, kebutuhan mendesak masuk sebagai pengecualian di rangkuman saya (10.36), dan jam tenang tidak menjadi larangan mutlak. Pola serupa terjadi di Minggu 11: pertanyaan langsung ke C (09.35) memunculkan kekhawatiran tentang dosen pengganti (09.36), dan B menjawab bahwa informasinya akan disampaikan ke dosen pengganti.
+
+**Kesepakatan.** Uji coba jam tenang kos pada 7 sampai 20 Desember 2026: jam tenang pukul 22.00 sampai 07.00, berkumpul di area bersama sampai pukul 21.30, kebutuhan mendesak tetap diperbolehkan dengan menjaga suara, dan gangguan serius disampaikan ke pengelola secara pribadi. Evaluasi bersama 21 Desember 2026 berdasarkan catatan keluhan dan hasil form. Tiap pihak punya tindakan sendiri: N. menyampaikan aturan dan mencatat keluhan, B membubarkan kegiatan berkumpul pukul 21.30, A mengeluh lewat jalur pribadi dulu, dan C memakai headset serta menjaga volume saat telepon malam.
+
+**Specific disagreement dan hal terbuka.** Tidak ada penolakan eksplisit di chat, dan itu kelemahan karena kesepakatan tercapai cepat. Hal yang belum jelas: siapa yang membuat form (usulan B), serta waktu dan tempat evaluasi 21 Desember. Penerimaan akhir (10.37): B setuju selama aturan berlaku untuk semua, dan C setuju dengan pengecualian kondisi tertentu.
+
+**Relationship outcome.** Tidak ada pihak yang tampak terpaksa atau dibungkam di chat. A mengakui belum pernah bicara langsung dan B menyadari suaranya mungkin terdengar. Karena semuanya teman, hasil ini perlu dibaca hati-hati.
+
+**Observer feedback dan replay.**
+
+| Sumber | Ringkasan | Tindak lanjut |
+|---|---|---|
+| A, B, N., C (Minggu 12) | Keempatnya memberi feedback positif dengan saran: jalur keluhan pribadi dijalankan, ada pengingat sebelum jam tenang, semua pihak menjalankan kesepakatan, dan pengecualian kondisi mendesak ditulis jelas | Pengecualian sudah masuk rangkuman. Saran lain belum diuji |
+| Dua penilai analogi (Minggu 13) | Analogi pintu diketuk dinilai sedikit dramatis, lalu analogi revisi dinilai 3, dengan masukan transisi mendadak | Analogi dan transisi diganti di Format B (replay di konteks lain) |
+| N. (Minggu 14) | Dua langkah evaluasi dinilai cukup, tetapi perlu ditentukan siapa yang mengecek dan mencatat ulang | Belum saya jawab |
+
+Replay fasilitasi deliberasi kos belum dilakukan.
+
+**AI critique.**
+
+| Minggu | Yang dibuat AI | Yang saya periksa, ubah, atau tolak |
+|---|---|---|
+| 10 | Jawaban atas tiga pertanyaan N. berasal dari saran AI | Saya ambil apa adanya dan mengungkapkannya di Penggunaan AI, sehingga itu bukan suara saya sepenuhnya |
+| 11 | Naskah simulasi dan teks yang dirapikan GPT | Tidak dipakai sebagai evidence. Percakapan nyata dan screenshot menjadi acuan |
+| 12 | Tiga kalimat bingkai serangan dan daftar pertanyaan fasilitasi | Dua bingkai saya pakai hampir apa adanya, bingkai ketiga dan pertanyaan lain saya ubah |
+| 13 | Draf empat format dan analogi pintu diketuk | Analogi dinilai dramatis oleh penilai, lalu diganti dan diuji ulang |
+| 14 | Draf balasan ke N. dengan opsi A sampai D | Saya pilih A dan C, tulis ulang ke bahasa saya, ubah klaim akurasi. Kata "kemarin" dari draf AI lolos dari pemeriksaan saya |
+
+Kesimpulan kritis saya: di Minggu 10 dan 12 saya terlalu sering memakai saran AI hampir apa adanya. Baru di Minggu 13 dan 14 revisi saya benar-benar mengubah isi dan klaimnya. Keputusan dan pengiriman pesan selalu saya yang lakukan, dan data selalu memakai inisial atau peran, bukan nama lengkap.
+
+**Refleksi.** Satu celah muncul berulang dari Minggu 10 sampai 14, yaitu penanggung jawab tindakan yang belum jelas. Di Minggu 10 keraguan N. adalah siapa yang memastikan dosen mencatat. Di Minggu 11 dan 12 pembuat form belum ditetapkan. Di Minggu 14 N. kembali bertanya siapa yang mengecek dan mencatat ulang. Saya pintar membuka ruang bagi pihak yang rentan (C), tetapi kurang menutup percakapan dengan "siapa melakukan apa dan kapan". Latihan berikutnya: sebelum menutup, saya menuliskan nama pelaksana dan tenggat untuk setiap langkah.
+
+**Lampiran.** Screenshot chat tersedia di Lampiran [Minggu 12](week-12.qmd), [Minggu 13](week-13.qmd), dan [Minggu 14](week-14.qmd). Capstone ini tidak menambah screenshot baru.
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Empat peran dengan kuasa dan kebutuhan berbeda, saya sebagai fasilitator, bukan pemilik aturan. Keterbatasan: semua pemeran adalah teman. |
+| Objective & state | State awal tiap pihak terlihat di chat (10.16 sampai 10.18) dan bergeser ke kesediaan menjalankan tugas masing-masing (10.31 sampai 10.33). |
+| Repertoire & language | Pertanyaan asumsi, reframing, opsi tanpa menilai, dan rangkuman. Di Minggu 13 dan 14 saya mengganti analogi dan klaim akurasi dari draf AI. |
+| Response & adaptation | Pertanyaan khusus ke C mengubah kesepakatan (pengecualian kondisi mendesak). Replay fasilitasi belum dilakukan. |
+| Agreement/action | Pilot punya tanggal, jam, tindakan per pihak, dan jadwal evaluasi. Kelemahan: pembuat form dan waktu evaluasi belum ditetapkan, tidak ada dissent, dan belum ada bukti tindakan nyata sesudah chat. |
+| Relationship outcome | Feedback positif dan memuat saran, tetapi sumbernya teman, jadi nilainya terbatas. |
+
+## Penggunaan AI
+
+- Alat dan peran AI: Claude, dipakai untuk berdiskusi, menyusun struktur, usulan bingkai dan pertanyaan fasilitasi, draf empat format (Minggu 13), dan draf balasan (Minggu 14). GPT sempat dipakai di Minggu 11 untuk merapikan teks percakapan.
+- Prompt atau instruksi penting: meminta AI merujuk lembar kerja yang ada, tidak mengarang respons atau evidence, dan memakai hanya angka dari essay final Group 3.
+- Bagian output yang digunakan, diubah, atau ditolak: lihat tabel AI critique di atas.
+- Pemeriksaan accuracy, privacy, dan authority: nama teman diganti peran atau inisial, angka survei dicocokkan dengan essay, dan screenshot menjadi acuan karena teks yang ditempel ke AI bukan ekspor mentah.
+- Yang tetap saya pelajari sebagai manusia: Pertanyaan "siapa yang bertanggung jawab" hanya muncul dari percakapan dengan orangnya. AI dan draf saya melewatkannya, sedangkan N. menemukannya.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** lihat tabel observer feedback di atas.
+
+**Adaptation/replay:** Replay deliberasi kos belum dilakukan. Replay yang sudah ada adalah penggantian analogi di Minggu 13, yang diuji ke penilai kedua (skor 3 dan 3).
+
+**Next practice:** Sebelum menutup percakapan, saya menuliskan siapa yang melakukan setiap langkah dan kapan, lalu menanyakannya kepada pihak yang bersangkutan. Untuk kasus N., saya membalas saran penanggung jawab itu.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Peran, kuasa, dan state awal dipetakan, tetapi semua pemeran teman. |
+| Objective & State | 4 | State bergeser ke kesediaan menjalankan pilot, tanpa dissent. |
+| Repertoire, Language & AI | 4 | Reframing, opsi, dan revisi draf AI di Minggu 13 dan 14. Minggu 10 dan 12 terlalu dekat dengan saran AI. |
+| Response & Adaptation | 4 | Pertanyaan ke C mengubah kesepakatan. Replay deliberasi belum ada. |
+| Agreement, Action & Relationship | 4 | Pilot lengkap di atas kertas, tetapi penanggung jawab form dan waktu evaluasi belum ditetapkan, tanpa dissent dan tanpa bukti tindakan nyata. |
+
+**Total:** 20 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20
+**Evidence yang mendukung:** —
+**Prioritas perbaikan:** —
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
