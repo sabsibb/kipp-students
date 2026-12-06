@@ -1,8 +1,8 @@
 ---
 title: "Community Communication Challenge"
 week: 12
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "20"
 assessor_score: "—"
 description: "Framing, deliberation, sufficient agreement, dan collective action."
 categories: [Community, Deliberation]
@@ -22,4 +22,154 @@ Memfasilitasi community communication melintasi perbedaan dan power menuju actio
 [Buka contoh fiktif Minggu 12](../examples/week-12.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** 6 Desember 2026, grup WhatsApp, kira-kira pukul 10.55 sampai 12.10 WIB.
+
+**Catatan sumber:** Kutipan dan ringkasan di bawah saya salin dari chat WhatsApp dengan nama teman diganti peran. Ejaan dan tanda baca bisa berbeda dari aslinya. Acuan utamanya adalah screenshot di Lampiran.
+
+**Isu komunitas:** Kebisingan di lingkungan kos pada malam hari.
+
+**Persons dan peran:**
+
+| Pemeran | Peran | Posisi kekuasaan |
+|---|---|---|
+| Saya | Fasilitator | Memandu proses |
+| N. | Pengelola kos | Tinggi: membuat dan menegakkan aturan |
+| A | Penghuni yang terganggu | Sedang: bisa mengeluh |
+| B | Penghuni yang sering berkumpul | Rendah sampai sedang: akan dibatasi aturan |
+| C | Penghuni dengan jadwal berbeda | Rendah: mudah dianggap melanggar |
+
+**Objective dan initial state:** Objective: memandu deliberasi sampai ada kesepakatan pilot yang bisa dijalankan dan dievaluasi, tanpa menyalahkan satu pihak. State awal: belum ada aturan jam tenang yang disepakati, A merasa terganggu, B tidak sadar suaranya terdengar, C khawatir aturan terlalu ketat.
+
+## Evidence
+
+::: {.evidence-block}
+**Peta komunitas: fakta, cerita, nilai, dan posisi.** Isi dari ucapan pemeran di chat (11.19 sampai 11.28).
+
+| Pihak | Posisi | Fakta | Cerita atau interpretasi | Nilai atau kebutuhan | Kekuasaan |
+|---|---|---|---|---|---|
+| Pengelola (N.) | Aturan adil, jelas, dan tidak perlu terus menegur | Pernah menerima keluhan, belum ada aturan jam tenang yang disepakati | Tidak bisa langsung menyalahkan satu pihak karena sumber suara belum tentu sama | Kenyamanan bersama, mencegah konflik antar penghuni | Tinggi |
+| A | Kos lebih tenang pada malam hari | Terdengar obrolan keras dan musik dari area bersama sampai kamar, sulit istirahat sebelum kelas pagi | Sempat mengira yang berisik tidak peduli, padahal belum pernah bicara langsung | Istirahat yang cukup | Sedang |
+| B | Tetap boleh berkumpul dan mengobrol | Kadang berkumpul di area bersama, tidak setiap malam, tidak sadar suara sampai kamar lain | Mengira selama di area bersama dan tidak larut, tidak masalah | Nyaman tinggal, waktu santai | Rendah sampai sedang |
+| C | Aturan tidak terlalu ketat | Kadang pulang malam atau menelepon keluarga | Khawatir dianggap melanggar | Menjalani aktivitas tanpa merasa bersalah | Rendah |
+
+**Bingkai masalah (tiga bingkai serangan dan hasilnya).** Tiga bingkai serangan diajukan saya (dibantu usulan Claude, dua di antaranya diambil hampir apa adanya), lalu empat peserta mengubahnya.
+
+| No | Bingkai serangan | Bingkai kolaboratif dari peserta |
+|---|---|---|
+| 1 | "Penghuni yang suka nongkrong nggak peduli sama orang lain." | A: bagaimana tetap punya aktivitas bersama tanpa mengganggu yang sedang istirahat |
+| 2 | "Orang yang gampang terganggu terlalu sensitif." | B: bagaimana membuat aturan jam tenang tanpa melarang bersosialisasi |
+| 3 | "Pengelola cuma bikin aturan setelah ada yang protes." | N.: bagaimana membuat aturan yang jelas dan berlaku untuk semua, bukan hanya yang pernah dikeluhkan |
+| Tambahan | | C: bagaimana menjaga ketenangan tanpa mengabaikan penghuni dengan jadwal berbeda |
+
+Bingkai yang dipilih: saya tidak menegaskan satu bingkai bersama. Keempatnya dipakai sebagai dasar mencari opsi. Itu kelemahan, karena kelompok tidak menyepakati satu rumusan masalah.
+
+**Opsi dan trade-off (tujuh opsi).**
+
+| No | Opsi | Diusulkan oleh | Catatan keuntungan dan kerugian dari diskusi |
+|---|---|---|---|
+| 1 | Jam tenang malam hari | A (11.44) | Jelas, tetapi C khawatir terlalu kaku dan B menyebut tidak semua suara disengaja |
+| 2 | Area bersama boleh dipakai ngobrol sampai jam tertentu | B (11.42) | Tidak melarang bersosialisasi, tetapi perlu batas waktu |
+| 3 | Pengingat aturan di area bersama dan grup WhatsApp, keluhan lewat jalur pribadi ke pengelola | N. (11.46) | Mengurangi teguran berulang |
+| 4 | Telepon mendesak pakai headset dan bicara pelan | C (11.48) | Kebutuhan mendesak tetap bisa dilakukan |
+| 5 | Kumpul yang ramai diberi tahu dulu di grup | B (11.52) | Penghuni lain bisa bersiap |
+| 6 | Teguran secara pribadi, tidak menyebut nama di grup | A (11.50) | Menjaga martabat, tetapi bergantung kemauan penghuni |
+| 7 | Form singkat untuk masukan penghuni | B (11.54) | Memberi jalur bagi yang tidak nyaman mengeluh langsung |
+
+**Jalannya deliberasi.**
+
+| Tahap | Yang saya lakukan | Respons |
+|---|---|---|
+| Pembukaan | Menyebut isu, peran, dan meminta mereka tidak langsung setuju (10.55) | Tiga orang menyatakan siap (11.17 sampai 11.18) |
+| Fakta, cerita, dan posisi | Bertanya apa yang terjadi, apa yang diinginkan, dan bagaimana mereka melihat pihak lain (10.55), lalu bertanya asumsi yang mungkin belum tentu benar (11.30) | A dan B mengakui asumsi mereka (11.19 dan 11.23) |
+| Nilai | Meminta kebutuhan di balik tuntutan (11.30) | Empat pihak menyebut kebutuhan (11.32 sampai 11.38) |
+| Reframing | Memberi tiga kalimat serangan dan meminta diubah jadi "Bagaimana kita bisa…" (11.40) | Empat bingkai kolaboratif (11.40 sampai 11.42) |
+| Menciptakan opsi | Meminta ide tanpa menilai (11.42) | Enam opsi sampai 11.52 |
+| Parafrasa netral | Merangkum kebutuhan A, B, dan C tanpa menyalahkan (11.30, 11.54) | Tidak ada tanda memanas di chat |
+| Memunculkan suara sunyi | Bertanya khusus ke C soal penerapan (11.48) | C menyampaikan kekhawatiran jam tenang terlalu kaku (11.50) |
+| Kesepakatan pilot | Meminta pembagian tugas, indikator, tombol darurat, dan jadwal evaluasi (11.54 sampai 12.04) | Tiap pihak menyebut tugasnya |
+
+**Safeguard.** A dan B berbicara paling awal (11.19 dan 11.23), sedangkan C berbicara dengan nada paling khawatir. Saya menanyai C secara khusus di 11.48 karena kebutuhannya paling rentan terhadap aturan kaku. Jawaban C (11.50) membuat N. membedakan aktivitas biasa dari kegiatan yang menimbulkan suara berlebihan (11.52), dan kebutuhan mendesak dimasukkan sebagai pengecualian di rangkuman saya (11.54).
+
+**Kesepakatan pilot.**
+
+| Isi | Rincian |
+|---|---|
+| Nama pilot | Uji coba jam tenang kos (nama ini dari saya, tidak ditetapkan di chat) |
+| Durasi | Senin, 7 Desember sampai Minggu, 20 Desember 2026 |
+| Aturan | Jam tenang pukul 22.00 sampai 07.00. Kegiatan berkumpul di area bersama sampai pukul 21.30. Kebutuhan mendesak tetap diperbolehkan dengan menjaga suara. |
+| Risiko terbesar | Jam tenang terlalu kaku bagi penghuni dengan jadwal berbeda (C) |
+| Tindakan darurat | Gangguan serius atau masalah mendesak langsung disampaikan ke pengelola secara pribadi, tanpa menunggu evaluasi |
+| Evaluasi bersama | 21 Desember 2026, berdasarkan catatan keluhan dan hasil form. Waktu dan tempat tidak ditetapkan di chat. |
+
+| Pihak | Tindakan | Tenggat | Definisi selesai |
+|---|---|---|---|
+| Pengelola (N.) | Menyampaikan aturan ke semua penghuni, mencatat keluhan beserta waktu dan lokasi suara, menerima keluhan pribadi | 7 sampai 20 Desember | Aturan tersampaikan dan catatan keluhan tersedia saat evaluasi |
+| B | Membubarkan atau menenangkan kegiatan berkumpul pukul 21.30 dan memberi tahu temannya | Selama uji coba | Tidak ada kegiatan ramai setelah 21.30 |
+| A | Menyampaikan keluhan lewat jalur pribadi dulu | Selama uji coba | Keluhan tidak disampaikan di grup dengan menyebut nama |
+| C | Memakai headset dan menjaga volume saat telepon malam | Selama uji coba | Telepon malam tetap berjalan tanpa mengganggu |
+
+Dissent dan hal terbuka: tidak ada penolakan eksplisit, dan itu kelemahan karena kesepakatan tercapai cepat. Hal yang belum jelas: siapa yang membuat form dari usulan B, serta waktu dan tempat evaluasi 21 Desember, tidak ditetapkan di chat. Penerimaan akhir (12.09): B setuju selama aturan berlaku untuk semua, C setuju dengan pengecualian kondisi tertentu.
+
+**Review relasi.** Tidak ada pihak yang tampak terpaksa atau dibungkam di chat. A mengakui belum pernah bicara langsung, dan B menyadari suaranya mungkin terdengar. Keterbatasan: semua pemeran adalah teman dan tidak ada konflik tajam.
+
+**Lampiran.**
+![Screenshot chat grup](week-12-bukti.jpeg){width=80%}
+
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Empat peran dengan kuasa dan kebutuhan berbeda (pengelola, penghuni terganggu, penghuni berkumpul, penghuni berjadwal beda). Keterbatasan: semuanya teman. |
+| Objective & state | State awal tiap pihak terlihat di 11.19 sampai 11.28, dan bergerak ke kesediaan menjalankan tugas masing-masing di 11.54 sampai 12.04. |
+| Repertoire & language | Saya memakai pertanyaan asumsi (11.30), reframing dengan tiga bingkai (11.40), opsi tanpa menilai (11.42), dan rangkuman kesepakatan (11.54). Dua bingkai awal berasal dari usulan Claude. |
+| Response & adaptation | Setelah C menyampaikan kekhawatiran soal jam tenang yang kaku, pembahasan bergeser dan pengecualian kondisi mendesak masuk ke kesepakatan. Kelemahan: tidak ada satu bingkai bersama yang ditegaskan. |
+| Agreement/action | Pilot punya tanggal, jam, tindakan per pihak, tindakan darurat, dan jadwal evaluasi. Kelemahan: pembuat form belum ditetapkan, waktu dan tempat evaluasi belum ada, tidak ada dissent. |
+| Relationship outcome | Keempat feedback positif dan memuat saran. Karena semuanya teman, penilaian itu perlu dibaca hati-hati. |
+
+## Penggunaan AI
+
+- Alat dan peran AI: Claude, dipakai untuk berdiskusi, menyusun struktur peta komunitas, usulan isu dan peran, tiga kalimat bingkai serangan, dan daftar pertanyaan fasilitasi.
+- Prompt atau instruksi penting: meminta AI merujuk lembar kerja Bab 12 serta tidak mengarang respons atau evidence.
+- Bagian output yang digunakan, diubah, atau ditolak: usulan isu dan dua bingkai serangan saya pakai hampir apa adanya, bingkai ketiga saya ubah, dan pertanyaan lain saya tulis dengan kata-kata sendiri. Satu percobaan chat lain tentang topik berbeda tidak saya pakai sebagai evidence.
+- Pemeriksaan accuracy, privacy, dan authority: nama teman diganti peran, tanggal 7 dan 20 Desember 2026 dicocokkan dengan hari (Senin dan Minggu), dan teks yang ditempel ke AI bukan ekspor mentah sehingga screenshot menjadi acuan.
+- Yang tetap saya pelajari sebagai manusia: Mendengarkan kebutuhan orang yang berbeda dan tidak terburu-buru menentukan siapa yang salah.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima (dari chat, format "Ketika kamu…"):**
+
+| Dari | Ringkasan feedback |
+|---|---|
+| A | Ketika saya membahas aturan tanpa langsung menyalahkan, ia merasa masalah lebih enak dibicarakan. Saran: jalur keluhan pribadi benar-benar dijalankan. |
+| B | Ketika saya tetap memberi ruang berkumpul, ia merasa kebutuhannya dipertimbangkan. Saran: beri pengingat sebelum jam tenang dimulai. |
+| N. | Ia melihat masalah bisa diselesaikan bersama tanpa larangan. Saran: semua pihak benar-benar menjalankan kesepakatan selama uji coba. |
+| C | Ketika saya memberi ruang membicarakan penghuni berjadwal berbeda, ia merasa diperhatikan. Saran: pengecualian kondisi mendesak ditulis jelas. |
+
+**Adaptation/replay:** Belum dilakukan.
+
+**Next practice:** Sebelum menutup deliberasi, saya menetapkan satu bingkai masalah bersama dan siapa yang membuat form, serta waktu dan tempat evaluasi.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Empat peran dengan kuasa berbeda, tetapi semuanya teman. |
+| Objective & State | 4 | State awal dan pergeserannya terlihat di chat. |
+| Repertoire, Language & AI | 4 | Reframing, opsi tanpa menilai, dan rangkuman. Dua bingkai awal dari Claude. |
+| Response & Adaptation | 4 | Menyasar C secara khusus dan kesepakatan menyesuaikan, tetapi tidak ada satu bingkai bersama. |
+| Agreement, Action & Relationship | 4 | Pilot lengkap (tanggal, tombol darurat, evaluasi), tetapi tanpa dissent dan pembuat form belum jelas. |
+
+**Total:** 20 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20
+**Evidence yang mendukung:** —
+**Prioritas perbaikan:** —
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

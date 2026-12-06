@@ -1,8 +1,8 @@
 ---
 title: "Multi-Person Negotiation Challenge"
 week: 11
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "20"
 assessor_score: "—"
 description: "Stakeholder map, interests, options, trade-offs, dan agreement."
 categories: [Negotiation, Stakeholder]
@@ -22,4 +22,142 @@ Memfasilitasi beberapa person dengan objective, constraint, authority, dan state
 [Buka contoh fiktif Minggu 11](../examples/week-11.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** 6 Desember 2026, grup WhatsApp, kira-kira pukul 09.21 sampai 09.39 WIB (sekitar 18 menit). Sebelum percakapan ini saya sudah menyusun naskah tertulis dengan bantuan AI, tetapi naskah itu tidak dipakai sebagai evidence. Evidence di bawah berasal dari chat grup yang sungguhan.
+
+**Catatan sumber:** Kutipan dan ringkasan di bawah saya salin dari chat WhatsApp, dengan nama teman diganti peran. Ejaan dan tanda baca bisa berbeda dari aslinya. Acuan utamanya adalah screenshot di Lampiran.
+
+**Persons dan peran:** Teman-teman memerankan empat pihak. Saya fasilitator.
+
+| Pemeran | Peran |
+|---|---|
+| Saya | Fasilitator |
+| N. | Dosen pengampu (teman yang sama dengan Minggu 6, 7, 9, dan 10) |
+| A | Mahasiswa pengguna |
+| B | Koordinator mata kuliah |
+| C | Mahasiswa dengan kebutuhan khusus |
+
+**Objective dan initial state:** Objective: merumuskan kesepakatan uji coba penggunaan HP di kelas yang bisa diterima beberapa pihak, tanpa mencari siapa yang menang. Lihat [Minggu 9](week-09.qmd) dan [Minggu 10](week-10.qmd) untuk riwayat dengan N.
+
+## Evidence
+
+::: {.evidence-block}
+**Peta pemangku kepentingan dan state TAIDA.** Posisi dan kepentingan berasal dari ucapan mereka di chat (09.23 sampai 09.27). Kolom state adalah penilaian saya.
+
+| Pihak | Posisi | Kepentingan | Kendala | State TAIDA awal |
+|---|---|---|---|---|
+| Dosen pengampu (N.) | Mahasiswa lebih fokus saat materi dijelaskan, tidak mau terus menegur | Mahasiswa memahami materi, tanpa pencatatan dan laporan tambahan | Waktu dan beban kerja dosen | Desire bersyarat (riwayat Minggu 9 dan 10) |
+| Mahasiswa (A) | HP tetap boleh dipakai untuk keperluan kuliah (buka materi, mencatat) | Tidak merasa diawasi berlebihan, kadang cuma cek jam atau pesan penting | Takut aturan terlalu ketat | Interest |
+| Koordinator MK (B) | Uji coba di satu kelas tidak boleh langsung meluas ke kelas lain | Konsistensi, jelas bahwa ini masih uji coba | Kesesuaian dengan aturan mata kuliah | Interest |
+| Mahasiswa kebutuhan khusus (C) | Pengecualian dibicarakan langsung dengan dosen | Privasi, tidak jadi bahan perhatian teman | Takut pengecualian menarik perhatian | Interest |
+
+**Kepentingan tersembunyi.**
+
+| Pihak | Yang saya temukan | Dasar di chat |
+|---|---|---|
+| Dosen | Keberatan bukan pada aturan, melainkan pada beban pencatatan dan laporan | 09.25: tidak mau harus mencatat setiap pelanggaran dan membuat laporan |
+| Mahasiswa | Bukan ingin bebas, melainkan tidak mau dicurigai tidak memperhatikan | 09.23 dan 09.26: tidak semua pemakaian HP berarti tidak memperhatikan |
+| Koordinator | Khawatir aturan menyebar ke kelas lain tanpa pembahasan | 09.26 |
+| Mahasiswa kebutuhan khusus | Privasi, dan baru setelah saya tanya langsung muncul kekhawatiran soal dosen pengganti | 09.27 dan 09.36 |
+
+**Common ground.** Semua pihak mendukung mahasiswa lebih fokus saat penjelasan tanpa HP dilarang sepenuhnya, dengan beban tambahan sekecil mungkin, melalui uji coba kecil yang bisa dievaluasi.
+
+**Options dan trade-off.** Opsi-opsi ini muncul dari peserta, bukan dari saya.
+
+| Opsi | Diusulkan oleh | Keuntungan | Kerugian atau catatan |
+|---|---|---|---|
+| Uji coba dua pertemuan, dosen cukup mengingatkan di awal kelas | N. (09.28) | Tanpa pengawasan terus-menerus | Dampak jangka panjang belum terlihat |
+| HP disimpan atau layar dibalik saat dosen menjelaskan, tetap boleh saat diskusi, latihan, atau diminta dosen | A (09.29) | Tidak melarang HP sepenuhnya | Perlu batas waktu yang jelas |
+| Mode senyap atau DND saat dosen menjelaskan | A (09.31) | Mengurangi gangguan notifikasi | B meminta batas waktunya jelas, hanya saat menjelaskan |
+| Uji coba di satu kelas dulu, evaluasi setelah dua pertemuan | B (09.29) | Tidak meluas sebelum ada bukti | Cakupan terbatas |
+| Pengecualian dikomunikasikan langsung ke dosen, tidak di depan kelas | C (09.30) | Menjaga privasi | Perlu diketahui dosen pengganti |
+| Catatan jumlah teguran dari dosen dan evaluasi singkat mahasiswa lewat Google Form | N. (09.33) dan A (09.33) | Evaluasi sederhana | Tetap sedikit menambah kerja dosen |
+
+**Jalannya negosiasi.**
+
+| Tahap | Yang saya lakukan | Respons pihak lain |
+|---|---|---|
+| Pembukaan | Menyebut tujuan, peran, dan meminta mereka tidak langsung setuju bila masih ada yang mengganjal (09.21) | N. menyatakan bisa (09.22) |
+| Menggali kepentingan | Bertanya apa yang paling diinginkan dan dikhawatirkan (09.22), lalu soal beban atau risiko pelaksanaan (09.25) | Empat pihak menyebut keinginan dan kekhawatiran masing-masing |
+| Mengajukan opsi tanpa menilai | Merangkum kebutuhan (tidak membebani dosen, ruang untuk mahasiswa, penerapan jelas) lalu bertanya usulan (09.28) | N., A, B, dan C masing-masing mengusulkan opsi |
+| Menyusun kesepakatan | Menanyakan siapa melakukan apa, kapan, dan tanda selesai (09.32), lalu merangkum kesepakatan (09.35) | Tiap pihak menyebut tugasnya |
+| Memeriksa pihak yang rentan | Bertanya langsung ke C apakah nyaman dan ada yang kurang (09.35) | C menyampaikan kekhawatiran baru: dosen pengganti (09.36). B menjawab informasi akan disampaikan ke dosen pengganti |
+| Feedback | Meminta feedback dengan format "Ketika kamu…" (09.37) | Keempatnya memberi feedback (09.37 sampai 09.39) |
+
+**Agreement dan dissent.**
+
+| Siapa | Melakukan apa | Kapan | Ukuran selesai |
+|---|---|---|---|
+| Koordinator MK (B) | Membantu membuat dan mengecek draf agar sesuai aturan mata kuliah dan disetujui dosen | Sebelum uji coba dimulai | Draf sesuai dan disetujui dosen |
+| Dosen (N.) | Mengingatkan kesepakatan di awal tiap pertemuan dan mencatat jumlah teguran bila ada pelanggaran | Dua pertemuan uji coba | Dua pertemuan dijalankan dan jumlah teguran tercatat |
+| Mahasiswa (A) | Mengikuti kesepakatan dan mengisi evaluasi singkat lewat Google Form | Setelah pertemuan kedua | Evaluasi terisi |
+| Mahasiswa kebutuhan khusus (C) | Menyampaikan kebutuhan langsung ke dosen sebelum uji coba, tanpa izin ulang tiap pertemuan | Sebelum uji coba | Pengecualian berlaku tanpa penjelasan di depan kelas |
+
+Dissent dan hal yang masih terbuka: tidak ada penolakan eksplisit, dan itu kelemahan karena kesepakatan tercapai sangat cepat. Hal yang tetap terbuka: tanggal pelaksanaan belum ditentukan, siapa yang membuat Google Form belum ditetapkan, dan cara memastikan dosen pengganti tahu pengecualian belum dirinci (B hanya menyatakan informasinya akan disampaikan).
+
+**Review relasi.** Tidak ada pihak yang tampak terpaksa atau dibungkam di chat. Saya sengaja bertanya langsung ke C karena kebutuhannya paling rentan, dan itu memunculkan kekhawatiran baru yang tidak muncul sebelumnya. Keterbatasan: semua pemeran adalah teman, tidak ada konflik tajam, dan tiga pesan pertama saya meminta mereka tidak langsung setuju tetapi mereka tetap menyepakati dengan cepat.
+
+**Lampiran.**
+
+![Screenshot chat grup, bagian awal](week-11-bukti1.jpeg){width=80%}
+
+![Screenshot chat grup, lanjutan](week-11-bukti2.jpeg){width=80%}
+
+Screenshot memuat jam dan isi pesan. Bagian saya: ajakan, pertanyaan, rangkuman, dan permintaan feedback. Bagian teman: jawaban per peran dan feedback.
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Empat peran dengan kepentingan berbeda (beban kerja, kebebasan memakai HP, konsistensi, privasi) terlihat jelas di jawaban 09.23 sampai 09.27. Keterbatasan: semua pemeran adalah teman. |
+| Objective & state | Tujuan: kesepakatan uji coba bersama. State awal berbeda-beda (dosen desire bersyarat, tiga lainnya interest) dan bergerak menuju kesediaan melaksanakan tugas masing-masing di 09.32 sampai 09.34. |
+| Repertoire & language | Pertanyaan mengikuti lembar kerja Bab 11 (harapan dan kekhawatiran, usaha tambahan, usulan tanpa penilaian, pembagian tugas, pemeriksaan pihak rentan, feedback). Bahasa santai dan singkat sesuai gaya chat grup. |
+| Response & adaptation | Saya merangkum kebutuhan di 09.28 sebelum meminta usulan, dan bertanya langsung ke C di 09.35, yang memunculkan kekhawatiran dosen pengganti. Saya mencatatnya sebagai hal yang perlu diperhatikan, tetapi belum menjadikannya tugas dengan penanggung jawab. |
+| Agreement/action | Ada penanggung jawab dan ukuran selesai untuk empat pihak, tetapi tanggal belum ditentukan dan pembuat Google Form belum ditetapkan. Belum ada tindakan nyata sesudahnya. |
+| Relationship outcome | Keempat feedback positif dan memuat saran: evaluasi tetap sederhana (N.), aturan tidak terlalu kaku (A), koordinasi diperjelas sebelum mulai (B), pengecualian benar-benar dijalankan (C). Karena semuanya teman, nilai positif itu perlu dibaca hati-hati. |
+
+## Penggunaan AI
+
+- Alat dan peran AI: Claude, dipakai untuk berdiskusi, menyusun pertanyaan fasilitasi, dan format kesepakatan. GPT sempat dipakai untuk merapikan teks percakapan pada tahap naskah awal.
+- Prompt atau instruksi penting: meminta AI merujuk lembar kerja Bab 11 serta tidak mengarang respons atau evidence.
+- Bagian output yang digunakan, diubah, atau ditolak: naskah simulasi awal tidak dipakai sebagai evidence. Pertanyaan fasilitasi dari Claude saya pakai dengan kata-kata sendiri, dan percakapan nyata dikumpulkan kemudian dari teman.
+- Pemeriksaan accuracy, privacy, dan authority: nama teman diganti peran. Teks yang saya tempel ke AI bukan ekspor mentah dan ejaannya sudah berbeda dari aslinya, sehingga screenshot dipakai sebagai acuan.
+- Yang tetap saya pelajari sebagai manusia: Sewaktu saya tanya C, baru muncul kekhawatiran soal dosen pengganti yang tidak ada di jawaban sebelumnya.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima (dari chat, format "Ketika kamu…"):**
+
+| Dari | Ringkasan feedback |
+|---|---|
+| N. (dosen) | Ketika saya mengusulkan uji coba dua pertemuan tanpa pencatatan yang rumit, ia melihat saya mempertimbangkan kondisi dosen. Saran: evaluasi tetap sederhana. |
+| A (mahasiswa) | Ketika saya memberi ruang memakai HP untuk keperluan kuliah, ia merasa pendapat mahasiswa didengar. Saran: aturan jangan terlalu kaku. |
+| B (koordinator) | Ia melihat saya terbuka pada pendapat semua pihak dan memilih uji coba di satu kelas dulu. Saran: koordinasi diperjelas sebelum mulai. |
+| C (kebutuhan khusus) | Ketika saya memberi kesempatan menyampaikan kebutuhan secara pribadi, ia merasa lebih nyaman. Saran: pastikan pengecualian benar-benar dijalankan. |
+
+**Adaptation/replay:** Belum dilakukan.
+
+**Next practice:** Pada percakapan berikutnya, sebelum menutup, saya menetapkan tanggal dan satu penanggung jawab untuk setiap tugas yang tersisa (misalnya pembuat Google Form dan penyampaian ke dosen pengganti).
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Empat peran dan kepentingannya jelas, tetapi semuanya teman. |
+| Objective & State | 4 | Tujuan jelas, state awal dan pergeserannya terlihat di chat. |
+| Repertoire, Language & AI | 4 | Pertanyaan sesuai lembar kerja, bahasa sesuai konteks. Teks percakapan sempat dirapikan AI. |
+| Response & Adaptation | 4 | Merangkum kebutuhan dan memeriksa C secara langsung, tetapi kekhawatiran dosen pengganti belum dijadikan tugas. |
+| Agreement, Action & Relationship | 4 | Penanggung jawab ada, tetapi tanggal belum ditentukan, tidak ada dissent, dan belum ada tindakan nyata. |
+
+**Total:** 20 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20
+**Evidence yang mendukung:** —
+**Prioritas perbaikan:** —
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
