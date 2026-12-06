@@ -96,7 +96,7 @@ Komentar keseluruhan teman: usulannya cukup realistis karena tidak langsung memi
 | State sesudah pitch | Interest bersyarat, dengan keraguan yang bergeser: kekhawatiran soal kebutuhan HP yang berbeda dan keterlibatan mahasiswa tidak muncul lagi, tetapi muncul dua keraguan baru, yaitu cara menegakkan kesepakatan tanpa pengawasan terus-menerus dan batas waktu penjelasan |
 
 **Lampiran.** Tangkapan layar percakapan WhatsApp (pitch versi 1 dan replay):
-![Chat WhatsApp minggu 7](week-07-bukti.jpeg){width=80%}
+![Chat WhatsApp minggu 7](week-07-bukti.png){width=80%}
 :::
 
 ## Analisis komunikasi

@@ -89,7 +89,7 @@ Masukan keseluruhan dari teman pada replay: ketiga pitch cukup mudah dipahami. P
 **Adaptation.** Dari putaran 1 saya mengubah tiga hal: (1) opening pitch 1 diganti dengan situasi yang akrab di kelas sebelum angka survei; (2) pitch 2 tidak lagi langsung menawarkan kesepakatan, tetapi meminta izin melihat kondisi kelas dulu; (3) pitch 3 menyebut batas sampel secara eksplisit dan mengusulkan uji coba di beberapa kelas, bukan langsung kebijakan prodi. Saya belum menjawab masukan tentang kaitan penelitian Glass dan Kang dengan mahasiswa ITB, dan pitch 3 masih menyebutnya tanpa penjelasan.
 
 **Lampiran.** Tangkapan layar percakapan WhatsApp:
-![Chat WhatsApp putaran 1 dengan pitch versi 1](bukti1.jpeg){width=80%}
+![Chat WhatsApp putaran 1 dengan pitch versi 1](week-06-bukti.png){width=80%}
 :::
 
 ## Analisis komunikasi

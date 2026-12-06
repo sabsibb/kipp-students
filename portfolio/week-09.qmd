@@ -1,8 +1,8 @@
 ---
 title: "Desire-State Communication"
 week: 9
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "20"
 assessor_score: "—"
 description: "Current state, desired state, value, evidence, dan risk."
 categories: [TAIDA, Desire]
@@ -22,4 +22,136 @@ Membangun desired state bersama target dan menghubungkannya dengan solution seca
 [Buka contoh fiktif Minggu 9](../examples/week-09.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** 6 Desember 2026. Bentuk simulasi: telepon, dengan lima tahap sesuai lembar kerja Minggu 9. Isi percakapan saya catat tertulis setelah telepon selesai, jadi kutipan di bawah adalah catatan, bukan rekaman atau transkrip kata per kata.
+
+**Persons dan relationship:** N. (teman yang sama dengan Minggu 6 dan 7), memerankan dosen pengampu yang kritis tetapi membutuhkan solusi. Target nyata belum didekati.
+
+**Objective dan initial state:** Objective: membantu target merumuskan sendiri hasil yang ia inginkan di kelasnya (desired state), lalu menilai bersama apakah uji coba kesepakatan penggunaan HP layak diperjuangkan, tanpa menekan target untuk setuju. State awal: interest bersyarat, berdasarkan Minggu 7 ("dosen" bersedia uji coba dua pertemuan, dengan keraguan soal cara menegakkan kesepakatan dan batas waktu penjelasan). Lihat [Problem–Solution Interest Pitch, Minggu 7](week-07.qmd).
+
+## Evidence
+
+::: {.evidence-block}
+**Current dan desired state milik target.**
+
+| | Yang disampaikan target pada Minggu 7 (role-play) | Hasil percakapan Minggu 9 |
+|---|---|---|
+| Current state | Dosen perlu menegur mahasiswa yang memakai HP, dan mahasiswa mudah terdistraksi | Mahasiswa mudah terdistraksi HP dan bisa ketinggalan materi karena mengecek HP (disimpulkan dari ucapan target tentang hasil yang ia inginkan) |
+| Desired state | Suasana kelas lebih kondusif, mahasiswa kurang terdistraksi, dan dosen tidak perlu terus menegur | Mahasiswa lebih fokus mengikuti penjelasan dan tidak ketinggalan materi, tanpa pembatasan berlebihan karena HP kadang dibutuhkan untuk belajar. Target menyebutnya sebagai cara memakai HP dengan bijak tanpa mengganggu fokus. |
+
+Kolom tengah berasal dari respons teman pada Minggu 7 dan hanya menjadi hipotesis. Kolom kanan saya peroleh dengan bertanya langsung pada tahap 1. Ada selisih dengan hipotesis: target tidak menyebut dosen yang tidak perlu menegur sebagai tujuan utama, melainkan fokus mahasiswa tanpa pembatasan berlebihan, dan keraguannya justru tentang efektivitas serta tambahan kerja dosen.
+
+**Feature–benefit–value–outcome chain.**
+
+| Fitur | Manfaat | Nilai bagi dosen | Outcome yang diinginkan |
+|---|---|---|---|
+| Kesepakatan kelas yang dibuat bersama mahasiswa di awal, dengan waktu fokus menyimak dan waktu memakai HP untuk akademik | Aturan jelas tanpa melarang HP | Dosen tidak perlu menegur terus-menerus | Kelas lebih kondusif dan mahasiswa lebih fokus saat penjelasan |
+| Pengecualian untuk kebutuhan khusus | Mahasiswa yang memang butuh HP tetap bisa belajar | Dosen tidak dianggap tidak adil | Kesepakatan lebih mudah diterima |
+| Uji coba dua pertemuan lalu evaluasi bersama | Risiko kecil dan keputusan berdasarkan hasil di kelas | Dosen tidak berkomitmen permanen | Keputusan melanjutkan atau berhenti berdasar bukti |
+
+**Risk dan evidence threshold.**
+
+| Risiko | Mitigasi (rencana, belum terbukti) | Evidence yang dibutuhkan target sebelum berkomitmen |
+|---|---|---|
+| Mahasiswa awalnya patuh lalu kembali ke kebiasaan lama | Kesepakatan dibuat bersama mahasiswa, ditinjau di pertemuan kedua | Hasil uji coba dua pertemuan |
+| Dosen sulit memastikan kesepakatan diikuti tanpa terus mengingatkan, dan solusi menambah kerja dosen | Kesepakatan dibuat di awal sehingga mahasiswa ikut bertanggung jawab, dan dosen cukup menegur bila perlu tanpa mengawasi satu per satu (jawaban saya setelah simulasi, belum terbukti). Efektivitasnya akan diuji lewat uji coba dua pertemuan | Evaluasi dari uji coba |
+| Mahasiswa lupa mengaktifkan DND atau diam-diam tetap membuka HP | Belum ada mitigasi selain evaluasi uji coba. Masih terbuka | Hasil uji coba |
+| Kesepakatan hanya berlaku di awal lalu tidak konsisten | Evaluasi bersama dosen dan mahasiswa setelah dua pertemuan | Hasil evaluasi |
+| Batas waktu penjelasan tidak jelas | Belum dijawab. Perlu dirumuskan sebelum uji coba | Contoh alur pelaksanaan |
+| Data survei hanya 30 responden | Disebut jujur di setiap pitch dan uji coba dijadikan langkah awal | Data dari lebih banyak mahasiswa |
+
+**Tangga bukti yang dipilih.**
+
+- Bukti A (Tingkat 1, klaim logis dan mekanisme): kesepakatan kelas bekerja dengan mengurangi pemicu pengecekan HP saat penjelasan, sementara kebutuhan akademik tetap terlayani. Keterbatasan: ini penalaran, belum diuji di kelas nyata.
+- Bukti B (Tingkat 4, data skala kecil dengan batas konteks): survei Group 3 (2026), 30 mahasiswa ITB: 18 (60%) pernah melewatkan penjelasan karena mengecek HP, 14 (46,7%) memakai HP untuk akademik, dan hanya 6 (20%) memilih aturan lebih ketat. Keterbatasan: sampel kecil, non-acak, dan berdasarkan laporan diri.
+
+**Antisipasi keberatan dan respons.**
+
+1. Keberatan usaha: "Ini merepotkan saya sebagai dosen." Respons: kesepakatannya dibuat satu kali di awal dan dibahas singkat, bukan aturan yang perlu diawasi terus. Saya akui beban ini nyata dan akan menanyakan bagian mana yang paling memberatkan.
+2. Keberatan biaya atau pengorbanan: "Waktu kelas saya terbatas." Respons: pembahasan kesepakatan hanya beberapa menit di awal, dan uji coba hanya dua pertemuan sehingga mudah dihentikan. Saya tidak menjanjikan waktu yang pasti sebelum mengetahui kondisi kelasnya.
+3. Keberatan risiko: "Bagaimana kalau mahasiswa tidak patuh?" Respons: itu risiko yang nyata dan belum terbukti teratasi. Karena itu saya mengusulkan uji coba kecil dengan evaluasi, bukan aturan permanen, dan saya terbuka pada perubahan berdasarkan hasilnya.
+
+**Simulasi dan respons.** Simulasi mengikuti lima tahap, dengan teman memerankan dosen yang kritis dan membutuhkan solusi.
+
+| Tahap | Yang saya sampaikan (dari catatan) | Respons target (ringkasan) |
+|---|---|---|
+| Pembuka | Tidak tercatat | Menyatakan akan bersikap kritis karena ingin solusi yang benar-benar bisa diterapkan di kelas, bukan hanya bagus di teori, dan akan memotong bila ada yang kurang meyakinkan. Keraguan awalnya: apakah solusinya efektif dan tidak menambah kerjaan dosen. |
+| 1. Jembatan batin | Menyebut temuan survei (18 dari 30 mahasiswa ITB pernah ketinggalan penjelasan karena mengecek HP), lalu bertanya perubahan apa yang paling ia inginkan di kelas. | Hasil yang diinginkan: mahasiswa lebih fokus mengikuti penjelasan dan tidak ketinggalan materi karena mengecek HP, tanpa terlalu membatasi karena HP kadang dibutuhkan untuk belajar. |
+| 2. Demonstrasi mekanisme | Menyambung ucapannya: ia ingin mahasiswa fokus tanpa HP dilarang sepenuhnya. Idenya kesepakatan di awal kelas: HP disimpan atau DND saat dosen menjelaskan, tetap boleh untuk aktivitas akademik, ada pengecualian kebutuhan khusus, dan dievaluasi bersama setelah dua pertemuan. | Menangkap idenya sebagai kesepakatan bersama, bukan larangan, dan cukup setuju. Keberatan: bagaimana kalau mahasiswa lupa mengaktifkan DND atau diam-diam tetap membuka HP, dan apakah dosen harus terus mengawasi, karena khawatir menjadi kerja tambahan. |
+| 3. Bukti dan risiko | Menyebut dua dasar: mekanisme tadi dan survei 30 mahasiswa (6 orang atau 20% setuju aturan ketat, 14 orang atau 46,7% memakai HP untuk keperluan akademik). Saya mengakui surveinya kecil, belum dicoba di kelas, dan saya belum tahu apakah mahasiswa akan konsisten menjalankannya. | Menilai wajar bahwa mayoritas tidak menginginkan aturan terlalu ketat. Keberatan: survei 30 orang belum tentu mewakili semua mahasiswa, dan ia bertanya apa rencananya bila banyak yang tidak konsisten agar kesepakatan tidak hanya berlaku di awal. |
+| 4. Jawaban atas keberatan konsistensi, dan pemeriksaan kekhawatiran | Saya menjawab bahwa solusi tidak langsung diterapkan permanen: mencoba dua pertemuan dulu, lalu mengevaluasi bersama dosen dan mahasiswa. Saya juga merangkum kekhawatirannya (survei belum cukup mewakili, kesepakatan belum tentu dipatuhi konsisten) dan menanyakan apakah itu benar. | Tidak tercatat terpisah. |
+| 5. Periksa kesiapan | Tidak tercatat | Tertarik mencoba, tetapi sebagai uji coba dua pertemuan dulu dan melihat hasil evaluasi. Belum mau menerapkan permanen sebelum tahu efektivitasnya. |
+
+Catatan saya tidak memuat jawaban khusus untuk keberatan soal DND dan pengawasan dosen. Yang saya sampaikan hanya pengakuan batas sampel dan ketidakpastian konsistensi (tahap 3) serta usulan uji coba dua pertemuan (tahap 4). Jadi keberatan bahwa dosen mungkin harus mengawasi terus belum saya jawab saat simulasi berlangsung. Jawabannya saya tuliskan sesudahnya di bagian Adaptation/replay.
+
+| | Hasil |
+|---|---|
+| State sebelum | Interest bersyarat (Minggu 7) |
+| State sesudah | Interest kuat dengan kesediaan berkorban kecil (dua pertemuan), tetapi belum desire penuh karena target menolak komitmen permanen sebelum ada bukti efektivitas |
+| Respons nonverbal | Tidak tercatat. Simulasi lewat telepon sehingga hanya suara yang teramati, dan nada atau jeda tidak saya tulis dalam catatan. |
+
+**Hidden concern.** Dari respons, kekhawatiran utama target adalah beban tambahan bagi dosen dan efektivitas jangka panjang (kepatuhan, mahasiswa diam-diam membuka HP, kesepakatan yang pudar). Kekhawatiran ini sudah diucapkan sebagian, dan sebagian lagi tersirat dari cara ia berulang kali kembali ke soal pengawasan.
+
+**Adaptation.** Pada keberatan konsistensi, saya menjawab dengan menegaskan uji coba dua pertemuan dan evaluasi bersama. Dalam simulasi saya tidak mengubah isi solusinya. Setelah simulasi, berdasarkan saran N., saya mengulang bagian evaluasi dan menyampaikannya lagi ke N. (lihat Adaptation/replay di bagian Feedback dan tindak lanjut).
+
+**Lampiran.** Tangkapan layar telponan WhatsApp:
+![Call WhatsApp minggu 9](week-09-bukti.jpeg){width=80%}
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | N. memerankan dosen yang kritis dan menekankan solusi harus bisa diterapkan. Ia terbuka pada ide yang tidak melarang HP sepenuhnya, tetapi berulang kali kembali ke beban kerja dosen dan kepatuhan mahasiswa. Keterbatasan: ia teman, bukan dosen asli, jadi kekritisannya bisa lebih lunak dan target nyata belum didekati. |
+| Objective & state | Tujuannya agar target merumuskan sendiri hasil yang ia inginkan, lalu menilai uji coba. Tahap 1 menghasilkan desired state dalam kata-kata target (fokus tanpa pembatasan berlebihan). State bergeser dari interest bersyarat ke kesediaan mencoba dua pertemuan, tetapi belum desire penuh karena ia menolak komitmen permanen. |
+| Repertoire & language | Saya memakai angka survei (18/30, 14/30, 6/30), bahasa santai yang sesuai percakapan, dan menyebut batas bukti (sampel kecil, belum diuji di kelas). Kelemahan: saya belum menyiapkan contoh alur pelaksanaan yang konkret untuk menjawab kekhawatiran beban kerja dosen. |
+| Response & adaptation | Saya merangkum kekhawatiran target dan memeriksanya dengan bertanya "bener?", lalu menjawab keberatan konsistensi dengan uji coba dan evaluasi bersama. Setelah simulasi, evaluasi saya pertegas dan saya sampaikan ulang (replay), dan N. menilainya lebih meyakinkan. Kelemahan: keberatan soal pengawasan dosen baru saya jawab setelah simulasi, bukan saat berlangsung. Keraguan baru dari replay (cukup tidaknya dua pertemuan dan pembanding sebelum-sesudah) saya jawab tertulis, tetapi belum ada tanggapan N. |
+| Agreement/action | Kesepakatan yang tercapai: target bersedia mencoba dua pertemuan dengan syarat melihat hasil evaluasi. Belum ada tindakan nyata, karena ini simulasi dan dosen sebenarnya belum didekati. |
+| Relationship outcome | N. menilai saya terbuka pada masukan dan mau mencari jalan tengah, dan catatan tidak menunjukkan ketegangan. Karena N. teman, penilaian ini perlu dibaca hati-hati dan belum tentu sama dengan reaksi dosen sebenarnya. |
+
+## Penggunaan AI
+
+- Alat dan peran AI: Claude, dipakai untuk berdiskusi ide, menyusun draf pertanyaan ke teman sebagai bukti, dan respons terhadap keberatan dari data survei serta hasil Minggu 7.
+- Prompt atau instruksi penting: meminta AI membuat pertanyaan serta tidak mengarang respons, data, atau evidence.
+- Bagian output yang digunakan, diubah, atau ditolak: yang dipakai draf pertanyaan namun diparafase lagi menggunakan bahasa yang informal dan tidak kaku.
+- Pemeriksaan accuracy, privacy, dan authority: angka dalam matriks dicocokkan dengan essay final Group 3 (18/30, 14/30, 6/30). Tidak ada nama atau data pribadi. 
+- Yang tetap saya pelajari sebagai manusia: merancang solusi, menghargai pendapat dan respons teman, dan menelaah nada dan makna implisit saat telfonan.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima (dari N., diberikan lisan lalu saya catat):** Saat saya menjelaskan solusi dan menanggapi keberatannya, N. melihat saya cukup terbuka pada masukan dan mau mencari jalan tengah. Menurutnya itu menunjukkan saya cukup yakin pada ide tetapi tetap mau mendengar pendapat orang lain. Sarannya: pertegas cara evaluasinya supaya dosen makin yakin mencoba solusi ini. Catatan: umpan balik ini belum sepenuhnya mengikuti format "Ketika Anda... saya mengamati... itu menunjukkan... saya menyarankan...".
+
+**Adaptation/replay (6 Desember 2026):** Mengikuti saran N., saya mempertegas evaluasi. Setelah dua pertemuan, dosen dan mahasiswa meninjau bersama dengan tiga pertanyaan: (1) seberapa sering dosen perlu menegur soal HP dibanding biasanya, (2) apakah mahasiswa masih merasa ketinggalan penjelasan karena HP, lewat pengecekan singkat di akhir pertemuan kedua, dan (3) apakah ada yang merasa kesepakatannya menyulitkan. Dosen menilai pertanyaan 1, mahasiswa menjawab pertanyaan 2 dan 3, lalu hasilnya dibahas bersama untuk memutuskan lanjut, diubah, atau berhenti.
+
+Respons N. (dicatat dari pesannya): evaluasi ini jauh lebih meyakinkan karena lebih jelas dan tidak hanya berdasarkan perasaan dosen. Keraguan barunya: bagaimana kalau setelah dua pertemuan hasilnya belum kelihatan, dan apakah dua pertemuan cukup untuk menilai efektivitas. Ia menyarankan menambah perbandingan kondisi sebelum dan sesudah uji coba agar terlihat ada perubahan atau tidak. 
+
+Jawaban saya atas dua hal yang belum terjawab (dicatat tertulis, bukan bagian dari telepon):
+
+- Soal pengawasan dosen: "Untuk pengawasannya, dosen nggak perlu ngawasin satu-satu kok. Kesepakatan dibuat di awal, jadi mahasiswa juga punya tanggung jawab sendiri buat ngejalaninnya. Dosen cukup menegur kalau memang diperlukan."
+- Soal cukup tidaknya dua pertemuan: "Iya, dua pertemuan mungkin belum cukup buat melihat dampak jangka panjang. Tapi ini bisa jadi uji coba awal. Kita juga bisa bandingin kondisi sebelum dan sesudah penerapan, lalu kalau hasilnya belum jelas, uji cobanya bisa diperpanjang."
+
+N. belum menanggapi dua jawaban ini. Jawaban pertama masih menyisakan teguran dosen, jadi manfaat "dosen tidak perlu menegur terus-menerus" menjadi lebih terbatas dan perlu dilihat lewat evaluasi.
+
+**Next practice:** Pada simulasi berikutnya, saat mengusulkan uji coba, saya akan menyebutkan tiga hal konkret tentang evaluasinya (apa yang diukur, siapa yang menilai, dan kondisi sebelum uji coba sebagai pembanding) sebelum target menanyakannya.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Peran target jelas dan kritis, tetapi hanya teman dan dosen asli belum didekati. |
+| Objective & State | 4 | Desired state dirumuskan target sendiri, state sebelum dan sesudah jelas. Belum mencapai desire penuh. |
+| Repertoire, Language & AI | 4 | Angka survei dan batas bukti disampaikan jujur. Alur pelaksanaan konkret belum ada. |
+| Response & Adaptation | 4 | Kekhawatiran dirangkum dan dicek, evaluasi dipertegas lalu di-replay dan dinilai lebih meyakinkan. Keberatan pengawasan dan keraguan baru dari replay baru saya jawab tertulis setelah simulasi, dan belum ada tanggapan N. |
+| Agreement, Action & Relationship | 4 | Target bersedia mencoba dua pertemuan dengan syarat evaluasi. Belum ada tindakan nyata. |
+
+**Total:** 20 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20
+**Evidence yang mendukung:** —
+**Prioritas perbaikan:** —
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

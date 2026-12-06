@@ -1,8 +1,8 @@
 ---
 title: "Action & Agreement Challenge"
 week: 10
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "20"
 assessor_score: "—"
 description: "Barrier, authority, negotiation, agreement, dan action evidence."
 categories: [TAIDA, Action]
@@ -22,4 +22,143 @@ Menemukan desire–action gap dan menghasilkan agreement yang feasible serta eks
 [Buka contoh fiktif Minggu 10](../examples/week-10.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** 6 Desember 2026, pagi hari (seluruh percakapan selesai sebelum pukul 08.00 WIB). Jam persis tiap pesan terlihat di screenshot pada Lampiran. Bentuk percakapan: chat WhatsApp. Balasan N. di bawah saya salin dari chat tersebut. Pertanyaan saya diringkas dari urutan pesan saya (pembuka, barrier, opsi, otoritas, kesepakatan, feedback).
+
+**Persons dan relationship:** N. (teman yang sama dengan Minggu 6, 7, dan 9), memerankan dosen pengampu. Target nyata belum didekati.
+
+**Objective dan initial state:** Objective: mengubah kesediaan target untuk mencoba (desire bersyarat dari Minggu 9) menjadi kesepakatan tindakan yang eksplisit: siapa melakukan apa, kapan, dan apa tanda selesainya. State awal: target bersedia uji coba dua pertemuan, tetapi belum mau komitmen permanen dan masih ragu soal pengawasan serta cukup tidaknya dua pertemuan. Lihat [Desire-State Communication, Minggu 9](week-09.qmd).
+
+## Evidence
+
+::: {.evidence-block}
+**Barrier dan authority map.** Barrier di bawah berasal dari keraguan yang diucapkan N. pada Minggu 9. Barrier baru dari percakapan Minggu 10 saya tambahkan di baris kosong.
+
+| Barrier | Jenis | Siapa yang memegang keputusan | Sumber |
+|---|---|---|---|
+| Keraguan apakah solusi efektif dan tidak menambah kerja dosen | Keyakinan dan beban kerja | Dosen pengampu | Minggu 9, tahap pembuka dan 2 |
+| Dua pertemuan mungkin belum cukup untuk menilai dampak | Informasi dan waktu | Dosen pengampu | Minggu 9, replay |
+| Kepatuhan mahasiswa, lupa DND atau diam-diam membuka HP | Risiko | Mahasiswa dan dosen | Minggu 9, tahap 2 |
+| Survei 30 responden belum tentu mewakili | Bukti | Saya (menyediakan bukti) | Minggu 9, tahap 3 |
+| Penerapan menambah beban dosen, misalnya harus terus mengingatkan mahasiswa menyimpan HP atau menangani yang tidak patuh | Beban kerja | Dosen pengampu | Minggu 10, jawaban N. atas pertanyaan barrier |
+| Dosen lain di kelas tidak menerapkan aturan yang sama, sehingga kurang konsisten | Konsistensi dan otoritas | Dosen lain dan koordinator mata kuliah | Minggu 10, jawaban N. atas pertanyaan barrier |
+
+Peta otoritas (dari jawaban N.): untuk uji coba di kelas yang ia ampu, dosen pengampu memutuskan bersama mahasiswa dan tidak perlu izin formal. Ia tetap menganggap perlu berkoordinasi dengan koordinator mata kuliah untuk memastikan tidak bertentangan dengan aturan yang sudah ada. Pendapat ini berasal dari N. dalam peran, bukan dari dosen sungguhan, jadi belum diverifikasi.
+
+**Pemetaan kepentingan (bukan posisi).**
+
+| Pihak | Posisi | Kepentingan |
+|---|---|---|
+| Saya (mewakili tim survei) | Mengusulkan uji coba kesepakatan HP selama dua pertemuan | Mahasiswa tidak ketinggalan penjelasan, tetapi HP tetap boleh dipakai untuk keperluan akademik (dasar: survei 30 mahasiswa) |
+| N. (dosen pengampu, peran) | Bersedia mencoba dua pertemuan, belum mau komitmen permanen | Solusi yang benar-benar efektif dan tidak menambah kerja dosen, tanpa pembatasan berlebihan |
+
+Titik temu: sama-sama menginginkan mahasiswa lebih fokus saat penjelasan tanpa melarang HP sepenuhnya. Pada Minggu 10 kepentingan N. makin jelas: penerapan tidak menambah beban dosen, evaluasinya sesederhana mungkin, aturannya jelas dan tidak multitafsir, dan mahasiswa dengan kebutuhan khusus tidak sungkan menyampaikan kebutuhannya.
+
+**Options dan trade-off.** Opsi di bawah berasal dari percakapan Minggu 9. Opsi yang benar-benar dibahas pada Minggu 10 saya tandai.
+
+| Opsi | Keuntungan | Kerugian | Dibahas di Minggu 10? |
+|---|---|---|---|
+| A. Uji coba dua pertemuan, lalu evaluasi dengan tiga pertanyaan | Risiko kecil, mudah dihentikan | Dua pertemuan mungkin belum cukup | Ya. Dipilih N. sebagai langkah awal |
+| B. Uji coba bisa diperpanjang bila hasil belum jelas, dengan pembanding sebelum dan sesudah | Hasil lebih bisa dipercaya | Makan waktu lebih lama | Ya. Belum dipilih karena N. takut uji coba terlalu panjang, tetapi akan dipertimbangkan bila hasil A belum kelihatan |
+| C. Aturan ketat (HP dilarang) | Jelas dan mudah ditegakkan | Hanya 6 dari 30 responden (20%) memilihnya, dan HP dipakai akademik oleh 14 (46,7%) | Ya. Menurut N. terlalu ketat |
+| D. Tidak mengubah apa pun | Tanpa usaha tambahan | Masalah ketinggalan penjelasan tetap ada | Ya. Menurut N. berarti tidak ada perubahan |
+
+Opsi yang dipilih: A dulu. Alasan N.: dua pertemuan cukup untuk percobaan awal dan evaluasinya sudah lumayan jelas. Ia belum mau memilih B karena takut uji cobanya terlalu panjang, dan baru akan mempertimbangkan perpanjangan bila hasilnya belum kelihatan.
+
+**Agreement (formula presisi).** Kesepakatan di bawah adalah yang N. setujui dalam chat. N. menambahkan syarat untuk draf: bagian waktu fokus dan penggunaan HP akademik harus jelas supaya tidak multitafsir, pengecualian kebutuhan khusus tidak boleh membuat mahasiswa sungkan, dan evaluasinya sesederhana mungkin.
+
+| No | Siapa | Melakukan apa | Kapan | Prasyarat | Definisi selesai | Tindak lanjut |
+|---|---|---|---|---|---|---|
+| 1 | Saya | Menulis draf satu halaman "Kesepakatan Penggunaan HP di Kelas" (waktu fokus, waktu HP akademik, pengecualian kebutuhan khusus, tiga pertanyaan evaluasi) dan mengirimkannya ke N. | Minggu, 6 Desember 2026, paling lambat pukul 10.00 WIB | Hasil percakapan Minggu 9 dan 10 | Draf satu halaman terkirim ke N. lewat WhatsApp, memuat empat isi tersebut, dengan waktu fokus dan HP akademik tertulis jelas, pengecualian tidak membuat sungkan, dan evaluasi sederhana | Screenshot pesan terkirim, lalu menunggu komentar N. |
+| 2 | N. (peran dosen) | Membaca draf dan memberi komentar | Minggu, 6 Desember 2026, paling lambat pukul 12.00 WIB | Draf dari butir 1 | Komentar tertulis diterima | Dikirim N. lewat WhatsApp ke saya |
+
+**Commitment loop.**
+
+| Butir | Janji terbentuk | Checkpoint (minimal 2 hari sebelum tenggat) | Bukti dan pemeriksaan | Penerimaan |
+|---|---|---|---|---|
+| 1 | 6 Desember 2026, pagi hari | Tenggat hari yang sama, jadi checkpoint dua hari sebelumnya tidak mungkin. Checkpoint terpisah tidak saya lakukan karena tenggat dan kesepakatan terjadi pada hari yang sama. | Draf satu halaman terkirim ke N. lewat WhatsApp pada 6 Desember 2026, pagi hari, jauh sebelum tenggat pukul 10.00. Memenuhi definisi selesai: ya, memuat empat isi yang disepakati. | N. membaca dan memberi komentar (lihat bawah), diterima sebelum tenggat pukul 12.00 |
+| 2 | 6 Desember 2026, pagi hari | Tidak ada checkpoint terpisah | Komentar tertulis N. diterima pada 6 Desember 2026, pagi hari, jauh sebelum tenggat pukul 12.00 | Selesai |
+
+**Bukti action atau review.** Draf yang saya kirim (tersalin dari chat) dan komentar N. atas draf itu:
+
+Isi draf: judul "Kesepakatan Penggunaan HP di Kelas (Uji Coba Dua Pertemuan)", dengan tujuan, waktu fokus, penggunaan HP untuk akademik, pengecualian kebutuhan khusus, evaluasi setelah dua pertemuan, dan pembagian tugas.
+
+Komentar N. (dari chat): drafnya cukup jelas dan tidak terlalu ribet diterapkan, dan ia setuju dengan tujuan, pengecualian, dan evaluasinya. Ia mengajukan tiga hal untuk dipastikan:
+
+1. Waktu fokus: bagaimana kalau dosen menjelaskan sambil sesekali meminta mahasiswa membuka HP untuk melihat slide atau materi?
+2. Jumlah teguran: sebaiknya dibandingkan dengan kondisi sebelumnya dalam berapa pertemuan?
+3. Konsistensi mahasiswa: bila ada yang tetap sering membuka HP, apakah dosen harus menegur setiap kali?
+
+Ia menilai pembagian tugas cukup adil dan bersedia mencoba, asal penerapannya tidak menambah beban dosen terlalu banyak.
+
+Jawaban saya dan respons lanjutan N. ada di bagian Feedback dan tindak lanjut.
+
+Catatan perbedaan dengan draf awal dari Claude: versi yang saya kirim memakai kata-kata saya sendiri, yaitu tujuan ditulis ulang, akhir waktu fokus didefinisikan "dosen selesai menjelaskan", dan kalimat tentang uji coba yang bisa diperpanjang serta pencatatan "satu angka per pertemuan" tidak dimasukkan.
+
+**Evaluasi dua jalur.**
+
+- Jalur tugas: butir 1 (draf terkirim) dan butir 2 (komentar N. diterima) selesai sebelum tenggat. Kendala nyata: tenggat hanya beberapa jam, sehingga checkpoint dua hari sebelumnya tidak dilakukan, dan setelah jawaban saya N. masih memunculkan satu keraguan baru (akurasi evaluasi bila dosen lupa mencatat).
+- Jalur relasi: tidak ada ketegangan yang tercatat di chat. N. menilai pembagian tugas adil dan bersedia mencoba.
+
+**Lampiran.** 
+![Screenshot chat WhatsApp dengan N., 6 Desember 2026](week-10-bukti.jpeg){width=80%}
+
+Screenshot memuat jam tiap pesan. Bagian saya: pertanyaan, usulan kesepakatan, draf, dan jawaban atas tiga pertanyaan N. Bagian N.: jawaban, komentar atas draf, dan feedback.
+:::
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | N. memerankan dosen yang lebih kritis dibanding Minggu 9 dan menolak setuju tanpa syarat. Ia konsisten menekankan beban kerja dosen, kejelasan aturan, dan kenyamanan mahasiswa. Keterbatasan: ia teman, bukan dosen asli. |
+| Objective & state | Tujuannya mengubah kesediaan bersyarat menjadi kesepakatan tindakan. State bergeser dari desire bersyarat ke kesepakatan konkret: N. memilih opsi A dan menyetujui jadwal pengiriman draf dan komentar. |
+| Repertoire & language | Saya memakai peta barrier dan empat opsi bernama A sampai D sehingga N. bisa memilih dan menolak dengan alasan, serta usulan kesepakatan dengan penanggung jawab dan tenggat. Bahasa pesan saya santai dan singkat sesuai gaya chat dengan N., tetapi sebagian kata-kata jawaban diambil dari usulan Claude, jadi belum sepenuhnya kata-kata saya sendiri. |
+| Response & adaptation | N. menambahkan syarat pada draf (kejelasan waktu fokus dan HP akademik, pengecualian yang tidak membuat sungkan, evaluasi sederhana), dan saya menerima syarat itu sebagai isi draf. Setelah draf terkirim, N. mengajukan tiga pertanyaan baru. Saya menjawabnya dan N. menyetujui penyesuaian (cukup mengingatkan sekali di awal, pembanding satu pertemuan). Ia lalu memunculkan keraguan baru soal akurasi evaluasi yang belum saya jawab. |
+| Agreement/action | Kesepakatan terbentuk dengan penanggung jawab dan tenggat yang jelas. Tindakan saya (draf) terkirim sebelum tenggat pukul 10.00 dan N. membalas sebelum pukul 12.00. Persetujuan N. masih bersyarat: ia bersedia mencoba asal tidak menambah beban dosen terlalu banyak, dan setelah jawaban saya ia masih menanyakan akurasi evaluasi bila dosen lupa mencatat. |
+| Relationship outcome | N. menilai saya terstruktur dan serius merealisasikan ide, serta menyebut kesepakatannya cukup meyakinkan. Karena N. teman, penilaian ini perlu dibaca hati-hati. Komentar N. atas draf positif (jelas, tidak ribet, adil), dengan tiga kekhawatiran yang disampaikan terbuka. |
+
+## Penggunaan AI
+
+- Alat dan peran AI: Claude, dipakai untuk berdiskusi, menyusun draf, serta merancang pertanyaan untuk percakapan dengan N.
+- Prompt atau instruksi penting: meminta AI merujuk lembar kerja Bab 10 serta tidak mengarang respons, kesepakatan, atau evidence.
+- Bagian output yang digunakan, diubah, atau ditolak: Draf kesepakatan awal dari Claude saya pakai sebagai dasar, lalu saya tulis ulang dengan kata-kata sendiri. Bagian yang saya ubah atau hilangkan: rumusan tujuan, definisi akhir waktu fokus, kalimat tentang uji coba yang bisa diperpanjang, dan pencatatan "satu angka per pertemuan". Tidak ada bagian lain yang saya tolak.
+- Pemeriksaan accuracy, privacy, dan authority: angka survei dicocokkan dengan essay final Group 3. Tidak ada nama atau data pribadi. Saya juga membandingkan draf awal dari Claude dengan versi yang saya kirim, dan menyalin komentar serta balasan N. dari chat tanpa merangkum.
+- Yang tetap saya pelajari sebagai manusia: Kesepakatan jadi lebih kuat ketika N. boleh menolak opsi dan menambah syarat, karena komitmennya muncul dari dia sendiri, bukan dari saya.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima (dari N., lewat chat):** Ketika saya menawarkan membuat draf dan menentukan tenggat yang jelas, N. mengamati saya cukup terstruktur dan serius menjalankan idenya. Itu menunjukkan saya tidak hanya punya ide, tetapi mau bertanggung jawab merealisasikannya. Ia menyarankan saya lebih memperjelas isi kesepakatan, terutama soal penerapan dan evaluasi, supaya dosen tidak merasa terbebani. Secara keseluruhan ia menilai sudah cukup meyakinkan.
+
+**Komentar N. atas draf:** N. menilai draf cukup jelas dan adil, tetapi menanyakan tiga hal: dosen yang meminta HP dibuka saat menjelaskan, jumlah pertemuan pembanding untuk teguran, dan apakah dosen harus menegur setiap kali.
+
+**Adaptation/replay (6 Desember 2026):** Saya menjawab tiga pertanyaan N. atas draf. Jawaban saya:
+
+1. Waktu fokus: "Kalau dosen yang meminta buka HP untuk lihat slide atau materi, itu masuk waktu akademik. Setelah itu HP disimpan lagi."
+2. Pembanding teguran: "Satu pertemuan sebelum uji coba dulu supaya pencatatannya ringan. Kalau dosen mau lebih akurat, bisa dua pertemuan."
+3. Konsistensi: "Tidak setiap kali. Di awal kelas dosen mengingatkan satu kali untuk semua, lalu menegur individu hanya kalau mengganggu. Tiap teguran cukup dicatat sebagai satu angka untuk evaluasi."
+
+Respons N. (dari chat): ia cukup setuju dengan penyesuaian, terutama dosen cukup mengingatkan sekali di awal sehingga tidak perlu terus mengawasi, dan pencatatan satu pertemuan sebelumnya masuk akal agar tidak merepotkan. Ia tidak membahas secara terpisah pertanyaan pertamanya (dosen meminta HP dibuka saat menjelaskan). Ia memunculkan keraguan baru: bagaimana bila dosen lupa mencatat teguran, atau kondisi kelas sebelum uji coba ternyata berbeda dari biasanya, karena ia tidak mau hasil evaluasi menjadi kurang akurat. Keraguan ini belum saya jawab.
+
+**Next practice:** Sebelum mengirim kesepakatan ke dosen, saya menuliskan satu langkah penerapan dan satu langkah evaluasi yang tidak menambah pekerjaan dosen, lalu mengecek keduanya terhadap syarat "sesimpel mungkin".
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | N. memerankan dosen yang lebih kritis, tetapi tetap teman, bukan dosen asli. |
+| Objective & State | 4 | Desire bersyarat menjadi kesepakatan tindakan, tetapi persetujuan N. masih bersyarat. |
+| Repertoire, Language & AI | 4 | Memakai peta barrier dan opsi A sampai D, draf dalam kata-kata sendiri. Penjelasan AI masih perlu dilengkapi. |
+| Response & Adaptation | 4 | Syarat N. diterima sebagai isi draf, tiga pertanyaannya dijawab dan N. menyetujui penyesuaian. Keraguan baru N. (akurasi evaluasi) belum dijawab. |
+| Agreement, Action & Relationship | 4 | Penanggung jawab dan tenggat jelas, draf terkirim tepat waktu, komentar N. diterima. Persetujuannya masih bersyarat. |
+
+**Total:** 20 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20
+**Evidence yang mendukung:** —
+**Prioritas perbaikan:** —
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
