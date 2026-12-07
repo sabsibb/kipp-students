@@ -2025,7 +2025,18 @@
     "href": "portfolio/UAS/index.html",
     "title": "Portfolio UAS — KIPP Triune Academic Commons",
     "section": "",
-    "text": "Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.\nTim, anggota/NIM, tema, repo resmi, periode dan status: [Isi].",
+    "text": "Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.\nTim, anggota/NIM, tema, repo resmi, periode dan status: Tim 11, Sabrina Aurelyn Sibarani (18225073), Tema 06 (pemecahan masalah akademik), repo resmi kipp-triune-academic-commons. Status: PR #31 sudah merged, PR #75 menunggu review.",
+    "crumbs": [
+      "Beranda",
+      "Portfolio UAS — KIPP Triune Academic Commons"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/index.html#bukti-individual-sabrina-aurelyn-sibarani",
+    "href": "portfolio/UAS/index.html#bukti-individual-sabrina-aurelyn-sibarani",
+    "title": "Portfolio UAS — KIPP Triune Academic Commons",
+    "section": "Bukti individual: Sabrina Aurelyn Sibarani",
+    "text": "Bukti individual: Sabrina Aurelyn Sibarani\n\n\n\nBukti\nIsi\nTautan\n\n\n\n\nArtefak\nS-P01, tutorial analisis masalah akademik berbantuan AI (Tema 06). Pengajuan awal sudah merged. Hasil uji pengguna dan templat spreadsheet menunggu review.\nPR #31 (merged), PR #75 (menunggu review)\n\n\nReview lintas tim\nOwen mereview S-P01 di PR #31. Masukannya kami sepakati bersama dan dicatat di komentar PR.\nPR #31\n\n\nUji pengguna di luar tim\nDua mahasiswa di luar tim (teknik sipil dan manajemen) mencoba S-P01 lewat Zoom pada 7 Desember 2026. Keduanya belum selesai di langkah Pareto: satu tidak punya catatan per kejadian, satu bingung memilih satu kode untuk catatan berpenyebab ganda. Revisinya: jalur data kecil, cara memilih satu kode, dan templat spreadsheet. Batasnya: hanya dua orang, revisi dari uji kedua belum diuji ulang, dan ini belum bukti efektivitas.\nPR #75\n\n\nShowcase\nPaper dan slide TAIDA individual.\nPaper, slide\n\n\nRefleksi\nDi bawah.\n\n\n\n\n\nRefleksi\n\nKontribusi: Saya memegang S-P01 sampai terbit di PR #31, lalu mengujinya pada dua mahasiswa di luar tim dan merevisinya di PR #75. Keputusan yang saya pegang: S-P01 tidak saya klaim meningkatkan hasil belajar, karena ujinya baru dua orang.\nKomunikasi dan kolaborasi: Kedua penguji berhenti di tempat yang sama, yaitu saat mengubah catatan jadi tabel Pareto. Dari situ saya menambah jalur data kecil untuk yang belum punya catatan, aturan memilih satu kode, dan templat spreadsheet. Review Owen di PR #31 juga kami sepakati dan catat.\nIntegritas AI: Saya memakai Claude untuk merapikan ringkasan percakapan Zoom, menyusun revisi S-P01 dan templat, serta menulis draf paper dan slide. Catatan uji adalah ringkasan yang dirapikan AI, dan itu saya sebut terang di S-P01. Kalimat AI yang terlalu kaku atau panjang saya tulis ulang, dan desain slide yang terlalu kaku saya ubah. Keterbatasannya: hanya dua penguji, dan P-P01 belum diuji oleh pengguna dari luar tim.\nPembelajaran: S-P01 awalnya mengandalkan catatan dua minggu, dan setelah uji ia punya jalur untuk yang belum punya catatan. Langkah berikutnya yang bisa diperiksa: menguji ulang revisi itu pada satu penguji baru dan menguji P-P01.",
     "crumbs": [
       "Beranda",
       "Portfolio UAS — KIPP Triune Academic Commons"
@@ -2041,6 +2052,13 @@
       "Beranda",
       "Portfolio UAS — KIPP Triune Academic Commons"
     ]
+  },
+  {
+    "objectID": "portfolio/UAS/05-paper.html",
+    "href": "portfolio/UAS/05-paper.html",
+    "title": "“Tugasnya Numpuk” Bukan Diagnosis",
+    "section": "",
+    "text": "Abstrak\nTiga mahasiswa STI tingkat 2 sama-sama bilang kewalahan. Setelah diwawancarai, sumber beratnya ternyata berbeda: tidak paham materi, tenggat yang berdekatan, dan tugas rumit yang dikerjakan sekaligus. Paper ini mengajak pembaca mencoba S-P01, tutorial tujuh langkah dari Tim 11 untuk mengubah keluhan akademik menjadi hipotesis penyebab yang bisa diuji, dengan AI sebagai penanya. Buktinya masih kecil, jadi klaimnya dibatasi.\n\n\nTarget\nSetelah mencoba S-P01, mahasiswa dapat mengubah satu keluhan akademik menjadi 2–3 hipotesis penyebab yang didukung data, lengkap dengan problem statement, 5 Whys, diagram Ishikawa, tabel Pareto, dan simpulan.\n\n\nAttention\n“Tugasnya numpuk” mungkin kalimat yang paling sering terdengar di kelas dan paling jarang dibongkar. Pada 3 Desember 2026 (menurut catatan wawancara tim), Tim 11 mewawancarai tiga mahasiswa STI tingkat 2 lewat chat. R01 kewalahan “karena ga ngerti” materi salah satu mata kuliahnya (MK-A). R02 memegang beberapa tenggat berdekatan sambil mengejar materi yang tertinggal; tugasnya selesai, tapi menurutnya “kurang maksimal”. R03 buntu karena mengerjakan sistem rumit sekaligus, lalu memecah tugasnya jadi bagian-bagian kecil.\nMenurut catatan tim (C-P01), di minggu puncak mereka memegang 3–4 tugas besar dalam tujuh hari, baru mulai mengerjakan rata-rata enam hari sebelum tenggat, dan menghabiskan sekitar 38 jam. Satu keluhan, tiga sumber. Ini eksplorasi, bukan survei: tiga orang belum cukup untuk menarik pola umum.\n\n\nInterest\nReaksi spontan biasanya membuat jadwal atau meminta chatbot “menyelesaikan”. Itu bisa menolong, tapi belum tentu mengenai sumbernya. S-P01 membongkarnya dengan tiga alat.\n5 Whys menanyakan “kenapa” berulang kali dan menuntut bukti di tiap jawaban. Kelemahannya hanya satu rantai, sehingga Card (2017) mengingatkan agar tidak dipakai sendirian. Ishikawa menutup celah itu dengan memetakan banyak kemungkinan penyebab, ditandai ✔ kalau ada datanya dan ? kalau baru dugaan. Pareto lalu menghitung penyebab mana yang paling sering muncul (Ishikawa, 1986).\nPada contoh di S-P01, tiga penyebab teratas mencakup 27 dari 40 catatan kendala (67,5%): perkiraan waktu terlalu optimis, tenggat tersebar di banyak kanal, dan tidak ada tenggat internal kelompok. Dugaan pertama diuji dengan jam nyata dibanding jam perkiraan. Hasilnya 1,64: seluruh 11 tugas lebih lama dari perkiraan, sejalan dengan planning fallacy (Buehler dkk., 1994).\n\n\nDesire\nS-P01 enak dicoba karena bisa diikuti sendiri: tiap langkah punya hasil yang diharapkan, contoh, tabel kesalahan umum, dan latihan mandiri.\nPeran AI dijaga ketat. Lewat prompt P-P01, AI hanya bertanya satu per satu. Jawabannya tetap berasal dari data mahasiswa sendiri, dan usulan AI yang tidak muncul di catatan dicoret atau diberi tanda ?. Teman dan reviewer ikut memeriksa.\nBatasnya perlu jujur: S-P01 belum terbukti meningkatkan hasil belajar. Uji baru pada dua mahasiswa luar tim (teknik dan manajemen, tingkat 2) lewat Zoom, dengan data kecil dari ingatan. Keduanya bisa menulis problem statement, tetapi tidak ada yang menyelesaikan tabel Pareto: satu tidak punya catatan per kejadian, satu ragu memilih kode untuk kejadian bersebab ganda. S-P01 lalu ditambah cara memilih kode. Dua orang bukan bukti efektivitas.\n\n\nAction\nMulai dari satu masalah akademik. Catat kendalanya selama dua minggu, minimal 20 catatan, satu kejadian per baris (awal: 8–10 dari ingatan, ditandai). Lalu jalankan langkah 1–7 di S-P01 (PR #31), pakai P-P01 untuk 5 Whys dan Ishikawa, periksa klaim AI terhadap catatan, dan minta seorang teman membaca hasilnya.\n\n\nCatatan penggunaan AI\nAI generatif (Claude) membantu menyusun kerangka, merapikan ringkasan percakapan Zoom, dan menyiapkan revisi S-P01, templat spreadsheet, paper, serta slide ini. Hasilnya tidak dipakai apa adanya: kalimat yang terlalu kaku atau terlalu panjang ditulis ulang dengan bahasa penulis, dan desain slide yang terlalu kaku diubah agar lebih hidup. Penulis mencocokkan klaim di paper ini dengan S-P01, catatan wawancara tim, dan sumber di bawah. Nama dan data pribadi responden tidak dicantumkan.\n\n\nDaftar pustaka\n\nBuehler, R., Griffin, D., & Ross, M. (1994). Exploring the “planning fallacy”: Why people underestimate their task completion times. Journal of Personality and Social Psychology, 67(3), 366–381. https://doi.org/10.1037/0022-3514.67.3.366\nCard, A. J. (2017). The problem with “5 whys”. BMJ Quality & Safety, 26(8), 671–677. https://doi.org/10.1136/bmjqs-2016-005849\nIshikawa, K. (1986). Guide to quality control (2nd rev. ed.). Asian Productivity Organization.\n\n\n\n\n\n Kembali ke atas"
   },
   {
     "objectID": "portfolio/UAS/03-showcase.html",
@@ -6023,6 +6041,41 @@
     "title": "Refleksi Individual",
     "section": "[Nama — NIM]",
     "text": "[Nama — NIM]\n\nKontribusi: [Peran, keputusan dan pekerjaan sendiri; tautkan Issue, PR, komentar atau bukti uji].\nKomunikasi dan kolaborasi: [Satu percakapan, review, atau masukan pengguna yang mengubah keputusan Anda].\nIntegritas AI: [Bantuan yang dipakai atau ditolak, cara memeriksa, keterbatasan; nyatakan bila tidak digunakan].\nPembelajaran: [Apa yang berubah dan satu langkah perbaikan yang dapat diperiksa]."
+  },
+  {
+    "objectID": "portfolio/UAS/06-slide.html#t-target",
+    "href": "portfolio/UAS/06-slide.html#t-target",
+    "title": "Portfolio KIPP-2",
+    "section": "",
+    "text": "T / TARGET\n\n\n“Tugasnya numpuk.”Itu gejala, bukan diagnosisnya.\n\n\nSetelah ini, satu keluhan akademik bisa dibongkar jadi 2–3 penyebab yang ada datanya.\n\n\nproblem statement5 WhysIshikawaParetosimpulan\n\n\n\n\nLaporan praktikum\n\n\nProyek kelompok\n\n\nPresentasi\n\n\nEsai + materi yang tertinggal\n\n\n\n\nArtefak: S-P01, tutorial 7 langkah dari Tim 11 (Tema 06). AI bertanya, mahasiswa menjawab dengan data sendiri.\n\n\nSekitar 45 detik. Buka dengan kalimat yang semua orang pernah ucapkan, lalu tegaskan itu baru gejala. Sebut lima hasil akhirnya."
+  },
+  {
+    "objectID": "portfolio/UAS/06-slide.html#a-attention",
+    "href": "portfolio/UAS/06-slide.html#a-attention",
+    "title": "Portfolio KIPP-2",
+    "section": "",
+    "text": "A / ATTENTION\n\n\nSatu keluhan. Tiga sumber.\n\n\n\nR01Kewalahan “karena ga ngerti” materi salah satu mata kuliah (MK-A).\n\n\nR02Tenggat berdekatan sambil mengejar materi tertinggal. Hasilnya “kurang maksimal”.\n\n\nR03Buntu karena mengerjakan sistem rumit sekaligus, lalu dipecah jadi bagian kecil.\n\n\n\n\n3–4tugas besar dalam 7 hari\n\n\nH-6rata-rata baru mulai mengerjakan\n\n\n±38 jamkerja di minggu puncak\n\n\n\nAngka: catatan tim (C-P01). Wawancara chat 3 Desember 2026 (menurut catatan tim). Eksplorasi dengan 3 responden, bukan survei.\n\n\nSekitar 1 menit. Tiga orang menyebut hal yang sama, tapi sumbernya beda. Bacakan satu kutipan. Sebut batasnya: tiga responden saja, jawaban R01 dan R02 singkat."
+  },
+  {
+    "objectID": "portfolio/UAS/06-slide.html#i-interest",
+    "href": "portfolio/UAS/06-slide.html#i-interest",
+    "title": "Portfolio KIPP-2",
+    "section": "",
+    "text": "I / INTEREST\n\n\nJangan percaya tebakan pertama.\n\n\n\n\n\n5 Whys: tanya “kenapa”, tiap jawaban wajib ada bukti\n\n\nIshikawa: petakan banyak penyebab, tandai ✔ atau ?\n\n\nPareto: hitung mana yang paling sering muncul\n\n\nUji lagi dengan data lain\n\n\n\n\n\n\nPerkiraan waktu terlalu optimis11\n\n\nTenggat tersebar di banyak kanal9\n\n\nTidak ada tenggat internal kelompok7\n\n\nMateri tertinggal / kurang dipahami6\n\n\nRapat kepanitiaan bentrok jadwal3\n\n\nFokus turun setelah begadang2\n\n\nLain-lain2\n\n\n\n40 catatan kendala. Tiga teratas = 27 dari 40 (67,5%).\n\n\njam nyata ÷ perkiraan1,64\n\n\n\n\nSekitar 1 menit. 5 Whys cuma satu rantai (Card, 2017), jadi dilengkapi Ishikawa dan Pareto. Rasio 1,64 berarti seluruh 11 tugas lebih lama dari perkiraan, sejalan dengan planning fallacy (Buehler dkk., 1994)."
+  },
+  {
+    "objectID": "portfolio/UAS/06-slide.html#d-desire",
+    "href": "portfolio/UAS/06-slide.html#d-desire",
+    "title": "Portfolio KIPP-2",
+    "section": "",
+    "text": "D / DESIRE\n\n\nMahasiswa yang menyetir. AI cuma navigator.\n\n\n\nMAHASISWAPegang kemudiData dan keputusan\n\n\nTEMAN + REVIEWERCek spionMemeriksa hasil\n\n\nAINavigatorBertanya; usulannya dicek\n\n\n\n7 langkahhasil di tiap langkahcontohtabel salah kaprahlatihan + rubrik\n\n\nCatatan jujur: belum terbukti meningkatkan hasil belajar. Uji luar tim: 2 orang, dan keduanya belum selesai di Pareto. S‑P01 kini punya jalur data kecil dan cara memilih kode.\n\n\nSekitar 1 menit. Usulan AI yang tidak ada di data dicoret atau diberi tanda tanya. Sebut jujur: 2 orang menguji, hasilnya temuan awal, bukan bukti. Keduanya belum menyelesaikan tabel Pareto, dan itu yang diperbaiki."
+  },
+  {
+    "objectID": "portfolio/UAS/06-slide.html#a-action",
+    "href": "portfolio/UAS/06-slide.html#a-action",
+    "title": "Portfolio KIPP-2",
+    "section": "",
+    "text": "A / ACTION\n\n\nNumpuk. Terurai.\n\n\n\nPilih satu masalah akademik hari ini\n\n\nCatat kendalanya 2 minggu, minimal 20 catatan (awal: 8–10)\n\n\nJalankan langkah 1–7 di S-P01 (PR #31)\n\n\nMinta teman membaca hasilnya sebelum memutuskan\n\n\n\n1 masalah · 2 minggu · 1 teman yang membaca.\n\n\nSekitar 45 detik. Tutup dengan satu ajakan, jangan merangkum ulang."
   },
   {
     "objectID": "portfolio/UTS/hasil_1_18225073.html",
