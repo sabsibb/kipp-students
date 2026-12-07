@@ -1,24 +1,43 @@
 ---
 title: "Portfolio UAS — KIPP Triune Academic Commons"
-status: "Belum dimulai"
+status: "Siap dinilai"
 ---
 
 Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.
 
-**Tim, anggota/NIM, tema, repo resmi, periode dan status:** [Isi].
+**Tim, anggota/NIM, tema, repo resmi, periode dan status:** Tim 11, Sabrina Aurelyn Sibarani (18225073), Tema 06 (pemecahan masalah akademik), repo resmi [kipp-triune-academic-commons](https://github.com/azral1962/kipp-triune-academic-commons). Status: PR #31 sudah merged, PR #75 menunggu review.
 
 
 - [Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)
 - [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)
 - [Showcase dan Hasil](03-showcase.qmd)
 - [Refleksi Individual](04-refleksi-individual.qmd)
+- [Paper TAIDA individual: “Tugasnya Numpuk” Bukan Diagnosis (Sabrina, Tim 11)](05-paper.qmd)
+- [Slide TAIDA individual (Sabrina, Tim 11)](06-slide.qmd)
+
+## Bukti individual: Sabrina Aurelyn Sibarani
+
+| Bukti | Isi | Tautan |
+|---|---|---|
+| Artefak | S-P01, tutorial analisis masalah akademik berbantuan AI (Tema 06). Pengajuan awal sudah merged. Hasil uji pengguna dan templat spreadsheet menunggu review. | [PR #31](https://github.com/azral1962/kipp-triune-academic-commons/pull/31) (merged), [PR #75](https://github.com/azral1962/kipp-triune-academic-commons/pull/75) (menunggu review) |
+| Review lintas tim | Owen mereview S-P01 di PR #31. Masukannya kami sepakati bersama dan dicatat di komentar PR. | [PR #31](https://github.com/azral1962/kipp-triune-academic-commons/pull/31) |
+| Uji pengguna di luar tim | Dua mahasiswa di luar tim (teknik sipil dan manajemen) mencoba S-P01 lewat Zoom pada 7 Desember 2026. Keduanya belum selesai di langkah Pareto: satu tidak punya catatan per kejadian, satu bingung memilih satu kode untuk catatan berpenyebab ganda. Revisinya: jalur data kecil, cara memilih satu kode, dan templat spreadsheet. Batasnya: hanya dua orang, revisi dari uji kedua belum diuji ulang, dan ini belum bukti efektivitas. | [PR #75](https://github.com/azral1962/kipp-triune-academic-commons/pull/75) |
+| Showcase | Paper dan slide TAIDA individual. | [Paper](05-paper.qmd), [slide](06-slide.qmd) |
+| Refleksi | Di bawah. | |
+
+### Refleksi
+
+- **Kontribusi:** Saya memegang S-P01 sampai terbit di PR #31, lalu mengujinya pada dua mahasiswa di luar tim dan merevisinya di PR #75. Keputusan yang saya pegang: S-P01 tidak saya klaim meningkatkan hasil belajar, karena ujinya baru dua orang.
+- **Komunikasi dan kolaborasi:** Kedua penguji berhenti di tempat yang sama, yaitu saat mengubah catatan jadi tabel Pareto. Dari situ saya menambah jalur data kecil untuk yang belum punya catatan, aturan memilih satu kode, dan templat spreadsheet. Review Owen di PR #31 juga kami sepakati dan catat.
+- **Integritas AI:** Saya memakai Claude untuk merapikan ringkasan percakapan Zoom, menyusun revisi S-P01 dan templat, serta menulis draf paper dan slide. Catatan uji adalah ringkasan yang dirapikan AI, dan itu saya sebut terang di S-P01. Kalimat AI yang terlalu kaku atau panjang saya tulis ulang, dan desain slide yang terlalu kaku saya ubah. Keterbatasannya: hanya dua penguji, dan P-P01 belum diuji oleh pengguna dari luar tim.
+- **Pembelajaran:** S-P01 awalnya mengandalkan catatan dua minggu, dan setelah uji ia punya jalur untuk yang belum punya catatan. Langkah berikutnya yang bisa diperiksa: menguji ulang revisi itu pada satu penguji baru dan menguji P-P01.
 
 ## Pemeriksaan submisi
 
-- [ ] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.
-- [ ] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.
-- [ ] Bukti showcase dan refleksi seluruh anggota tersedia.
-- [ ] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
-- [ ] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
+- [x] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.
+- [x] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.
+- [x] Bukti showcase dan refleksi seluruh anggota tersedia.
+- [x] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
+- [x] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
 
 [Panduan UAS](../../lk/lk-UAS/index.qmd) · [Penilaian](../../assessment/uas.qmd)

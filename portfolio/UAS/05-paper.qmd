@@ -1,0 +1,50 @@
+---
+title: "“Tugasnya Numpuk” Bukan Diagnosis"
+subtitle: "Cara membongkarnya dengan S-P01, tutorial analisis masalah akademik berbantuan AI"
+author: "Sabrina Aurelyn Sibarani, Tim 11 KIPP Triune Academic Commons"
+lang: id
+---
+
+# Abstrak
+
+Tiga mahasiswa STI tingkat 2 sama-sama bilang kewalahan. Setelah diwawancarai, sumber beratnya ternyata berbeda: tidak paham materi, tenggat yang berdekatan, dan tugas rumit yang dikerjakan sekaligus. Paper ini mengajak pembaca mencoba S-P01, tutorial tujuh langkah dari Tim 11 untuk mengubah keluhan akademik menjadi hipotesis penyebab yang bisa diuji, dengan AI sebagai penanya. Buktinya masih kecil, jadi klaimnya dibatasi.
+
+# Target
+
+Setelah mencoba S-P01, mahasiswa dapat mengubah satu keluhan akademik menjadi 2–3 hipotesis penyebab yang didukung data, lengkap dengan problem statement, 5 Whys, diagram Ishikawa, tabel Pareto, dan simpulan.
+
+# Attention
+
+“Tugasnya numpuk” mungkin kalimat yang paling sering terdengar di kelas dan paling jarang dibongkar. Pada 3 Desember 2026 (menurut catatan wawancara tim), Tim 11 mewawancarai tiga mahasiswa STI tingkat 2 lewat chat. R01 kewalahan “karena ga ngerti” materi salah satu mata kuliahnya (MK-A). R02 memegang beberapa tenggat berdekatan sambil mengejar materi yang tertinggal; tugasnya selesai, tapi menurutnya “kurang maksimal”. R03 buntu karena mengerjakan sistem rumit sekaligus, lalu memecah tugasnya jadi bagian-bagian kecil.
+
+Menurut catatan tim (C-P01), di minggu puncak mereka memegang 3–4 tugas besar dalam tujuh hari, baru mulai mengerjakan rata-rata enam hari sebelum tenggat, dan menghabiskan sekitar 38 jam. Satu keluhan, tiga sumber. Ini eksplorasi, bukan survei: tiga orang belum cukup untuk menarik pola umum.
+
+# Interest
+
+Reaksi spontan biasanya membuat jadwal atau meminta chatbot “menyelesaikan”. Itu bisa menolong, tapi belum tentu mengenai sumbernya. S-P01 membongkarnya dengan tiga alat.
+
+**5 Whys** menanyakan “kenapa” berulang kali dan menuntut bukti di tiap jawaban. Kelemahannya hanya satu rantai, sehingga Card (2017) mengingatkan agar tidak dipakai sendirian. **Ishikawa** menutup celah itu dengan memetakan banyak kemungkinan penyebab, ditandai ✔ kalau ada datanya dan ? kalau baru dugaan. **Pareto** lalu menghitung penyebab mana yang paling sering muncul (Ishikawa, 1986).
+
+Pada contoh di S-P01, tiga penyebab teratas mencakup 27 dari 40 catatan kendala (67,5%): perkiraan waktu terlalu optimis, tenggat tersebar di banyak kanal, dan tidak ada tenggat internal kelompok. Dugaan pertama diuji dengan jam nyata dibanding jam perkiraan. Hasilnya 1,64: seluruh 11 tugas lebih lama dari perkiraan, sejalan dengan *planning fallacy* (Buehler dkk., 1994).
+
+# Desire
+
+S-P01 enak dicoba karena bisa diikuti sendiri: tiap langkah punya hasil yang diharapkan, contoh, tabel kesalahan umum, dan latihan mandiri.
+
+Peran AI dijaga ketat. Lewat prompt P-P01, AI hanya bertanya satu per satu. Jawabannya tetap berasal dari data mahasiswa sendiri, dan usulan AI yang tidak muncul di catatan dicoret atau diberi tanda ?. Teman dan reviewer ikut memeriksa.
+
+Batasnya perlu jujur: S-P01 belum terbukti meningkatkan hasil belajar. Uji baru pada dua mahasiswa luar tim (teknik dan manajemen, tingkat 2) lewat Zoom, dengan data kecil dari ingatan. Keduanya bisa menulis problem statement, tetapi tidak ada yang menyelesaikan tabel Pareto: satu tidak punya catatan per kejadian, satu ragu memilih kode untuk kejadian bersebab ganda. S-P01 lalu ditambah cara memilih kode. Dua orang bukan bukti efektivitas.
+
+# Action
+
+Mulai dari satu masalah akademik. Catat kendalanya selama dua minggu, minimal 20 catatan, satu kejadian per baris (awal: 8–10 dari ingatan, ditandai). Lalu jalankan langkah 1–7 di S-P01 ([PR #31](https://github.com/azral1962/kipp-triune-academic-commons/pull/31)), pakai P-P01 untuk 5 Whys dan Ishikawa, periksa klaim AI terhadap catatan, dan minta seorang teman membaca hasilnya.
+
+# Catatan penggunaan AI
+
+AI generatif (Claude) membantu menyusun kerangka, merapikan ringkasan percakapan Zoom, dan menyiapkan revisi S-P01, templat spreadsheet, paper, serta slide ini. Hasilnya tidak dipakai apa adanya: kalimat yang terlalu kaku atau terlalu panjang ditulis ulang dengan bahasa penulis, dan desain slide yang terlalu kaku diubah agar lebih hidup. Penulis mencocokkan klaim di paper ini dengan S-P01, catatan wawancara tim, dan sumber di bawah. Nama dan data pribadi responden tidak dicantumkan.
+
+# Daftar pustaka
+
+- Buehler, R., Griffin, D., & Ross, M. (1994). Exploring the "planning fallacy": Why people underestimate their task completion times. *Journal of Personality and Social Psychology, 67*(3), 366–381. https://doi.org/10.1037/0022-3514.67.3.366
+- Card, A. J. (2017). The problem with "5 whys". *BMJ Quality & Safety, 26*(8), 671–677. https://doi.org/10.1136/bmjqs-2016-005849
+- Ishikawa, K. (1986). *Guide to quality control* (2nd rev. ed.). Asian Productivity Organization.

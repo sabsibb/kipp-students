@@ -1,0 +1,188 @@
+---
+pagetitle: "“Tugasnya Numpuk” Bukan Diagnosis · Sabrina (Tim 11)"
+lang: id
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    progress: true
+    controls: true
+    transition: fade
+    width: 1280
+    height: 720
+    margin: 0.06
+    navigation-mode: linear
+    hash: true
+    include-in-header:
+      text: |
+        <style>
+        .reveal-viewport,.reveal{background-color:#f5efe3;background-image:radial-gradient(#d8ceb8 1.2px,transparent 1.2px);background-size:30px 30px;color:#1c1b1a;font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",sans-serif}
+        .reveal .slides section{text-align:left;padding:.1em .35em}
+        .reveal h2:empty{display:none}
+        .tag{font-family:"Courier New",Consolas,monospace;font-size:.5em;font-weight:700;letter-spacing:.14em;color:#d94a38;border:2px solid #d94a38;display:inline-block;padding:.15em .7em;margin-bottom:.6em;transform:rotate(-1.5deg)}
+        .hero{font-family:Georgia,"Times New Roman",serif;font-weight:800;font-size:1.75em;line-height:1.12;letter-spacing:-.01em;margin:0 0 .45em}
+        .hl{background:linear-gradient(transparent 58%,#ffe27a 58%);padding:0 .08em}
+        .strike{text-decoration:line-through;text-decoration-color:#d94a38;text-decoration-thickness:.07em;color:#6b665c}
+        .lead{font-size:.8em;line-height:1.35;margin:.2em 0 .5em;max-width:17em}
+        .lead b{background:linear-gradient(transparent 60%,#ffe27a 60%)}
+        .pills span{display:inline-block;font-family:"Courier New",Consolas,monospace;font-size:.5em;font-weight:700;border:2px solid #1c1b1a;border-radius:4px;padding:.2em .7em;margin:0 .5em .5em 0;background:#fffaf0}
+        .s1{display:grid;grid-template-columns:1.25fr .75fr;gap:.6em;align-items:center}
+        .stack{position:relative;height:11.5em}
+        .sticky{position:absolute;font-family:"Segoe Print","Bradley Hand","Marker Felt","Comic Sans MS",cursive;font-size:.62em;line-height:1.25;padding:.7em .9em;box-shadow:4px 7px 0 rgba(0,0,0,.13);color:#2a2620}
+        .y{background:#ffe27a}.p{background:#ffc2b5}.g{background:#c9e7c3}
+        .stack .sticky{width:8.2em;padding:.5em .8em}
+        .n1{top:0;left:.2em;transform:rotate(-5deg)}.n2{top:2.6em;left:3.6em;transform:rotate(4deg)}.n3{top:5.2em;left:.2em;transform:rotate(-2deg)}.n4{top:7.8em;left:3.4em;transform:rotate(5deg)}
+        .row3{display:flex;gap:.9em;margin:.2em 0 .7em}
+        .row3 .sticky{position:relative;flex:1;font-size:.7em;min-height:6.2em}
+        .row3 .sticky b{display:block;font-family:"Courier New",Consolas,monospace;font-size:.8em;letter-spacing:.1em;margin-bottom:.3em}
+        .row3 .sticky:nth-child(1){transform:rotate(-2deg)}.row3 .sticky:nth-child(2){transform:rotate(1.5deg)}.row3 .sticky:nth-child(3){transform:rotate(-1deg)}
+        .nums{display:flex;gap:0;border-top:3px solid #1c1b1a;border-bottom:3px solid #1c1b1a;margin:.5em 0 .3em}
+        .nums div{flex:1;padding:.25em .6em;border-right:2px solid #1c1b1a}.nums div:last-child{border-right:none}
+        .nums b{display:block;font-family:Georgia,serif;font-size:2em;line-height:1;color:#d94a38}
+        .nums span{font-size:.55em;line-height:1.2;display:block;margin-top:.15em}
+        .note{font-size:.5em;color:#6b665c;margin-top:.4em}
+        .s3{display:grid;grid-template-columns:.95fr 1.05fr;gap:1em}
+        .flow{list-style:none;padding:0;margin:.2em 0}
+        .reveal ol.flow li{font-size:.8em;list-style:none;margin:0 0 .55em;padding:.1em 0 .1em 1.5em;position:relative;line-height:1.25}
+        .reveal ol.flow li:before{content:"→";position:absolute;left:0;color:#d94a38;font-weight:800}
+        .flow b{font-family:Georgia,serif}
+        .pareto{margin:.1em 2em 0 0}
+        .prow{display:flex;align-items:center;gap:.5em;margin:.3em 0;font-size:.56em}
+        .plbl{width:18em;color:#4a463e}
+        .ptrack{flex:1;height:1.1em;border-bottom:2px solid #1c1b1a}
+        .pbar{display:block;height:100%;background:repeating-linear-gradient(135deg,#1c1b1a 0 3px,#4a463e 3px 6px)}
+        .prow.top .pbar{background:#d94a38}.prow.top .plbl{color:#1c1b1a;font-weight:700}
+        .pnum{width:1.6em;text-align:right;font-weight:800}
+        .stamp{position:relative;margin:.9em 0 0 11em;transform:rotate(-6deg);border:3px solid #d94a38;color:#d94a38;border-radius:50%;width:6.4em;height:6.4em;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:"Courier New",monospace;font-weight:800;font-size:.5em;line-height:1.15;text-align:center;background:#f5efe3}
+        .stamp b{font-size:1.9em;font-family:Georgia,serif}
+        .roles{display:flex;gap:.9em;margin:.3em .5em .8em 0}
+        .role{flex:1;border:3px solid #1c1b1a;background:#fffaf0;padding:.5em .7em;font-size:.72em;line-height:1.25;box-shadow:5px 5px 0 #1c1b1a}
+        .role small{display:block;font-family:"Courier New",monospace;font-size:.7em;letter-spacing:.1em;color:#d94a38;font-weight:700}
+        .role b{display:block;font-family:Georgia,serif;font-size:1.15em}
+        .honest{font-family:"Segoe Print","Bradley Hand","Marker Felt","Comic Sans MS",cursive;background:#ffe27a;font-size:.62em;padding:.6em .9em;transform:rotate(-.8deg);box-shadow:4px 6px 0 rgba(0,0,0,.13);margin-top:.5em;display:inline-block;max-width:30em}
+        .todo{border-bottom:3px wavy #d94a38}
+        .check{list-style:none;padding:0;margin:.3em 0}
+        .reveal ol.check li,.reveal ul.check li{font-size:.85em;list-style:none;margin:0 0 .6em;padding-left:1.7em;position:relative;line-height:1.25}
+        .reveal ul.check li:before{content:"";position:absolute;left:0;top:.12em;width:.95em;height:.95em;border:3px solid #1c1b1a;background:#fffaf0}
+        .reveal ul.check li:after{content:"✓";position:absolute;left:.12em;top:-.12em;color:#d94a38;font-weight:900;font-size:1.15em}
+        .closer{font-family:Georgia,serif;font-weight:800;font-size:1.05em;margin-top:.5em}
+        .closer span{border-bottom:4px solid #d94a38}
+        .reveal a{color:#d94a38}
+        </style>
+---
+
+## {#t-target}
+
+<div class="s1">
+<div>
+<div class="tag">T / TARGET</div>
+<div class="hero"><span class="strike">“Tugasnya numpuk.”</span><br>Itu gejala, <span class="hl">bukan diagnosisnya.</span></div>
+<p class="lead">Setelah ini, satu keluhan akademik bisa dibongkar jadi <b>2–3 penyebab yang ada datanya</b>.</p>
+<div class="pills"><span>problem statement</span><span>5 Whys</span><span>Ishikawa</span><span>Pareto</span><span>simpulan</span></div>
+</div>
+<div class="stack">
+<div class="sticky y n1">Laporan praktikum</div>
+<div class="sticky p n2">Proyek kelompok</div>
+<div class="sticky g n3">Presentasi</div>
+<div class="sticky y n4">Esai + materi yang tertinggal</div>
+</div>
+</div>
+
+<div class="note">Artefak: S-P01, tutorial 7 langkah dari Tim 11 (Tema 06). AI bertanya, mahasiswa menjawab dengan data sendiri.</div>
+
+::: notes
+Sekitar 45 detik. Buka dengan kalimat yang semua orang pernah ucapkan, lalu tegaskan itu baru gejala. Sebut lima hasil akhirnya.
+:::
+
+## {#a-attention}
+
+<div class="tag">A / ATTENTION</div>
+<div class="hero">Satu keluhan. <span class="hl">Tiga sumber.</span></div>
+
+<div class="row3">
+<div class="sticky y"><b>R01</b>Kewalahan “karena ga ngerti” materi salah satu mata kuliah (MK-A).</div>
+<div class="sticky p"><b>R02</b>Tenggat berdekatan sambil mengejar materi tertinggal. Hasilnya “kurang maksimal”.</div>
+<div class="sticky g"><b>R03</b>Buntu karena mengerjakan sistem rumit sekaligus, lalu dipecah jadi bagian kecil.</div>
+</div>
+
+<div class="nums">
+<div><b>3–4</b><span>tugas besar dalam 7 hari</span></div>
+<div><b>H-6</b><span>rata-rata baru mulai mengerjakan</span></div>
+<div><b>±38 jam</b><span>kerja di minggu puncak</span></div>
+</div>
+
+<div class="note">Angka: catatan tim (C-P01). Wawancara chat 3 Desember 2026 (menurut catatan tim). Eksplorasi dengan 3 responden, bukan survei.</div>
+
+::: notes
+Sekitar 1 menit. Tiga orang menyebut hal yang sama, tapi sumbernya beda. Bacakan satu kutipan. Sebut batasnya: tiga responden saja, jawaban R01 dan R02 singkat.
+:::
+
+## {#i-interest}
+
+<div class="tag">I / INTEREST</div>
+<div class="hero">Jangan percaya <span class="hl">tebakan pertama.</span></div>
+
+<div class="s3">
+<div>
+<ol class="flow">
+<li><b>5 Whys</b>: tanya “kenapa”, tiap jawaban wajib ada bukti</li>
+<li><b>Ishikawa</b>: petakan banyak penyebab, tandai ✔ atau ?</li>
+<li><b>Pareto</b>: hitung mana yang paling sering muncul</li>
+<li><b>Uji lagi</b> dengan data lain</li>
+</ol>
+</div>
+<div style="position:relative">
+<div class="pareto" style="margin-top:.4em">
+<div class="prow top"><span class="plbl">Perkiraan waktu terlalu optimis</span><span class="ptrack"><span class="pbar" style="width:100%"></span></span><span class="pnum">11</span></div>
+<div class="prow top"><span class="plbl">Tenggat tersebar di banyak kanal</span><span class="ptrack"><span class="pbar" style="width:82%"></span></span><span class="pnum">9</span></div>
+<div class="prow top"><span class="plbl">Tidak ada tenggat internal kelompok</span><span class="ptrack"><span class="pbar" style="width:64%"></span></span><span class="pnum">7</span></div>
+<div class="prow"><span class="plbl">Materi tertinggal / kurang dipahami</span><span class="ptrack"><span class="pbar" style="width:55%"></span></span><span class="pnum">6</span></div>
+<div class="prow"><span class="plbl">Rapat kepanitiaan bentrok jadwal</span><span class="ptrack"><span class="pbar" style="width:27%"></span></span><span class="pnum">3</span></div>
+<div class="prow"><span class="plbl">Fokus turun setelah begadang</span><span class="ptrack"><span class="pbar" style="width:18%"></span></span><span class="pnum">2</span></div>
+<div class="prow"><span class="plbl">Lain-lain</span><span class="ptrack"><span class="pbar" style="width:18%"></span></span><span class="pnum">2</span></div>
+</div>
+<div class="note">40 catatan kendala. Tiga teratas = <b>27 dari 40 (67,5%)</b>.</div>
+<div class="stamp">jam nyata ÷ perkiraan<b>1,64</b></div>
+</div>
+</div>
+
+::: notes
+Sekitar 1 menit. 5 Whys cuma satu rantai (Card, 2017), jadi dilengkapi Ishikawa dan Pareto. Rasio 1,64 berarti seluruh 11 tugas lebih lama dari perkiraan, sejalan dengan planning fallacy (Buehler dkk., 1994).
+:::
+
+## {#d-desire}
+
+<div class="tag">D / DESIRE</div>
+<div class="hero">Mahasiswa yang <span class="hl">menyetir.</span> AI cuma navigator.</div>
+
+<div class="roles">
+<div class="role"><small>MAHASISWA</small><b>Pegang kemudi</b>Data dan keputusan</div>
+<div class="role"><small>TEMAN + REVIEWER</small><b>Cek spion</b>Memeriksa hasil</div>
+<div class="role"><small>AI</small><b>Navigator</b>Bertanya; usulannya dicek</div>
+</div>
+
+<div class="pills"><span>7 langkah</span><span>hasil di tiap langkah</span><span>contoh</span><span>tabel salah kaprah</span><span>latihan + rubrik</span></div>
+
+<div class="honest">Catatan jujur: belum terbukti meningkatkan hasil belajar. Uji luar tim: 2 orang, dan keduanya belum selesai di Pareto. S&#8209;P01 kini punya jalur data kecil dan cara memilih kode.</div>
+
+::: notes
+Sekitar 1 menit. Usulan AI yang tidak ada di data dicoret atau diberi tanda tanya. Sebut jujur: 2 orang menguji, hasilnya temuan awal, bukan bukti. Keduanya belum menyelesaikan tabel Pareto, dan itu yang diperbaiki.
+:::
+
+## {#a-action}
+
+<div class="tag">A / ACTION</div>
+<div class="hero"><span class="strike">Numpuk.</span> <span class="hl">Terurai.</span></div>
+
+<ul class="check">
+<li>Pilih <b>satu</b> masalah akademik hari ini</li>
+<li>Catat kendalanya <b>2 minggu</b>, minimal 20 catatan (awal: 8–10)</li>
+<li>Jalankan <b>langkah 1–7</b> di S-P01 (<a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/31">PR #31</a>)</li>
+<li>Minta teman membaca hasilnya sebelum memutuskan</li>
+</ul>
+
+<div class="closer"><span>1 masalah · 2 minggu · 1 teman yang membaca.</span></div>
+
+::: notes
+Sekitar 45 detik. Tutup dengan satu ajakan, jangan merangkum ulang.
+:::
