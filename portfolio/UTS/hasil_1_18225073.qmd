@@ -12,7 +12,7 @@ execute:
 ---
 
 ::: {.callout-tip title="Status"}
-Laporan ini mempertahankan transkrip asli U001-U003 dan memisahkannya dari bahan pendukung setelah sesi: (1) klarifikasi retrospektif tentang pengalaman nyata menggantikan MC pada pentas seni SMA, (2) latihan pengembangan respons kepada Dimas, dan (3) draft self-talk yang disusun dari refleksi. Pengalaman MC merupakan bukti penerapan adaptasi yang diklarifikasi mahasiswa setelah sesi, bukan bagian dari transkrip awal. Latihan lanjutan Dimas dan draft self-talk disajikan sebagai pendalaman untuk memperlihatkan pengembangan strategi komunikasi dan pengelolaan diri.
+Laporan ini mempertahankan transkrip asli U001-U003 beserta jawaban peserta tambahan U004-U008, dan memisahkannya dari bahan pendukung setelah sesi: (1) klarifikasi retrospektif tentang pengalaman nyata menggantikan MC pada pentas seni SMA, (2) latihan pengembangan respons kepada Dimas, dan (3) draft self-talk yang disusun dari refleksi. Pengalaman MC merupakan bukti penerapan adaptasi yang diklarifikasi mahasiswa setelah sesi, bukan bagian dari transkrip awal. Latihan lanjutan Dimas dan draft self-talk disajikan sebagai pendalaman untuk memperlihatkan pengembangan strategi komunikasi dan pengelolaan diri.
 :::
 
 # A) Identitas
@@ -81,13 +81,12 @@ SWOT ini bersifat kontekstual, bukan label tetap tentang kepribadian. Kekuatan d
 
 # C) Skrip Percakapan
 
-**Transkrip aktual, bukan dialog karangan.** ID U dan AI memakai penghitung terpisah; urutan penyajian mengikuti kronologi. Label tahap adalah anotasi untuk membaca transkrip, bukan perubahan terhadap isi ujaran. Bahan pendukung setelah sesi (pendalaman Dimas, analisis U003, dan draft self-talk) tidak dimasukkan di bagian ini, tetapi disajikan pada bagian D.
+**Transkrip aktual, bukan dialog karangan.** ID U dan AI memakai penghitung terpisah; urutan penyajian mengikuti kronologi. Label tahap adalah anotasi untuk membaca transkrip, bukan perubahan terhadap isi ujaran. Giliran peserta U004–U008 ditambahkan setelah U003 sebagai jawaban tahap identifikasi, evaluasi, refleksi akhir, dan konfirmasi; pertanyaan fasilitator untuk giliran tersebut tidak tersedia. Bahan pendukung setelah sesi (pendalaman Dimas, analisis U003, dan draft self-talk) tidak dimasukkan di bagian ini, tetapi disajikan pada bagian D.
 
 ### U001 — Peserta — Identifikasi dan refleksi awal
 
 *Sumber: teks.*
 
-```text
 Nama: Sabrina Aurelyn Sibarani
 NIM: 18225073
 Kelas: K-03
@@ -97,44 +96,75 @@ Terkait profil dan komunikasiku: Berdasarkan tes, aku seorang ESFJ. Saat menyamp
 Kekuatanku adalah aku selalu memiliki rencana. Namun, kelemahanku adalah aku agak susah menerima perubahan rencana secara mendadak. Kalau dikritik, jujur aku merasa berterima kasih karena tanpa itu aku nggak akan tahu kalau aku salah; itu tandanya orang tersebut peduli. Meski begitu, tergantung cara penyampaiannya, di awal mungkin aku merasa sedikit tersinggung atau malu. Namun, aku pasti akan memproses dan merenungkannya sebagai bahan refleksi diri.
 
 Dalam komunikasi, aku selalu berusaha memahami berbagai sudut pandang dan karakteristik orang lain, sehingga aku bisa menyesuaikan emosi dan tindakanku. Kalau aku salah, aku akan minta maaf duluan, baru mencoba menjelaskan sudut pandangku, sambil tetap menjaga perasaan lawan bicara.
-```
+
 
 ### AI001 — AI (Fasilitator) — Simulasi: dialog diri
 
 *Sumber: teks.*
 
-```text
 Berdasarkan refleksi awal Anda, terlihat peta SWOT dan ASK subjektif yang sangat baik. Kekuatan Anda ada pada empati dan kemampuan melihat berbagai sudut pandang. Namun, ada keterbatasan yaitu kesulitan menerima perubahan rencana secara mendadak.
 
 Bayangkan Anda sedang berada dalam situasi nyata di mana rencana tugas kelompok yang sudah Anda susun rapi tiba-tiba harus dirombak total di menit-menit terakhir. Sebagai bentuk memimpin diri sendiri, tuliskan pesan (dialog internal atau self-talk) yang akan Anda sampaikan kepada diri Anda sendiri di momen krisis tersebut. Apa yang Anda katakan pada Sabrina?
-```
+
 
 ### U002 — Peserta — Simulasi: dialog diri
 
 *Sumber: teks.*
 
-```text
 Aku akan berusaha memahami situasi yang terjadi dan menerimanya. Aku akan mencoba mengatakan pada diriku sendiri untuk tenang dulu, tidak panik, dan pelan-pelan menyesuaikan diri dengan perubahan tersebut.
-```
+
 
 ### AI002 — AI (Fasilitator) — Simulasi pembanding dan uji ulang
 
 *Sumber: teks.*
 
-```text
 Baik. Sekarang mari kita uji pendekatan tersebut ke tokoh pembanding, serta melihat tindakan nyata Anda. Jawab dua situasi ini:
 1. Tokoh Pembanding (Dimas): Bayangkan temanmu Dimas merasa frustrasi karena rencana kelompok berubah mendadak. Dia tipe kritis dan logis, lalu bilang ke kamu, "Apa bukti pendekatan adaptasi ini lebih baik? Waktuku terbatas buat eksperimen hal baru." Apa balasan singkatmu ke Dimas?
 2. Uji Ulang Diri: Jika minggu depan rencana tugasmu mendadak dirombak lagi, apa tindakan konkret pertamamu sebelum emosi (tersinggung/malu) mengambil alih?
-```
+
 
 ### U003 — Peserta — Respons pembanding dan uji ulang
 
 *Sumber: teks.*
 
-```text
 1. “Aku ngerti waktumu terbatas. Gimana kalau kita bandingkan dulu kelebihan dan kekurangan cara lama dengan cara baru, supaya kita bisa memilih pendekatan yang paling efektif tanpa membuang banyak waktu?”
 2. “Aku akan mencoba menenangkan diri dulu dan memahami alasan perubahan rencana tersebut. Setelah itu, aku akan menyusun ulang prioritas dan menyesuaikan rencanaku, daripada langsung merasa kecewa karena rencana awalku berubah. Karena aku belajar bahwa tidak semua hal bisa sesuai dengan yang kita inginkan”
-```
+
+
+### U004 — Peserta — Identifikasi dan perencanaan
+
+*Sumber: teks.*
+
+Aku pengen belajar biar nggak gampang panik atau kecewa kalau sesuatu tiba-tiba nggak berjalan sesuai rencana. Soalnya aku termasuk orang yg suka nyiapin segala sesuatu dari awal, jadi kalau ada perubahan mendadak tuh kadang agak susah nerimanya wkwk. Aku juga mau belajar gimana caranya tetap tenang, mikir lebih jernih, dan fokus sama hal-hal yg masih bisa aku lakuin.
+
+
+### U005 — Peserta — Evaluasi awal
+
+*Sumber: teks.*
+
+Menurutku aku perlu diem bentar dulu sebelum bereaksi. Terus coba pahamin apa yg sebenernya berubah dan kenapa harus berubah. Habis itu baru lihat mana yg paling penting dan masih bisa aku kendalikan. Jadi jangan cuma bilang ke diri sendiri "tenang aja", tapi harus ada tindakan lanjutannya juga hehe.
+
+
+### U006 — Peserta — Refleksi akhir
+
+*Sumber: teks.*
+
+Aku jadi sadar kalau ternyata nggak semua hal harus berjalan sesuai rencana awal supaya tujuan kita tetap bisa tercapai. Mungkin selama ini aku terlalu fokus sama apa yg udah aku siapin, jadi pas ada perubahan rasanya kayak semua yg udah direncanain jadi berantakan. Padahal yaa namanya juga hidup wkwk, nggak semuanya bisa kita kontrol. Aku juga belajar kalau panik atau kecewa itu wajar, tapi jangan sampai perasaan itu malah bikin aku nggak ngapa-ngapain.
+
+
+### U007 — Peserta — Refleksi akhir
+
+*Sumber: teks.*
+
+Ke depannya aku mau coba lebih membiasakan diri buat nggak langsung bereaksi kalau ada perubahan. Mungkin bisa mulai dari ambil jeda sebentar, pahamin situasinya dulu, terus susun ulang prioritas. Kalau ada yg belum jelas, aku juga harus lebih berani buat nanya daripada langsung berasumsi sendiri. Intinya pengen lebih fleksibel aja tanpa kehilangan tanggung jawab sama hal yg harus aku kerjain.
+
+
+### U008 — Peserta — Konfirmasi
+
+*Sumber: teks.*
+
+Iyaa, udah sesuai kok. Menurutku poin paling pentingnya adalah aku harus bisa bedain mana hal yg emang nggak bisa aku ubah dan mana yg masih bisa aku usahain. Daripada terlalu lama mikirin perubahan yg udah terjadi, mending fokus ke respons dan tindakan yg bisa aku ambil.
+
 
 # D) Hasil, Evaluasi, dan Refleksi
 
@@ -252,7 +282,7 @@ Rumusan ini merupakan **draft pengembangan strategi setelah sesi**, bukan kutipa
 
 | Komponen | Bobot | Nilai komponen |
 |---|---:|---|
-| Makalah pra-UTS (`paper.qmd`) | 10% | Nilai dosen pada skala 0–100 |
+| Makalah pra-UTS (paper.qmd) | 10% | Nilai dosen pada skala 0–100 |
 | Sesi 1 | 18% | Jumlah enam skor / 24 × 100 |
 | Sesi 2a | 18% | Jumlah enam skor / 24 × 100 |
 | Sesi 2b | 18% | Jumlah enam skor / 24 × 100 |

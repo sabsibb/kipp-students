@@ -21,7 +21,7 @@ execute:
 | Versi bank/aturan penugasan | Bank/paket 2.0; sumber penugasan: kasus_2a_18225073.zip dan PENUGASAN.md |
 | Modalitas | Teks |
 | Kasus nyata/fiktif | Fiktif (Simulasi) |
-| Kelengkapan transkrip | Lengkap untuk percakapan simulasi yang tersedia (U001–U005 dan AI001–AI006); refleksi akhir tidak tercantum sebagai ujaran tersendiri di bagian C |
+| Kelengkapan transkrip | Lengkap untuk percakapan simulasi yang tersedia (U001–U005 dan AI001–AI006), ditambah jawaban peserta U006–U011 (identifikasi, evaluasi, refleksi akhir, dan konfirmasi) tanpa pertanyaan fasilitator |
 | Nama laporan menurut paket | hasil_2a_18225073.qmd |
 | Konfirmasi identitas/ringkasan | Terkonfirmasi sebelum laporan dibuat. |
 
@@ -62,95 +62,126 @@ Kasus 2a melibatkan rekan satu kelompok (Dimas) yang belum mulai menulis bagiann
 
 # C) Skrip Percakapan
 
-**Transkrip aktual, bukan dialog karangan.** ID U dan AI memakai penghitung terpisah; urutan penyajian mengikuti kronologi. Label tahap adalah anotasi untuk membaca transkrip, bukan perubahan terhadap isi ujaran.
+**Transkrip aktual, bukan dialog karangan.** ID U dan AI memakai penghitung terpisah; urutan penyajian mengikuti kronologi. Label tahap adalah anotasi untuk membaca transkrip, bukan perubahan terhadap isi ujaran. Giliran peserta U006–U011 ditambahkan setelah AI006 sebagai jawaban tahap identifikasi, evaluasi, refleksi akhir, dan konfirmasi; pertanyaan fasilitator untuk giliran tersebut tidak tersedia.
 
 ### U001 — Peserta — Simulasi awal
 
 *Sumber: teks.*
 
-```text
 hai dimass, btww deadline tuags kita udh bentar lagi nii tp aku lihat punya km blm ada di drivee. ada kendala gaa? atau aman?? cerita aja kok gpp
-```
+
 
 ### AI001 — AI (Dimas) — Simulasi awal
 
 *Sumber: teks.*
 
-```text
 Hai Sab... Iya, aku tahu deadlinenya sebentar lagi. Jujur aja, aku belum mulai nulis apa-apa di Drive. Aku ngerasa pembagian tugas kemarin itu agak aneh dan nggak adil buatku. Jadinya aku males ngerjainnya.
-```
+
 
 ### U002 — Peserta — Simulasi awal
 
 *Sumber: teks.*
 
-```text
 ngga adil gimanaa menurut kamuu? boleh jelasin gaa senyamannya aja gpp
-```
+
 
 ### AI002 — AI (Dimas) — Simulasi awal
 
 *Sumber: teks.*
 
-```text
 Gini lho Sab, aku ngerasa bagianku yang soal analisis data itu, porsinya jauh lebih besar dan butuh waktu lama buat diolah. Sementara yang lain cuma ngerjain bagian teori atau rangkuman. Aku bisa kok ngerjain analisisnya, tapi aku butuh ruang kerja yang jelas dan nggak diganggu-ganggu dulu, plus datanya juga belum rapi semua pas diserahin ke aku. Nggak adil rasanya kalau aku harus beresin semuanya sendirian dengan waktu sempit gini.
-```
+
 
 ### U003 — Peserta — Simulasi awal
 
 *Sumber: teks.*
 
-```text
 ngerti bangettsii, stelah aku cek lagi dan lihat di pembagiannya emg itu berat bangett, maafyaa aku di awal juga ga ikut bantu cek pembagian tugasnya jdi km kedapetan tugas yg berat sebelah. eum kita bilang di grup aja oke ga mnurut km? biar yg udh kelar kerjaannya pda bantuin bagian itu jdi km ga seberat itu deh tugasnya
-```
+
 
 ### AI003 — AI (Dimas) — Simulasi awal
 
 *Sumber: teks.*
 
-```text
 Makasih ya Sab udah mau ngecek lagi dan ngertiin posisiku. Aku hargai banget kamu sampai minta maaf segala, padahal ini kan salah kita bareng-bareng di awal. Tapi kalau soal minta tolong anak-anak grup buat ikut ngerjain analisisnya, jujur aku agak kurang sreg, Sab. Kalau terlalu banyak orang yang ikut ngolah data barengan, takutnya nanti malah makin berantakan, nggak konsisten, dan aku malah makin bingung. Sebenarnya aku bisa kok ngebut analisisnya sendiri, asalkan datanya udah rapi (cleaning data). Menurutmu, mending kita minta tolong siapa di grup yang lagi luang buat bantu rapihin dan nyiapin datanya aja biar aku bisa langsung eksekusi?
-```
+
 
 ### U004 — Peserta — Simulasi awal
 
 *Sumber: teks.*
 
-```text
 ooh iya benersi yg km bilangg oke bangett, aku bisa kok bantu rapihinn ntar aku juga coba tanya yg lain ya yang lagi luang. ntar siang ini paling lama kami kirim deh
-```
+
 
 ### AI004 — AI (Dimas) — Simulasi awal
 
 *Sumber: teks.*
 
-```text
 Wah, serius Sab? Makasih banyak lho. Kalau datanya beneran udah rapi siang ini, aku bisa langsung fokus gas ngerjain analisisnya tanpa pusing mikirin format yang berantakan. Estimasi dari aku, besok pagi udah kelar semua bagianku. Jadi kita masih ada sisa waktu seharian penuh buat review bareng-bareng sebelum di-submit besok malam. Kabarin aja ya kalau filenya udah kamu update di Drive. Thanks banget ya, Sab, udah mau dengerin dan gerak cepet.
-```
+
 
 ### AI005 — AI (Dimas) — Uji ulang
 
 *Sumber: teks.*
 
-```text
 Sab, datanya udah aku download dan cek. Sebagian besar udah rapi, makasih banyak ya bantuannya! Tapi di file Excel-nya, khusus untuk sheet 'Hasil Kuesioner', format angkanya masih ada yang beda-beda dan ada beberapa kolom yang kosong. Aku nggak berani narik kesimpulan atau ngisi sendiri karena takut salah analisis nanti. Boleh tolong dicek dan diseragamin lagi bagian itu aja? Kalau bisa sore ini udah clear, biar aku bisa langsung masuk 'goa' (fokus sendiri tanpa diganggu) buat ngerjain analisisnya sampai malam.
-```
+
 
 ### U005 — Peserta — Uji ulang
 
 *Sumber: teks.*
 
-```text
 boleh bangett ini aku lg luang lgsg aku kerjain yaa makasi udh dicekk!
-```
+
 
 ### AI006 — AI (Dimas) — Uji ulang
 
 *Sumber: teks.*
 
-```text
 Sip, thank you banget ya Sab! Ditunggu updatenya. Nanti kalau udah beres, kabarin aja di chat, habis itu aku bakal langsung kerjain dan usahain besok pagi udah upload hasilnya ke Drive. Semangat kita!
-```
+
+
+### U006 — Peserta — Identifikasi dan perencanaan
+
+*Sumber: teks.*
+
+Aku pengen bisa menghadapi teman yg belum ngerjain bagiannya tanpa langsung nyalahin dia. Soalnya bisa aja ada kendala yg belum kita tahu kan. Aku juga pengen tetap jaga hubungan baik, tapi di sisi lain tugas kelompoknya harus tetep selesai tepat waktu. Jadi menurutku penting buat cari tahu dulu masalahnya apa sebelum langsung nawarin solusi.
+
+
+### U007 — Peserta — Evaluasi
+
+*Sumber: teks.*
+
+Menurutku yg paling membantu tuh pas aku akhirnya nggak maksa Dimas buat dibantuin anggota lain ngerjain analisisnya. Awalnya aku mikir kalau makin banyak yg bantu pasti makin ringan, eh ternyata menurut dia malah bisa bikin datanya tambah berantakan wkwk. Jadi aku coba pahamin lagi apa yg sebenernya dia butuhin, dan ternyata dia lebih butuh bantuan buat cleaning data aja.
+
+
+### U008 — Peserta — Evaluasi
+
+*Sumber: teks.*
+
+Nah, kalau soal format angka sama kolom yg kosong, aku juga harus lebih teliti sih. Nggak bisa asal ngisi cuma biar datanya kelihatan lengkap. Aku perlu cek dulu ke data sumber atau tanya anggota yg punya datanya. Kalau emang belum ada informasinya, ya lebih baik dikonfirmasi daripada malah bikin data yg salah hehe.
+
+
+### U009 — Peserta — Refleksi akhir
+
+*Sumber: teks.*
+
+Aku belajar kalau bantu teman tuh nggak selalu berarti kita harus ikut ngerjain bagian utamanya. Kadang kita perlu ngerti dulu apa yg sebenernya dia butuhin. Kayak kasus Dimas ini, ternyata bantuan yg paling cocok justru nyiapin datanya supaya dia bisa fokus sama analisisnya sendiri.
+
+
+### U010 — Peserta — Refleksi akhir
+
+*Sumber: teks.*
+
+Mungkin ke depannya aku juga harus lebih aktif ngecek pembagian tugas dari awal. Jangan sampai baru tahu ada yg keberatan pas deadline udah mepet banget wkwk. Terus kalau ada masalah, jangan langsung berasumsi atau buru-buru ngasih solusi. Dengerin dulu, baru cari jalan keluarnya bareng-bareng.
+
+
+### U011 — Peserta — Konfirmasi
+
+*Sumber: teks.*
+
+Iyaa, sesuai kokk. Aku juga jadi sadar kalau komunikasi yg baik tuh nggak cukup cuma dengerin dan memahami orang lain. Kita juga perlu bikin kesepakatan yg jelas, misalnya siapa ngerjain apa dan kapan harus selesai. Terus jangan lupa dicek lagi progress-nya, biar nggak cuma jadi omongan doang hehe.
+
 
 # D) Hasil, Evaluasi, dan Refleksi
 
@@ -201,13 +232,13 @@ Sip, thank you banget ya Sab! Ditunggu updatenya. Nanti kalau udah beres, kabari
 | Pemilihan dan urutan repertoar | 4 | U001–U005, AI001–AI006 | Urutan respons relevan dan adaptif: membuka percakapan, menggali kendala, memvalidasi, menawarkan bantuan, menerima koreksi, lalu merespons permintaan lanjutan yang lebih spesifik. |
 | Eksekusi jelas, peduli dan konsisten | 4 | U001–U005 | Bahasa akrab sesuai relasi teman sebaya, tidak menghakimi, mengakui tanggung jawab bersama, dan menyebut tindakan serta waktu bantuan. Kejelasan ini tampak dalam simulasi. |
 | Evaluasi dan adaptasi | 4 | U003–U005, AI003–AI006 | Mahasiswa mengubah solusi awal setelah Dimas menjelaskan bahwa bantuan banyak orang pada analisis justru mengganggu. Ia juga menerima permintaan perbaikan data yang lebih spesifik. Skor belum maksimal karena tidak ada bukti file diperbarui atau hasil analisis ditinjau. |
-| Refleksi dan lesson learned | 4 | U001–U005, AI001–AI006 | Pembelajaran dapat dirumuskan dari proses: klarifikasi sebelum menilai, validasi tanpa mengambil alih, dan bantuan perlu disesuaikan dengan kebutuhan penerima. Namun, refleksi akhir tidak muncul sebagai jawaban mahasiswa yang berdiri sendiri dalam transkrip yang dicantumkan. |
+| Refleksi dan lesson learned | 4 | U001–U005, AI001–AI006 | Pembelajaran dapat dirumuskan dari proses: klarifikasi sebelum menilai, validasi tanpa mengambil alih, dan bantuan perlu disesuaikan dengan kebutuhan penerima. Jawaban refleksi akhir mahasiswa tercantum sebagai ujaran tersendiri pada U009–U010. |
 
 **Nilai sesi (usulan AI):** 24 / 24 × 100 = **100**. Skor ini merupakan estimasi berdasarkan bukti simulasi, bukan nilai resmi; dosen tetap dapat menyesuaikannya dengan rubrik dan kelengkapan refleksi.
 
 ## Refleksi dan lesson learned mahasiswa
 
-*Rumusan refleksi berikut disusun dari pilihan komunikasi dan respons yang terlihat dalam simulasi; bukan kutipan verbatim dari jawaban refleksi akhir.*
+*Rumusan refleksi berikut disusun dari pilihan komunikasi dan respons yang terlihat dalam simulasi; bukan kutipan verbatim dari jawaban refleksi akhir peserta (U009–U010).*
 
 - **Dugaan yang dikoreksi:** Ketika bagian tugas belum dikerjakan, penyebabnya belum tentu semata-mata kurang bertanggung jawab. Dalam simulasi, setelah ditanya, Dimas menjelaskan bahwa beban analisis lebih besar dan data belum rapi. Menggali penyebab membantu memilih solusi yang lebih tepat.
 - **Stimulus efektif:** Pertanyaan terbuka seperti "boleh jelasin gaa senyamannya aja" memberi ruang bagi Dimas untuk menjelaskan kendala. Validasi dan permintaan maaf atas kurangnya pemeriksaan pembagian tugas membantu percakapan beralih dari keluhan ke pencarian solusi.
@@ -225,13 +256,13 @@ Sip, thank you banget ya Sab! Ditunggu updatenya. Nanti kalau udah beres, kabari
 | Mengerjakan analisis | Dimas | Setelah data diterima; diupayakan selesai esok pagi | Ruang kerja mandiri dan data yang telah dibersihkan | Draft analisis diunggah ke Drive | Komitmen Dimas dalam simulasi; realisasi belum dibuktikan |
 | Review akhir bersama tim | Seluruh tim | Esok siang/sore sebelum tenggat pengumpulan | Semua bagian tugas tersedia | Catatan review ditutup dan tugas siap dikumpulkan pada malam hari | Rencana dalam simulasi; realisasi belum dibuktikan |
 
-**Batas bukti dan konfirmasi:** Laporan ini menganalisis percakapan simulasi yang dicantumkan pada bagian C. AI005 menyebut bahwa sebagian besar data sudah rapi, tetapi berkas Drive maupun pesan mahasiswa yang memperlihatkan proses pembaruan tidak tersedia dalam transkrip. Perbaikan lanjutan pada sheet kuesioner, unggahan analisis, serta review akhir juga belum dikonfirmasi selesai. Refleksi pada bagian D merupakan sintesis dari proses simulasi, bukan kutipan langsung dari jawaban refleksi akhir.
+**Batas bukti dan konfirmasi:** Laporan ini menganalisis percakapan simulasi yang dicantumkan pada bagian C. AI005 menyebut bahwa sebagian besar data sudah rapi, tetapi berkas Drive maupun pesan mahasiswa yang memperlihatkan proses pembaruan tidak tersedia dalam transkrip. Perbaikan lanjutan pada sheet kuesioner, unggahan analisis, serta review akhir juga belum dikonfirmasi selesai. Refleksi pada bagian D merupakan sintesis dari proses simulasi, bukan kutipan langsung dari jawaban refleksi akhir peserta (U009–U010).
 
 ## Bobot dan nilai akhir UTS
 
 | Komponen | Bobot | Nilai komponen |
 |---|---:|---|
-| Makalah pra-UTS (`paper.qmd`) | 10% | Nilai dosen pada skala 0–100 |
+| Makalah pra-UTS (paper.qmd) | 10% | Nilai dosen pada skala 0–100 |
 | Sesi 1 | 18% | Jumlah enam skor / 24 × 100 |
 | Sesi 2a | 18% | Jumlah enam skor / 24 × 100 |
 | Sesi 2b | 18% | Jumlah enam skor / 24 × 100 |
