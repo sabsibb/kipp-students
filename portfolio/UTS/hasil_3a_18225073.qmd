@@ -1,9 +1,8 @@
 ---
-title: "Laporan UTS KIPP - Sesi 3a"
-subtitle: "Menawarkan solusi TI dan AI - target pertama"
+title: "Laporan UTS KIPP 2026 — Versi 2.0"
+subtitle: "Sesi 3a — Kasus 3: Menawarkan solusi TI dan AI - target pertama"
 author: "Sabrina Aurelyn Sibarani"
 lang: id
-status: "Selesai"
 format:
   html:
     toc: true
@@ -17,14 +16,12 @@ execute:
 |---|---|
 | Nama mahasiswa | Sabrina Aurelyn Sibarani |
 | NIM | 18225073 |
-| Kelas | K-03 |
-| Tanggal pelaksanaan | 15 Oktober 2026 |
+| Kelas dan tanggal | K-03; 15 Oktober 2026 |
 | Nomor/judul kasus | Sesi 3a: Menawarkan solusi TI dan AI - target pertama |
-| Target | Budi (ID K3-02) |
-| Versi bank/paket | 2.0 |
-| Sumber penugasan | kasus_3a_18225073.zip dan PENUGASAN.md |
+| Nama dan ID target | Budi (ID K3-02) |
+| Versi bank/aturan penugasan | Bank/paket 2.0; sumber penugasan: kasus_3a_18225073.zip dan PENUGASAN.md |
 | Modalitas | Teks |
-| Konteks nyata/fiktif | Fiktif (Simulasi) |
+| Kasus nyata/fiktif | Fiktif (Simulasi) |
 | Kelengkapan transkrip | Lengkap |
 | Nama laporan menurut paket | hasil_3a_18225073.qmd |
 | Konfirmasi identitas/ringkasan | Terkonfirmasi pada Tahap F sebelum laporan dibuat |
@@ -33,134 +30,202 @@ execute:
 
 ## Kasus dan tujuan tindakan
 
-Pak Budi menghadapi masalah pesan berulang dan pesanan tercecer karena tenaga terbatas, tetapi ia belum yakin butuh AI, takut biaya mahal, dan khawatir prosedur terganggu. Tujuan komunikasinya adalah menggali kebutuhan dan menawarkan uji coba sistem TI/AI secara bertahap.
+Pak Budi mengalami kesulitan menangani pesan pelanggan dan mencatat pesanan ketika jumlah pesanan meningkat dan tenaga staf terbatas. Beberapa chat terlambat dibalas dan ada pesanan yang tercecer. Walaupun demikian, Pak Budi sudah terbiasa dengan prosedur manual dan khawatir teknologi baru akan menambah biaya, membingungkan staf, atau mengganggu operasional. Tujuan komunikasi adalah menggali kekhawatiran tersebut dan menawarkan uji coba solusi TI/AI secara bertahap, tanpa memaksa penggantian sistem manual.
 
 | Unsur | Isi |
 |---|---|
-| Tujuan komunikasi/tindakan | Meyakinkan Pak Budi untuk mencoba sistem TI/AI melalui uji coba sederhana terlebih dahulu. |
-| Keadaan awal | Pak Budi sudah nyaman dengan cara manual, takut biaya mahal, dan khawatir operasional terganggu. |
-| Indikator keberhasilan | Pak Budi bersedia menyetujui pilot project/uji coba sistem dengan prosedur cadangan yang jelas. |
-| Batas dan pilihan target | Tidak memaksa perombakan sistem total secara mendadak dan tetap mempertahankan prosedur manual sebagai cadangan. |
-| Tenggat | Dalam kerangka waktu operasional harian. |
+| Tujuan komunikasi/tindakan | Mendapatkan persetujuan bersyarat dari Pak Budi untuk mencoba sistem TI/AI pada skala kecil, setelah alur, biaya, dan prosedur cadangannya dijelaskan. |
+| Keadaan awal | Pak Budi menganggap prosedur manual sudah jelas, tetapi menghadapi chat yang terlambat dibalas dan pesanan yang tercecer. Ia khawatir terhadap biaya, adaptasi staf, dan gangguan operasional. |
+| Indikator keberhasilan | Pak Budi bersedia mencoba pilot project untuk 20 pesanan pertama; memahami bahwa AI hanya membantu tugas tertentu dan staf tetap memegang kontrol; serta memiliki prosedur manual sebagai cadangan. Persetujuan tersebut tetap bergantung pada rincian biaya sebelum sistem diaktifkan. |
+| Batas dan pilihan target | Tidak meminta penggantian sistem secara menyeluruh; mempertahankan kendali staf dan prosedur manual; tidak mengaktifkan sistem sebelum biaya dijelaskan. |
+| Tenggat | Pilot project direncanakan untuk 20 pesanan pertama pada hari berikutnya, dengan rincian biaya diberikan sebelum sistem dinyalakan. |
 
 ## Profil awal komunikator
 
-| Unsur | Laporan/dugaan awal | Bukti/ID | Kepastian dan batas |
+| Unsur | Laporan/dugaan awal | Bukti | Tingkat kepastian |
 |---|---|---|---|
-| Persepsi/SWOT subjektif | Kekuatan: Empati pada operasional klien dan menawarkan pendekatan bertahap. | U001, U002 | Dieksekusi dengan baik dalam simulasi. |
-| Attitude | Terbuka, menghargai sistem lama, dan tidak memaksa. | U001, U002 | Terlihat dari cara menyapa dan menanggapi keberatan. |
-| Knowledge | Mengetahui masalah operasional klien (pesanan tercecer, chat berulang). | U001 | Observasi awal kasus. |
-| Skill | Mampu meredakan kecemasan klien dan merumuskan solusi bertahap. | U003, U005 | Terlihat saat menangani krisis/error sistem. |
-| Preferensi/MBTI jika dilaporkan | Belum dilaporkan | - | - |
-| Peran, karakter, kultur/ko-kultur | Penyedia solusi TI yang suportif dan menghargai prosedur. | Keseluruhan transkrip | Jelas teramati. |
+| SWOT subjektif | Kekuatan yang ingin digunakan adalah empati terhadap kendala operasional dan kemampuan menawarkan solusi bertahap. Hal yang perlu dijaga adalah agar manfaat AI tidak dijanjikan berlebihan sebelum biaya dan kesiapan sistem jelas. | U001–U003 | Terlihat dari pendekatan dan penjelasan dalam simulasi; belum membuktikan kemampuan teknis sistem secara langsung. |
+| Attitude | Terbuka, menghargai cara kerja lama, dan tidak memaksa klien untuk langsung berubah. | U001, U002 | Terlihat dari cara membuka percakapan dan merespons keberatan. |
+| Knowledge | Memahami masalah awal yang disampaikan dalam kasus: chat berulang, pesanan tercecer, dan keterbatasan staf. | U001 | Pengetahuan ini berasal dari konteks kasus; belum menunjukkan pemahaman rinci tentang sistem operasional usaha Pak Budi. |
+| Skill | Perlu menunjukkan kemampuan menggali keberatan, menjelaskan alur solusi, serta memberi arahan saat terjadi kendala. | U002–U004 | Keterampilan tersebut tampak dalam respons simulasi, tetapi keberhasilan teknis jangka panjang belum diuji. |
+| Preferensi/MBTI jika dilaporkan | Belum dilaporkan. | - | Tidak ada dasar untuk menetapkan tipe MBTI komunikator atau target. |
+| Karakter, peran, kultur/ko-kultur | Berperan sebagai penyedia solusi TI yang membantu usaha klien. Pendekatan diarahkan pada kebutuhan operasional dan kebiasaan kerja klien. | Keseluruhan transkrip | Orientasi Pak Budi pada prosedur manual terlihat dalam dialog; latar budaya atau karakter kepribadian yang lebih spesifik tidak dijelaskan. |
 
 ## Dugaan awal profil target dan rencana
 
 | TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
 |---|---|---|---|---|
-| Target | Menyetujui uji coba sistem AI. | - | - | Pak Budi setuju pilot project. |
-| Attention | Menolak karena merasa cara lama sudah cukup. | Mengakui kebaikan sistem manual. | Pendekatan menghargai operasional lama. | Pak Budi merespons dan menjelaskan detail kendalanya. |
-| Interest | Takut biaya dan gangguan prosedur. | Menjelaskan perbandingan alur kerja & opsi bertahap. | Memberikan gambaran alur manual vs AI. | Pak Budi meminta rincian biaya dan prosedur cadangan. |
-| Desire | Ingin keamanan operasional terjamin. | Menawarkan SOP cadangan manual. | Jaminan prosedur manual tetap jalan. | Pak Budi merasa aman dan bersedia uji coba. |
-| Action | Memulai pilot project. | Menyetujui uji coba 20 pesanan pertama. | Kesepakatan uji coba bersyarat. | Pak Budi setuju mencoba sistem. |
+| Target | Pak Budi bersedia mencoba sistem secara terbatas dengan syarat biaya dan prosedur cadangan jelas. | - | - | Persetujuan pilot project yang bersyarat dan jelas ruang lingkupnya. |
+| Attention | Pak Budi merasa cara manual sudah cukup meskipun ada chat terlambat dan pesanan tercecer. | Mengakui bahwa prosedur lama sudah dipahami staf dan tidak perlu langsung diganti. | Membuka percakapan dengan memahami masalah, bukan langsung menjual teknologi. | Pak Budi bersedia menjelaskan kendala dan kekhawatirannya. |
+| Interest | Pak Budi ingin mengetahui bentuk konkret solusi, alur kerja, dan biaya. | Menjelaskan fungsi AI secara spesifik serta membandingkan peran AI dan staf. | Memberikan gambaran alur manual dibandingkan alur dengan bantuan AI; menjelaskan biaya sebelum aktivasi. | Pak Budi memahami pembagian tugas dan meminta rincian yang masih diperlukan. |
+| Desire | Pak Budi membutuhkan jaminan bahwa operasional tetap terkendali saat sistem bermasalah. | Menjelaskan bahwa staf tetap mengonfirmasi pesanan dan prosedur manual tetap tersedia. | Menawarkan pilot project terbatas dan prosedur fallback. | Pak Budi merasa cukup aman untuk mempertimbangkan uji coba. |
+| Action | Memulai pilot project untuk 20 pesanan pertama. | Menetapkan batas uji coba, prasyarat biaya, dan langkah jika terjadi error. | Meminta persetujuan eksplisit serta menyepakati tindak lanjut. | Pak Budi menyetujui uji coba dengan syarat rincian biaya dipelajari sebelum sistem dinyalakan. |
 
 # C) Skrip Percakapan
 
-### U001 - Mahasiswa - Simulasi Awal
+**Transkrip aktual, bukan dialog karangan.** ID U dan AI memakai penghitung terpisah; urutan penyajian mengikuti kronologi. Label tahap adalah anotasi untuk membaca transkrip, bukan perubahan terhadap isi ujaran.
+
+### U001 — Peserta — Simulasi awal
+
+*Sumber: teks.*
+
+```text
 Selamat pagi, Pak Budi. Perkenalkan, saya Sabrina. Saya dengar akhir-akhir ini Bapak cukup kewalahan membalas chat pelanggan dan mengatur pesanan. Saya paham pasti cukup merepotkan, apalagi kalau staf terbatas. Saya ingin ngobrol sebentar untuk memahami kendala yang Bapak hadapi dan mencari solusi yang bisa membantu, tanpa harus langsung mengubah cara kerja yang sudah berjalan. Apakah Bapak berkenan, Pak?
+```
 
-### AI001 - Budi - Simulasi Awal
+### AI001 — AI (Budi) — Simulasi awal
+
+*Sumber: teks.*
+
+```text
 Selamat pagi, Mbak Sabrina. Terima kasih atas perhatiannya. Memang betul belakangan ini pesanan sedang ramai, jadi ada beberapa chat pelanggan yang lambat terbalas dan satu-dua pesanan yang tercecer oleh staf saya. Tapi sebenarnya, prosedur manual yang kami pakai sekarang sudah sangat jelas alurnya bagi kami. Mengapa kami harus berubah? Saya justru khawatir kalau pakai sistem TI yang baru itu malah membuat staf saya bingung, mengganggu operasional harian yang sedang jalan, dan pastinya memakan biaya yang tidak sedikit.
+```
 
-### U002 - Mahasiswa - Simulasi Awal
+### U002 — Peserta — Simulasi awal
+
+*Sumber: teks.*
+
+```text
 Saya paham kekhawatiran Bapak. Kalau cara manual selama ini sudah berjalan baik, tentu kita tidak ingin malah mengganggu operasional. Saya tidak bermaksud meminta Bapak langsung mengganti sistem yang ada. Mungkin kita bisa mencoba solusi sederhana terlebih dahulu untuk membantu membalas pertanyaan berulang dan mencatat pesanan agar tidak terlewat. Uji cobanya bisa dilakukan secara bertahap, jadi staf punya waktu untuk beradaptasi. Menurut Bapak, apakah pendekatan seperti ini bisa dipertimbangkan?
+```
 
-### AI002 - Budi - Simulasi Awal
+### AI002 — AI (Budi) — Simulasi awal
+
+*Sumber: teks.*
+
+```text
 Pendekatan bertahap itu masuk akal, Mbak Sabrina. Saya hargai Mbak tidak memaksakan perombakan total secara mendadak. Tapi, 'solusi sederhana' yang Mbak maksud itu wujud konkretnya seperti apa? Saya butuh gambaran perbandingan alur kerjanya: kalau pakai cara manual staf saya seperti apa, lalu kalau pakai sistem AI ini jadinya bagaimana? Lalu soal uji coba tadi, apakah ada biaya yang harus saya keluarkan di awal? Saya harus tahu hitung-hitungannya dulu, dan saya juga harus memastikan staf saya tetap bisa pakai cara manual sebagai prosedur cadangan kalau tiba-tiba sistem barunya error pas lagi ramai.
+```
 
-### U003 - Mahasiswa - Simulasi Awal
+### U003 — Peserta — Simulasi awal
+
+*Sumber: teks.*
+
+```text
 Baik, Pak. Gambaran sederhananya, kalau sekarang staf harus membalas chat dan mencatat pesanan satu per satu, nantinya AI bisa membantu menjawab pertanyaan umum pelanggan, sementara pesanan tercatat otomatis di sistem agar lebih mudah dipantau. Staf tetap bertugas mengecek dan mengonfirmasi pesanan. Untuk biaya, kita bisa mulai dari uji coba skala kecil menggunakan opsi yang paling terjangkau. Saya akan menjelaskan biayanya terlebih dahulu sebelum Bapak memutuskan. Selama uji coba, staf juga tetap bisa menggunakan prosedur manual sebagai cadangan jika sistem mengalami kendala. Jadi, operasional tetap berjalan seperti biasa. Bagaimana, Pak, apakah Bapak bersedia mencoba pada sebagian kecil pesanan terlebih dahulu?
+```
 
-### AI003 - Budi - Simulasi Awal
+### AI003 — AI (Budi) — Simulasi awal
+
+*Sumber: teks.*
+
+```text
 Baik, penjelasan alur perbandingannya cukup masuk akal buat saya, Mbak Sabrina. Saya setuju dengan konsep bahwa AI hanya menangani pertanyaan umum di awal, sementara staf saya tetap memegang kontrol akhir untuk konfirmasi pesanan. Itu membuat saya merasa lebih aman. Kalau memang prosedur manual kami tidak dihilangkan dan bisa jadi cadangan, saya bersedia mencoba pilot project ini. Mari kita coba untuk 20 pesanan pertama besok saja dulu. Tapi ingat ya Mbak, tolong kirimkan rincian biayanya untuk saya pelajari sebelum sistemnya benar-benar dinyalakan.
+```
 
-### AI004 - Budi - Uji Ulang
+### AI004 — AI (Budi) — Uji ulang
+
+*Sumber: teks.*
+
+```text
 Mbak Sabrina, pagi ini sistem AI-nya sepertinya salah membaca format alamat dari beberapa pelanggan baru. Akibatnya, datanya tidak masuk ke rekap pesanan. Staf saya sekarang panik dan bingung karena tidak ada panduan tertulis atau SOP tentang langkah apa yang harus dilakukan jika sistemnya error seperti ini. Kami harus bagaimana sekarang? Apakah sistemnya dimatikan saja dulu dan kita kembali 100% ke manual sampai masalahnya beres?
+```
 
-### U004 - Mahasiswa - Uji Ulang
+### U004 — Peserta — Uji ulang
+
+*Sumber: teks.*
+
+```text
 Selamat pagi, Pak. Tenang dulu, Pak, kita tangani satu per satu. Untuk sementara, pesanan yang alamatnya gagal terbaca bisa dicatat secara manual agar tidak ada pesanan yang terlewat. Minta staf memeriksa kembali alamat pelanggan sebelum pesanan diproses. Saya sarankan fitur pembacaan alamat AI dihentikan sementara, tetapi fitur lain yang masih berjalan normal tetap digunakan. Saya juga akan membantu menyusun SOP sederhana untuk menangani error, termasuk langkah pemeriksaan dan prosedur kembali ke manual jika diperlukan. Setelah masalah alamat diperbaiki dan diuji, kita bisa menggunakannya kembali secara bertahap. Jadi, operasional tetap berjalan tanpa harus membuang sistem yang sudah kita uji, Pak.
+```
 
-### AI005 - Budi - Uji Ulang
+### AI005 — AI (Budi) — Uji ulang
+
+*Sumber: teks.*
+
+```text
 Syukurlah kalau begitu, Mbak Sabrina. Instruksinya sangat jelas dan masuk akal. Saya sudah minta staf untuk langsung mencatat alamat secara manual sesuai prosedur lama khusus untuk pesanan yang bermasalah ini, dan membiarkan AI tetap jalan untuk membalas chat umum. Tolong SOP daruratnya segera dikirimkan ya Mbak, walau sederhana tidak apa-apa, yang penting staf saya punya pegangan tertulis kalau ada kendala lagi. Terima kasih atas respons cepatnya dan tidak memaksa sistemnya jalan terus saat sedang error. Operasional kami jadi bisa jalan terus pagi ini.
+```
 
 # D) Hasil, Evaluasi, dan Refleksi
 
 ## Hasil tujuan dan perubahan SWOT/ASK
 
-| Unsur | Awal | Akhir | Bukti/ID | Jenis bukti dan batas |
+| Unsur | Awal | Akhir | Bukti giliran | Jenis bukti dan batas |
 |---|---|---|---|---|
-| Persepsi/kesimpulan SWOT | Takut biaya dan gangguan prosedur (A rendah). | Bersedia uji coba bersyarat (Pilot Project). | AI003 | Bukti dialog tertulis. |
-| Attitude | Hati-hati, mengutamakan kepastian. | Lebih terbuka setelah dijelaskan alur dan prosedur cadangan. | AI003, AI005 | Respons setuju dan kooperatif. |
-| Knowledge | Menguasai prosedur lama, skeptis pada alternatif. | Memahami perbandingan alur kerja manual vs AI. | AI003 | Persetujuan atas penjelasan alur. |
-| Skill/kesiapan | Perlu panduan dan prosedur cadangan. | Siap menjalankan pilot project dengan SOP darurat. | AI005 | Implementasi pencatatan manual darurat. |
+| Kesimpulan SWOT | Pak Budi merasa prosedur manual sudah cukup dan khawatir teknologi menambah biaya serta mengganggu operasional. | Bersedia mencoba pilot project untuk 20 pesanan pertama, dengan syarat rincian biaya dipelajari sebelum sistem dinyalakan. | AI001, AI003 | Persetujuan bersyarat dalam dialog; belum membuktikan pilot benar-benar dijalankan. |
+| Attitude | Hati-hati dan mempertanyakan alasan untuk berubah. | Lebih terbuka terhadap uji coba terbatas serta menghargai pendekatan yang tidak memaksa. | AI001–AI003 | Terlihat dari pernyataan setuju mencoba dan apresiasi terhadap pendekatan bertahap. |
+| Knowledge | Memahami prosedur manual, tetapi belum mendapat gambaran rinci tentang pembagian tugas saat menggunakan AI. | Memahami alur yang dijelaskan: AI membantu pertanyaan umum, sementara staf tetap mengonfirmasi pesanan. | AI002, AI003 | Pemahaman ditunjukkan melalui tanggapan; kemampuan sistem dan rincian biaya belum diverifikasi. |
+| Skill | Membutuhkan kepastian tentang prosedur cadangan jika terjadi error. | Staf diarahkan kembali mencatat alamat secara manual untuk pesanan bermasalah, sementara AI tetap digunakan untuk chat umum. | AI004, AI005 | Budi melaporkan tindakan staf dan operasional tetap berjalan; belum ada bukti SOP tertulis telah diterima. |
 
-## Evaluasi stimulus-respons dan diagnosis profil
+## Evaluasi stimulus–respons dan diagnosis profil
 
-| Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons target | Perubahan ASK/SWOT | Adaptasi |
+| Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons | Perubahan ASK/SWOT | Adaptasi |
 |---|---|---|---|---|---|
-| U001-AI002 | A rendah (takut perubahan & biaya). | Menawarkan ngobrol tanpa merombak total sistem lama. | Menanyakan wujud konkret, rincian biaya, dan prosedur cadangan. | A meningkat karena dihargai. | Mahasiswa memberikan alur perbandingan kerja. |
-| U003-AI003 | S siap dengan syarat prosedur cadangan. | Menjelaskan alur bertahap & manual sebagai cadangan. | Setuju uji coba 20 pesanan pertama. | S/kesiapan tercapai untuk pilot project. | Mahasiswa mengawal dengan penjelasan biaya. |
-| AI004-U004 | K/S panik saat sistem error. | Menenangkan, mengisolasi error, & menyarankan manual sementara. | Merasa tenang, meminta SOP tertulis, dan melanjutkan operasional. | Kesiapan krisis teratasi dengan baik. | Mahasiswa menawarkan pembuatan SOP darurat. |
+| U001–AI001 | A awal rendah: target melihat sistem manual sudah cukup dan mengkhawatirkan perubahan. | Membuka percakapan dengan mengakui beban kerja serta menyatakan tidak akan langsung mengubah sistem lama. | Budi menjelaskan masalah dan menyebut kekhawatiran biaya, kebingungan staf, serta gangguan operasional. | Masalah dan keberatan target menjadi lebih jelas; belum ada persetujuan. | Mengakui keberatan dan menawarkan pendekatan bertahap, bukan langsung mendesak pembelian. |
+| U002–AI002 | Interest mulai terbentuk, tetapi target masih membutuhkan informasi konkret. | Menawarkan bantuan untuk pertanyaan berulang dan pencatatan pesanan melalui uji coba bertahap. | Budi meminta contoh alur, rincian biaya, dan kepastian prosedur manual sebagai cadangan. | Target mulai mempertimbangkan solusi, tetapi belum memiliki informasi yang cukup untuk memutuskan. | Menjelaskan pembagian tugas AI dan staf serta menyatakan biaya akan dijelaskan sebelum keputusan. |
+| U003–AI003 | Action awal tercapai secara bersyarat. | Menjelaskan fungsi AI, kendali akhir staf, opsi biaya terjangkau, dan prosedur manual sebagai fallback. | Budi menyetujui pilot project untuk 20 pesanan pertama dan meminta rincian biaya sebelum aktivasi. | Sikap dan kesiapan berubah menjadi kesediaan mencoba; persetujuan belum tanpa syarat. | Menindaklanjuti dengan rincian biaya dan memastikan prasyarat dipenuhi sebelum aktivasi. |
+| AI004–U004–AI005 | Terjadi kendala teknis; target kembali khawatir dan meminta arahan. | Menenangkan target, menyarankan pencatatan manual untuk alamat bermasalah, menghentikan sementara fitur terkait, serta menyiapkan SOP. | Budi melaporkan staf telah mencatat alamat bermasalah secara manual dan AI tetap digunakan untuk chat umum; ia meminta SOP tertulis. | Kesiapan menghadapi gangguan membaik pada tingkat tindakan sementara, tetapi prosedur tertulis dan perbaikan teknis belum terbukti selesai. | Memisahkan fungsi yang bermasalah dari fungsi yang masih berjalan dan perlu menuntaskan SOP serta uji ulang. |
 
 ## Pengaruh pesan personal dan kualitas relasi
 
-| Episode/ID | Pesan personal/bantuan konkret | Respons teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
+| Episode/ID | Pesan personal/kepedulian | Respons yang teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
 |---|---|---|---|---|
-| U001 | "tanpa harus langsung mengubah cara kerja yang sudah berjalan" | "Saya hargai Mbak tidak memaksakan perombakan total..." | Kepercayaan awal terbangun. | Menurunkan defensivitas (A). |
-| U003 | "selama uji coba, staf juga tetap bisa menggunakan prosedur manual..." | "Itu membuat saya merasa lebih aman... bersedia mencoba..." | Rasa aman tinggi berkat opsi cadangan. | Tercapainya kesepakatan uji coba. |
-| U004 | "Tenang dulu, Pak... pesanan bisa dicatat secara manual..." | "Instruksinya sangat jelas dan masuk akal... Terima kasih atas respons cepatnya" | Kepercayaan dan kredibilitas menguat saat krisis. | Mempertahankan sistem tanpa kepanikan. |
+| U001–U002 | Mengakui bahwa prosedur manual sudah dipahami staf dan tidak meminta perubahan total. | Budi menyampaikan kekhawatiran secara rinci dan mengapresiasi pendekatan bertahap. | Percakapan menjadi lebih terbuka karena keberatan target ditanggapi, bukan disanggah. | Membantu menggali kebutuhan; belum cukup untuk menyimpulkan kepercayaan sudah tinggi. |
+| U003 | Menjelaskan bahwa AI hanya membantu pertanyaan umum dan staf tetap mengonfirmasi pesanan; prosedur manual tersedia sebagai cadangan. | Budi menyatakan merasa lebih aman dan bersedia mencoba 20 pesanan pertama. | Rasa aman meningkat karena pembagian kontrol dan fallback dijelaskan. | Mendukung persetujuan pilot bersyarat; rincian biaya masih harus diberikan. |
+| U004 | Memberikan langkah sementara yang spesifik saat terjadi error dan tidak memaksakan fitur yang bermasalah tetap berjalan. | Budi menyebut instruksi jelas, meminta SOP tertulis, dan melaporkan operasional tetap berjalan. | Respons cepat membantu menjaga komunikasi saat krisis. | Menunjukkan kredibilitas dalam penanganan awal; belum membuktikan masalah teknis telah diperbaiki. |
 
 ## Uji ulang dan pembelajaran
 
 | Unsur | Bukti/uraian |
 |---|---|
-| Kendala baru atau peristiwa sejenis | Sistem AI salah membaca format alamat pada pesanan baru saat uji coba pagi hari (AI004). |
-| Respons awal dibanding uji ulang | Pak Budi sempat panik dan ingin mematikan total, tetapi langsung tenang setelah diarahkan menggunakan prosedur manual darurat (AI005). |
-| Revisi rencana/dukungan | Mengisolasi modul yang error (alamat), mempertahankan fitur chat, dan menyusun SOP darurat tertulis (U004). |
-| Indikator perbaikan | Staf tetap melanjutkan operasional tanpa menghentikan seluruh sistem (AI005). |
-| Transfer dan keterbatasan | Kemampuan mengelola krisis teknis pada klien yang sangat prosedural (ISTJ). |
+| Kendala baru atau peristiwa sejenis | Sistem salah membaca format alamat pelanggan baru sehingga data tidak masuk ke rekap pesanan (AI004). |
+| Respons awal dibanding uji ulang | Budi awalnya panik dan mempertimbangkan mematikan seluruh sistem. Setelah mendapat arahan, staf mencatat alamat bermasalah secara manual dan AI tetap digunakan untuk membalas chat umum (AI005). |
+| Revisi rencana/dukungan | Menggunakan pencatatan manual untuk alamat yang gagal terbaca, menghentikan sementara fitur pembacaan alamat, dan menyiapkan SOP darurat (U004). |
+| Indikator perbaikan | Budi melaporkan operasional tetap berjalan dan staf memiliki langkah sementara untuk pesanan bermasalah (AI005). Tidak ada data jumlah pesanan yang terselamatkan atau bukti bahwa error sudah diperbaiki. |
+| Transfer dan keterbatasan | Pendekatan ini dapat diterapkan saat menawarkan teknologi kepada klien yang mengutamakan kestabilan prosedur. Namun, tidak ada informasi yang cukup untuk menetapkan MBTI atau karakter kepribadian tertentu pada Budi. |
 
 ## Penilaian enam dimensi
 
-| Dimensi | Skor 1-4/BT | ID dan kutipan bukti | Alasan sesuai indikator |
-|---|---|---|---|
-| Tujuan dan konteks | 4 | U001, U003 | Sangat fokus meyakinkan klien lewat uji coba bertahap yang relevan. |
-| Persepsi dan validasi profil/status | 4 | U001, U002 | Sangat menghargai prosedur lama klien dan kekhawatiran biayanya. |
-| Pemilihan dan urutan repertoar | 4 | Keseluruhan | Dengar kendala -> tawarkan tanpa merombak -> jelaskan alur -> siapkan cadangan. |
-| Eksekusi jelas, peduli dan konsisten | 4 | U003, U004 | Komunikasi sangat terstruktur, tenang, dan solutif saat krisis. |
-| Evaluasi dan adaptasi | 4 | U004 | Cepat beradaptasi saat terjadi error alamat dengan solusi SOP darurat. |
-| Refleksi dan lesson learned | 4 | Refleksi F | Memahami pentingnya validasi ketakutan klien dan penyediaan prosedur cadangan. |
+| Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan |
+|---|---:|---|---|
+| Tujuan dan konteks | 4 | U001–U003 | Tujuan jelas dan relevan: memperoleh persetujuan pilot project terbatas dengan prasyarat biaya serta prosedur cadangan. |
+| Persepsi dan validasi profil/status | 4 | U001–U002 | Mengakui keberhasilan prosedur manual sekaligus menggali kekhawatiran biaya, adaptasi staf, dan gangguan operasional. |
+| Pemilihan dan urutan repertoar | 4 | U002–U004 | Urutan respons sesuai kebutuhan: validasi keberatan, penjelasan alur, penawaran uji coba, lalu penanganan error dengan fallback. |
+| Eksekusi jelas, peduli dan konsisten | 4 | U001, U003, U004 | Penjelasan cukup konkret, tidak memaksa, dan tetap tenang saat target menghadapi kendala. |
+| Evaluasi dan adaptasi | 3 | AI004–AI005, U004 | Mampu menyesuaikan respons dan menjaga operasional sementara, tetapi SOP belum terbukti dikirim, biaya belum ditunjukkan, dan perbaikan modul belum diuji ulang. |
+| Refleksi dan lesson learned | 4 | Refleksi mahasiswa | Pelajaran utama sudah diidentifikasi, tetapi refleksi masih dapat diperdalam dengan membahas keterbatasan penawaran, seperti kebutuhan estimasi biaya dan validasi teknis sebelum aktivasi. |
 
-**Nilai sesi:** Usulan AI = 24 / 24 x 100 = **100** *(Memerlukan moderasi dosen)*.
+**Hasil usulan skor:** 23/24 × 100 = **95,8/100**. Skor tinggi didukung oleh tujuan yang jelas, validasi kekhawatiran klien, urutan solusi yang bertahap, dan respons yang tenang saat terjadi error. Nilai akhir tetap mengikuti moderasi dosen.
 
 ## Refleksi dan lesson learned mahasiswa
 
-- **Dugaan yang dikoreksi:** Dugaan awal terbukti benar; Pak Budi memang khawatir biaya mahal, operasional terganggu, dan staf kesulitan beradaptasi.
-- **Stimulus efektif/tidak efektif:** Memahami kekhawatiran pelanggan, memberikan solusi bertahap, dan menyediakan prosedur cadangan manual sangat efektif.
-- **Pertumbuhan PASK/ASK diri:** Belajar cara menawarkan solusi teknologi kepada pelaku usaha tradisional tanpa membuat mereka merasa terancam atau dipaksa.
-- **Relasi:** Menjaga ketenangan, tidak langsung mematikan sistem saat error, dan menyediakan solusi manual sementara membuat Pak Budi merasa aman dan percaya.
-- **Preferensi, peran, budaya:** Menghargai sifat ISTJ yang prosedural, membutuhkan kepastian detail alur kerja, dan mengutamakan SOP tertulis.
-- **Pelajaran untuk situasi berikutnya:** Saat mengenalkan teknologi baru pada bisnis konvensional, selalu siapkan rencana cadangan (fallback plan) dan SOP tertulis untuk mengantisipasi kepanikan saat error.
+- **Dugaan yang dikoreksi:** Kekhawatiran Pak Budi bukan hanya soal ketidaktahuan terhadap AI, tetapi juga biaya, adaptasi staf, dan risiko terhadap operasional. Penjelasan bertahap membantu, tetapi kekhawatiran biaya belum selesai karena rincian biaya belum muncul dalam transkrip.
+- **Stimulus efektif/tidak efektif:** Mengakui manfaat prosedur manual, menjelaskan pembagian tugas AI dan staf, serta menawarkan fallback efektif untuk membangun kesediaan mencoba. Namun, menyebut opsi yang paling terjangkau belum cukup tanpa rincian biaya yang konkret.
+- **Pertumbuhan PASK/ASK diri:** Belajar bahwa menawarkan teknologi bukan sekadar menjelaskan fitur, tetapi juga menunjukkan bagaimana teknologi masuk ke alur kerja tanpa menghilangkan kendali pengguna.
+- **Relasi:** Menjaga ketenangan, memberi instruksi praktis, dan tidak memaksakan sistem yang sedang bermasalah membantu mempertahankan komunikasi dengan klien. Kepercayaan tetap perlu dijaga melalui tindak lanjut yang benar-benar dilakukan.
+- **Preferensi, peran, budaya:** Budi terlihat mengutamakan prosedur yang jelas dan kendali operasional. Tidak ada bukti yang cukup untuk menyimpulkan MBTI atau latar budaya tertentu.
+- **Pelajaran untuk situasi berikutnya:** Sebelum pilot dimulai, siapkan rincian biaya, pembagian tanggung jawab, SOP fallback tertulis, dan kriteria kapan fitur harus dihentikan atau diaktifkan kembali. Setelah error, lakukan uji ulang dan dokumentasikan hasilnya sebelum menyatakan masalah selesai.
 
 ## Tindak lanjut dan batas bukti
 
 | Langkah | Penanggung jawab | Waktu | Dukungan | Indikator/cara evaluasi | Status rencana/pelaksanaan |
 |---|---|---|---|---|---|
-| Pencatatan manual darurat | Staf Pak Budi | Segera (Pagi ini) | Panduan mahasiswa | Tidak ada pesanan terlewat | Terlaksana |
-| Mematikan sementara fitur alamat | Sabrina / Tim IT | Pagi ini | Isolasi sistem | Error tidak meluas | Terlaksana |
-| Menyusun SOP darurat tertulis | Sabrina | Hari ini | Format dokumen sederhana | SOP dikirim ke Pak Budi | Disepakati |
-| Uji ulang modul alamat | Sabrina & Staf | Setelah perbaikan | Evaluasi bersama | Fitur alamat berfungsi normal | Direncanakan |
+| Mencatat manual alamat dari pesanan yang bermasalah | Staf Pak Budi | Saat error terjadi | Prosedur manual lama dan arahan U004 | Alamat diperiksa dan pesanan tetap masuk ke proses manual | Dilaporkan terlaksana oleh Budi pada AI005; jumlah pesanan tidak disebutkan. |
+| Menghentikan sementara fitur pembacaan alamat | Sabrina/Tim IT bersama staf | Saat error terjadi | Isolasi fitur yang bermasalah | Error alamat tidak mengganggu fungsi lain | Disarankan pada U004; AI005 mengonfirmasi pencatatan manual dan AI chat tetap berjalan, tetapi status teknis penonaktifan fitur tidak dijelaskan secara eksplisit. |
+| Mengirim rincian biaya pilot project | Sabrina/Tim IT | Sebelum sistem dinyalakan | Estimasi biaya dan pilihan paket | Budi dapat mempelajari serta menyetujui biaya | Diminta oleh Budi pada AI003; pengiriman belum ditunjukkan dalam transkrip. |
+| Menyusun dan mengirim SOP darurat | Sabrina | Segera setelah respons error | Format SOP sederhana dan langkah fallback | Staf menerima panduan tertulis untuk menangani error | Dijanjikan pada U004 dan diminta kembali oleh Budi pada AI005; belum ada bukti SOP selesai atau terkirim. |
+| Memperbaiki dan menguji ulang fitur pembacaan alamat | Sabrina/Tim IT | Setelah penyebab error diperbaiki | Sampel alamat dan pengujian bersama staf | Data alamat masuk ke rekap dengan benar sebelum fitur digunakan kembali | Direncanakan pada U004; hasil perbaikan dan uji ulang belum tersedia. |
+| Menjalankan pilot project 20 pesanan pertama | Pak Budi, staf, dan tim TI | Hari berikutnya setelah persyaratan terpenuhi | Rincian biaya, SOP, dan prosedur manual cadangan | Pesanan tercatat, chat tertangani, dan kesalahan dicatat untuk evaluasi | Disetujui secara bersyarat pada AI003; pelaksanaan pilot belum dibuktikan oleh transkrip. |
 
 **Konfirmasi akhir:** Terkonfirmasi pada Tahap F (Hasil & Refleksi) sebelum laporan dibuat.
 
-{{< include "../../includes/uts-penilaian.md" >}}
+## Bobot dan nilai akhir UTS
+
+| Komponen | Bobot | Nilai komponen |
+|---|---:|---|
+| Makalah pra-UTS (`paper.qmd`) | 10% | Nilai dosen pada skala 0–100 |
+| Sesi 1 | 18% | Jumlah enam skor / 24 × 100 |
+| Sesi 2a | 18% | Jumlah enam skor / 24 × 100 |
+| Sesi 2b | 18% | Jumlah enam skor / 24 × 100 |
+| Sesi 3a | 18% | Jumlah enam skor / 24 × 100 |
+| Sesi 3b | 18% | Jumlah enam skor / 24 × 100 |
+| **Total** | **100%** | |
+
+**Nilai akhir UTS = 0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b)**, dengan seluruh nilai komponen pada skala 0–100. Bobot ini berlaku di dalam nilai UTS.
+
+Nilai sesi hanya dihitung jika keenam skor sah tersedia. BT berarti belum dapat ditetapkan, bukan nol; komponen yang belum tersedia atau belum dapat dinilai tidak dianggap nol dan bobotnya tidak dinormalisasi ulang. Nilai akhir ditulis **Belum dihitung** sampai nilai makalah dan kelima sesi tersedia.
+
+Rata-rata sesi 2a/2b dan 3a/3b boleh ditampilkan sebagai ringkasan Kasus 2 dan 3. Kontribusi Kasus 1 adalah 18%, Kasus 2 adalah 36%, dan Kasus 3 adalah 36%; ringkasan kasus tidak dihitung lagi sebagai komponen tambahan.
+
+Rubrik makalah belum ditetapkan dalam dokumen ini. Gunakan nilai makalah dari dosen atau rubrik makalah resmi bila tersedia; jangan menerapkan rubrik performance enam dimensi pada makalah atau mengarang skor. Semua usulan skor AI memerlukan moderasi dosen.

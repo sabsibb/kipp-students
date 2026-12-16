@@ -1,9 +1,9 @@
 ---
-title: "Laporan UTS KIPP - Sesi 1"
-subtitle: "Memimpin diri dan terus belajar"
+title: "Laporan UTS KIPP 2026 — Versi 2.0"
+subtitle: "Sesi 1 — Kasus 1: Memimpin diri dan terus belajar"
 author: "Sabrina Aurelyn Sibarani"
+date: "2026-10-02"
 lang: id
-status: "Selesai"
 format:
   html:
     toc: true
@@ -12,7 +12,7 @@ execute:
 ---
 
 ::: {.callout-tip title="Status"}
-Laporan ini telah selesai disusun berdasarkan simulasi interaktif Sesi 1.
+Laporan ini mempertahankan transkrip asli U001-U003 dan memisahkannya dari bahan pendukung setelah sesi: (1) klarifikasi retrospektif tentang pengalaman nyata menggantikan MC pada pentas seni SMA, (2) latihan pengembangan respons kepada Dimas, dan (3) draft self-talk yang disusun dari refleksi. Pengalaman MC merupakan bukti penerapan adaptasi yang diklarifikasi mahasiswa setelah sesi, bukan bagian dari transkrip awal. Latihan lanjutan Dimas dan draft self-talk disajikan sebagai pendalaman untuk memperlihatkan pengembangan strategi komunikasi dan pengelolaan diri.
 :::
 
 # A) Identitas
@@ -21,14 +21,12 @@ Laporan ini telah selesai disusun berdasarkan simulasi interaktif Sesi 1.
 |---|---|
 | Nama mahasiswa | Sabrina Aurelyn Sibarani |
 | NIM | 18225073 |
-| Kelas | K-03 |
-| Tanggal pelaksanaan | 15 Oktober 2026 |
+| Kelas dan tanggal | K-03; 15 Oktober 2026 |
 | Nomor/judul kasus | Sesi 1: Memimpin diri dan terus belajar |
-| Target | Diri mahasiswa; tokoh pembanding Dimas (K1-04) |
-| Versi bank/paket | 2.0 |
-| Sumber penugasan | kasus_1_18225073.zip dan PENUGASAN.md |
+| Nama dan ID target | Diri mahasiswa; tokoh pembanding Dimas (K1-04, fiktif dalam simulasi) |
+| Versi bank/aturan penugasan | Bank/paket 2.0; sumber penugasan: kasus_1_18225073.zip dan PENUGASAN.md |
 | Modalitas | Teks |
-| Konteks nyata/fiktif | Nyata (refleksi diri mahasiswa) dan hipotetis/fiktif (tokoh pembanding Dimas) |
+| Kasus nyata/fiktif | Nyata (refleksi diri mahasiswa) dan hipotetis/fiktif (tokoh pembanding Dimas) |
 | Kelengkapan transkrip | Lengkap |
 | Nama laporan menurut paket | hasil_1_18225073.qmd |
 | Konfirmasi identitas/ringkasan | ID Giliran U001 |
@@ -41,125 +39,231 @@ Mahasiswa mengevaluasi cara memimpin diri sendiri saat menghadapi hambatan belaj
 
 | Unsur | Isi |
 |---|---|
-| Tujuan komunikasi/tindakan | Memetakan hambatan personal dalam menerima kritik dan perubahan rencana, serta merumuskan tindakan adaptasi regulasi emosi. |
-| Keadaan awal | Mahasiswa menyadari kelemahan dalam menerima perubahan rencana mendadak dan memiliki reaksi awal tersinggung saat dikritik. |
-| Indikator keberhasilan | Mahasiswa mampu merumuskan langkah konkret menenangkan diri dan dapat memberikan argumen yang rasional serta memvalidasi kendala tokoh pembanding. |
-| Batas dan pilihan target | Tidak memaksa pengubahan karakter MBTI secara fundamental, melainkan penyesuaian bentuk respons (dari reaktif menjadi responsif/apresiatif). |
-| Tenggat | Fleksibel / Simulasi saat ini |
+| Tujuan komunikasi/tindakan | Mengembangkan kemampuan memimpin diri ketika menghadapi perubahan mendadak: mengenali reaksi awal, menilai kembali situasi, memilih tindakan yang masih dapat dikendalikan, dan menyesuaikan prioritas. Dalam komunikasi interpersonal, mahasiswa juga berlatih merespons keberatan Dimas dengan validasi dan pertimbangan rasional. |
+| Keadaan awal | Mahasiswa memiliki kecenderungan menyusun rencana dan menyadari bahwa perubahan mendadak dapat memunculkan rasa tersinggung, malu, atau kesulitan menerima keadaan. Klarifikasi pengalaman MC menunjukkan reaksi panik dan keinginan menolak ketika tanggung jawab berubah pada H-1. |
+| Indikator keberhasilan | (1) Mampu menyebutkan pemicu dan reaksi awal; (2) merumuskan langkah untuk tidak langsung bertindak berdasarkan emosi; (3) menyesuaikan tindakan dengan kebutuhan situasi; (4) menyusun pesan kepada rekan yang mengakui kendalanya dan menawarkan proses pengambilan keputusan yang efisien. Pengalaman MC memberi bukti penerapan adaptasi. Dalam pendalaman komunikasi, Dimas juga menunjukkan kesediaan mempertimbangkan uji terbatas setelah menerima usulan yang lebih terukur. |
+| Batas dan pilihan target | Target utama adalah pengelolaan diri mahasiswa. Dimas berfungsi sebagai tokoh pembanding untuk menguji penyesuaian gaya komunikasi, melihat respons terhadap pesan yang diberikan, dan melatih proses mencapai kesepakatan. Fokusnya bukan mengubah karakter/MBTI, melainkan memperluas pilihan respons dari reaktif menjadi lebih terarah dan adaptif. |
+| Tenggat | Refleksi sesi dan satu pengalaman nyata retrospektif; praktik konsisten pada situasi berikutnya masih menjadi tindak lanjut. |
 
 ## Profil awal komunikator
 
-| Unsur | Laporan/dugaan awal | Bukti/ID | Kepastian dan batas |
+| Unsur | Laporan/dugaan awal | Bukti | Tingkat kepastian |
 |---|---|---|---|
-| Persepsi/SWOT subjektif | S: Melihat berbagai sudut pandang, empati. W: Sulit terima perubahan rencana, tersinggung di awal kritik. O: Belajar dari kesalahan. | U001 | Laporan diri mahasiswa yang cukup akurat dan sadar-diri. |
-| Attitude | Menjaga perasaan orang lain (harmoni), terbuka pada perbaikan jika disampaikan dengan baik. | U001 | Laporan diri; terbukti dalam skenario penyelesaian konflik. |
-| Knowledge | Paham bahwa kritik adalah bentuk kepedulian. | U001 | Laporan diri. |
-| Skill | Mendengarkan aktif, menyesuaikan emosi, klarifikasi pendapat. | U001 | Laporan diri. |
+| SWOT subjektif | S: Berusaha memahami berbagai sudut pandang; mampu beradaptasi dan mempersiapkan diri ketika mendapat tanggung jawab mendadak. W: Sulit menerima perubahan rencana; pada awalnya dapat panik dan ingin menolak. O: Mengolah pengalaman dan perubahan sebagai kesempatan belajar. | U001; klarifikasi pengalaman nyata pentas seni SMA | Refleksi diri ditambah satu pengalaman konkret yang dilaporkan mahasiswa. Pengalaman MC mendukung kemampuan adaptasi pada satu situasi, tetapi belum membuktikan konsistensi di semua konteks. |
+| Attitude | Menghargai kritik sebagai bentuk kepedulian dan terbuka pada perbaikan. Dalam pengalaman pentas seni, meskipun awalnya panik dan ingin menolak, mahasiswa akhirnya menerima tanggung jawab karena memahami keadaan tidak dapat diubah dan acara tetap membutuhkan MC. | U001; klarifikasi pengalaman nyata pentas seni SMA | Laporan diri yang didukung satu contoh perilaku. Alasan penerimaan peran dijelaskan mahasiswa; konsistensi sikap dalam situasi lain belum dapat disimpulkan. |
+| Knowledge | Memahami bahwa kritik dapat membantu menyadari kesalahan dan menjadi bahan refleksi; dalam situasi perubahan peran, mahasiswa memahami bahwa keadaan tidak dapat diubah dan persiapan menjadi langkah yang dapat dilakukan. | U001; klarifikasi pengalaman nyata pentas seni SMA | Pemahaman tercermin dalam penjelasan tindakan, tetapi tidak ada bukti pengetahuan teknis MC yang perlu dinilai dalam laporan ini. |
+| Skill | Menyatakan berusaha memahami sudut pandang orang lain, mengelola emosi, meminta maaf, dan menjelaskan pendapat dengan tetap menjaga perasaan lawan bicara. Dalam pengalaman pentas seni, mahasiswa menerima peran MC mendadak, berlatih, lalu berhasil memandu acara. | U001; klarifikasi pengalaman nyata pentas seni SMA | Ada contoh konkret adaptasi dan persiapan, tetapi bukti ini khusus pada pelaksanaan MC; belum membuktikan semua keterampilan komunikasi yang disebutkan. |
 | Preferensi/MBTI jika dilaporkan | ESFJ | U001 | Laporan diri dari hasil tes sebelumnya, bukan diagnosis simulasi. |
-| Peran, karakter, kultur/ko-kultur | Kolaborator yang mengutamakan kedamaian dan kejelasan struktural. | U001 | Dugaan berdasarkan respons orientasi harmoni. |
+| Karakter, peran, kultur/ko-kultur | Cenderung mengutamakan keharmonisan, pemahaman sudut pandang, dan kejelasan saat berkomunikasi. | U001 | Interpretasi terbatas dari refleksi diri, bukan hasil pengukuran karakter atau pengamatan eksternal. |
+
+### Sintesis SWOT subjektif berdasarkan bukti
+
+| Unsur | Temuan | Dasar bukti | Implikasi pengembangan |
+|---|---|---|---|
+| Strengths (kekuatan) | Mampu melihat sudut pandang orang lain; bersedia mengevaluasi kritik; pernah menerima tanggung jawab mendadak dan menyiapkan diri melalui latihan. | U001; pengalaman menggantikan MC pada H-1 dan berhasil memandu acara dengan lebih dari 700 tamu. | Kekuatan empati dan kesiapan belajar dapat digunakan untuk menilai ulang situasi, bukan hanya mempertahankan rencana awal. |
+| Weaknesses (kelemahan) | Perubahan mendadak dapat memicu panik/keinginan menolak; pada kritik tertentu dapat muncul rasa tersinggung atau malu. | U001; klarifikasi pengalaman MC. | Perlu strategi jeda, klarifikasi kebutuhan, dan pengurutan prioritas sebelum mengambil keputusan. |
+| Opportunities (peluang) | Perubahan peran dapat menjadi kesempatan melatih kemampuan baru dan membangun kepercayaan diri melalui persiapan. | Pengalaman MC: menerima peran lalu berlatih dan berhasil menjalankan tugas. | Mengubah situasi tak terduga menjadi kesempatan belajar setelah kebutuhan dan batas waktu dipahami. |
+| Threats (ancaman/kendala eksternal) | Pemberitahuan pada H-1 membatasi waktu persiapan; acara melibatkan lebih dari 700 tamu sehingga tanggung jawab tampil memiliki cakupan audiens besar. | Klarifikasi pengalaman MC. | Pada perubahan serupa, perlu segera mengidentifikasi kebutuhan minimum, waktu yang tersedia, dan dukungan yang dapat diminta. |
+
+SWOT ini bersifat kontekstual, bukan label tetap tentang kepribadian. Kekuatan dan kelemahan ditarik dari refleksi diri, sedangkan peluang dan kendala eksternal diturunkan dari satu pengalaman yang dilaporkan mahasiswa.
 
 ## Dugaan awal profil target dan rencana
 
-*Catatan: Target pada kasus ini adalah diri sendiri dan penyesuaian gaya ke tokoh K1-04 (Dimas - INTJ).*
+*Catatan: Target utama TAIDA adalah pengembangan diri mahasiswa. Dimas (K1-04) merupakan tokoh pembanding untuk menguji penyesuaian pesan, bukan target utama perubahan diri.*
 
 | TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
 |---|---|---|---|---|
-| Target | Dimas (K1-04) | A: Skeptis, butuh efisiensi. | Validasi kendala waktunya, tawarkan analisis rasional (K/S). | Persetujuan mempertimbangkan komparasi. |
-| Attention | Tinggi (ada keluhan konkret) | - | Menyatakan pengertian atas waktunya. | "Aku ngerti waktumu terbatas." |
-| Interest | Rendah terhadap metode baru | S: Buktikan efektivitas. | Tawarkan perbandingan. | Kesediaan membandingkan plus-minus. |
-| Desire | - | - | Fokus pada hasil akhir yang efektif. | Pemilihan pendekatan paling logis. |
-| Action | Evaluasi bersama | K: Analisis objektif. | Keputusan berdasarkan perbandingan. | Kesepakatan langkah tanpa buang waktu. |
+| Target | Mampu mengelola respons saat rencana berubah dan tetap memilih tindakan yang mendukung tujuan. Dimas digunakan sebagai pembanding komunikasi. | A: Menyadari reaksi awal; K: memahami alasan/konteks; S: memilih langkah adaptasi. | Menggabungkan jeda, klarifikasi, penataan prioritas, dan komunikasi yang menghargai kendala rekan. | U001-U003 menunjukkan pengenalan hambatan dan rumusan strategi; pengalaman MC menjadi satu contoh penerapan nyata. |
+| Attention | Menyadari perubahan mendadak merupakan pemicu yang dapat memunculkan kepanikan atau kekecewaan. | A: mengenali reaksi awal tanpa langsung mengikutinya. | Mengambil jeda dan menyebutkan apa yang berubah. | U001-U002; pengalaman MC memperlihatkan reaksi awal panik. |
+| Interest | Memahami bahwa respons yang dipilih setelah reaksi awal dapat memengaruhi penyelesaian tugas. | K: mengidentifikasi alasan perubahan, kebutuhan situasi, dan hal yang masih dapat dikendalikan. | Bertanya/ mencari konteks sebelum menilai perubahan sebagai kegagalan rencana. | Dalam pengalaman MC, mahasiswa memahami bahwa perubahan sudah terjadi dan situasi mengharuskannya mengambil peran. |
+| Desire | Memilih untuk tetap berkontribusi dan tidak berhenti pada keinginan menolak. | A: menerima keadaan tanpa menyangkal emosi; S: menyiapkan respons. | Mengarahkan perhatian pada langkah yang dapat dilakukan. | Pengalaman MC: mahasiswa menerima peran dan berlatih. |
+| Action | Menjalankan tanggung jawab baru serta menguji komunikasi yang menghargai kendala rekan. | S: persiapan, penyesuaian, dan penyampaian pesan yang jelas; K: menetapkan ukuran/alternatif. | Berlatih sebelum tampil; kepada Dimas, menawarkan perbandingan dan uji terbatas. | Hasil MC dilaporkan berhasil pada acara dengan lebih dari 700 tamu. Pendalaman komunikasi kemudian mengembangkan respons Dimas hingga bersedia mempertimbangkan uji terbatas. |
 
 # C) Skrip Percakapan
 
-### U001 - Mahasiswa - Identifikasi & Refleksi Awal
+**Transkrip aktual, bukan dialog karangan.** ID U dan AI memakai penghitung terpisah; urutan penyajian mengikuti kronologi. Label tahap adalah anotasi untuk membaca transkrip, bukan perubahan terhadap isi ujaran. Bahan pendukung setelah sesi (pendalaman Dimas, analisis U003, dan draft self-talk) tidak dimasukkan di bagian ini, tetapi disajikan pada bagian D.
+
+### U001 — Peserta — Identifikasi dan refleksi awal
+
+*Sumber: teks.*
+
+```text
 Nama: Sabrina Aurelyn Sibarani
 NIM: 18225073
 Kelas: K-03
 
-Terkait profil dan komunikasiku: Berdasarkan tes, aku seorang ESFJ. Saat menyampaikan ide, aku biasanya melihat situasi dan audiensnya dulu. Kalau merasa nyaman dan kondisinya pas, aku bisa langsung berbicara. Tapi kalau suasananya sudah didominasi orang lain, aku cenderung mendengarkan dulu. Untuk memahami sesuatu, aku butuh gambaran besar konsep sekaligus contoh konkretnya, tergantung mana yang jadi prioritas. 
+Terkait profil dan komunikasiku: Berdasarkan tes, aku seorang ESFJ. Saat menyampaikan ide, aku biasanya melihat situasi dan audiensnya dulu. Kalau merasa nyaman dan kondisinya pas, aku bisa langsung berbicara. Tapi kalau suasananya sudah didominasi orang lain, aku cenderung mendengarkan dulu. Untuk memahami sesuatu, aku butuh gambaran besar konsep sekaligus contoh konkretnya, tergantung mana yang jadi prioritas.
 
 Kekuatanku adalah aku selalu memiliki rencana. Namun, kelemahanku adalah aku agak susah menerima perubahan rencana secara mendadak. Kalau dikritik, jujur aku merasa berterima kasih karena tanpa itu aku nggak akan tahu kalau aku salah; itu tandanya orang tersebut peduli. Meski begitu, tergantung cara penyampaiannya, di awal mungkin aku merasa sedikit tersinggung atau malu. Namun, aku pasti akan memproses dan merenungkannya sebagai bahan refleksi diri.
 
 Dalam komunikasi, aku selalu berusaha memahami berbagai sudut pandang dan karakteristik orang lain, sehingga aku bisa menyesuaikan emosi dan tindakanku. Kalau aku salah, aku akan minta maaf duluan, baru mencoba menjelaskan sudut pandangku, sambil tetap menjaga perasaan lawan bicara.
+```
 
-### AI001 - Fasilitator - Tahap Simulasi
-Berdasarkan refleksi awal Anda, terlihat peta SWOT dan ASK subjektif yang sangat baik. Kekuatan Anda ada pada empati dan kemampuan melihat berbagai sudut pandang. Namun, ada keterbatasan yaitu kesulitan menerima perubahan rencana secara mendadak. 
+### AI001 — AI (Fasilitator) — Simulasi: dialog diri
+
+*Sumber: teks.*
+
+```text
+Berdasarkan refleksi awal Anda, terlihat peta SWOT dan ASK subjektif yang sangat baik. Kekuatan Anda ada pada empati dan kemampuan melihat berbagai sudut pandang. Namun, ada keterbatasan yaitu kesulitan menerima perubahan rencana secara mendadak.
 
 Bayangkan Anda sedang berada dalam situasi nyata di mana rencana tugas kelompok yang sudah Anda susun rapi tiba-tiba harus dirombak total di menit-menit terakhir. Sebagai bentuk memimpin diri sendiri, tuliskan pesan (dialog internal atau self-talk) yang akan Anda sampaikan kepada diri Anda sendiri di momen krisis tersebut. Apa yang Anda katakan pada Sabrina?
+```
 
-### U002 - Mahasiswa - Tahap Simulasi
-Aku akan berusaha memahami situasi yang terjadi dan menerimanya. Aku akan mencoba mengatakan pada diriku sendiri untuk tenang dulu, tidak panik, dan pelan-pelan menyesuaikan diri dengan perubahan tersebut. 
+### U002 — Peserta — Simulasi: dialog diri
 
-### AI002 - Fasilitator - Simulasi Pembanding & Uji Ulang
+*Sumber: teks.*
+
+```text
+Aku akan berusaha memahami situasi yang terjadi dan menerimanya. Aku akan mencoba mengatakan pada diriku sendiri untuk tenang dulu, tidak panik, dan pelan-pelan menyesuaikan diri dengan perubahan tersebut.
+```
+
+### AI002 — AI (Fasilitator) — Simulasi pembanding dan uji ulang
+
+*Sumber: teks.*
+
+```text
 Baik. Sekarang mari kita uji pendekatan tersebut ke tokoh pembanding, serta melihat tindakan nyata Anda. Jawab dua situasi ini:
 1. Tokoh Pembanding (Dimas): Bayangkan temanmu Dimas merasa frustrasi karena rencana kelompok berubah mendadak. Dia tipe kritis dan logis, lalu bilang ke kamu, "Apa bukti pendekatan adaptasi ini lebih baik? Waktuku terbatas buat eksperimen hal baru." Apa balasan singkatmu ke Dimas?
 2. Uji Ulang Diri: Jika minggu depan rencana tugasmu mendadak dirombak lagi, apa tindakan konkret pertamamu sebelum emosi (tersinggung/malu) mengambil alih?
+```
 
-### U003 - Mahasiswa - Respons Pembanding & Uji Ulang
+### U003 — Peserta — Respons pembanding dan uji ulang
+
+*Sumber: teks.*
+
+```text
 1. “Aku ngerti waktumu terbatas. Gimana kalau kita bandingkan dulu kelebihan dan kekurangan cara lama dengan cara baru, supaya kita bisa memilih pendekatan yang paling efektif tanpa membuang banyak waktu?”
 2. “Aku akan mencoba menenangkan diri dulu dan memahami alasan perubahan rencana tersebut. Setelah itu, aku akan menyusun ulang prioritas dan menyesuaikan rencanaku, daripada langsung merasa kecewa karena rencana awalku berubah. Karena aku belajar bahwa tidak semua hal bisa sesuai dengan yang kita inginkan”
+```
 
 # D) Hasil, Evaluasi, dan Refleksi
 
 ## Hasil tujuan dan perubahan SWOT/ASK
 
-| Unsur | Awal | Akhir | Bukti/ID | Jenis bukti dan batas |
+| Unsur | Awal | Akhir | Bukti giliran | Jenis bukti dan batas |
 |---|---|---|---|---|
-| Persepsi/kesimpulan SWOT | Cenderung panik/kecewa saat rencana berubah mendadak. | Mampu merasionalkan situasi dan menata ulang prioritas. | U003 | Laporan niat perbaikan mahasiswa (self-talk hipotetis). |
-| Attitude | Tersinggung di awal jika dikritik secara kasar. | Menerima realita "tidak semua hal bisa sesuai keinginan". | U003 | Pergeseran sikap menjadi lebih berbesar hati (responsif). |
-| Knowledge | Tahu kelemahan diri sendiri. | Tahu cara menenangkan Dimas (INTJ) dengan data komparatif. | U003 | Repertoar komunikasi yang ditunjukkan. |
-| Skill/kesiapan | Kesulitan beradaptasi spontan. | Menyiapkan kerangka tindakan: diam, pahami alasan, tata prioritas. | U003 | Kesiapan mental untuk skenario nyata. |
+| Perception (Persepsi) | Menyadari bahwa perubahan rencana mendadak sulit diterima dan dapat memunculkan reaksi emosional. | Mampu membedakan reaksi awal dari keadaan yang perlu dihadapi. Dalam pengalaman MC, mahasiswa menyadari bahwa pergantian sudah terjadi dan acara tetap membutuhkan pengganti. | U001-U003; klarifikasi pengalaman MC | Ada contoh penilaian ulang situasi pada satu kejadian. Rincian proses berpikir saat itu berasal dari klarifikasi retrospektif, bukan catatan sezaman. |
+| Attitude (Sikap) | Menghargai kritik, tetapi mengakui bahwa cara penyampaian dapat menimbulkan rasa tersinggung atau malu; perubahan mendadak dapat memicu panik. | Tetap menerima tanggung jawab meskipun reaksi awalnya ingin menolak. | U001; klarifikasi pengalaman MC | Menunjukkan kesediaan bertindak setelah emosi awal. Tidak membuktikan bahwa rasa panik hilang sepenuhnya atau sikap ini konsisten dalam semua konteks. |
+| Knowledge (Pengetahuan) | Mengetahui pentingnya menerima kritik dan memahami sudut pandang orang lain. | Dapat menjelaskan urutan strategi: menenangkan diri, memahami alasan perubahan, lalu menyusun ulang prioritas. Pengalaman MC menunjukkan persiapan melalui latihan sebagai langkah menghadapi tuntutan baru. | U001-U003; klarifikasi pengalaman MC | Pengetahuan/strategi dapat dijelaskan secara verbal dan didukung satu contoh penerapan. Efektivitas setiap langkah secara terpisah belum diuji. |
+| Skill (Keterampilan) | Menyatakan berusaha menyesuaikan emosi dan menjaga perasaan lawan bicara; kesulitan spontan menghadapi perubahan. | Dalam pengalaman MC, menerima peran pengganti pada H-1, berlatih, dan berhasil memandu acara dengan lebih dari 700 tamu. Dalam simulasi, menyusun pesan yang memvalidasi kendala waktu Dimas dan mengusulkan perbandingan. | U001-U003; klarifikasi pengalaman MC | Ada bukti pelaksanaan nyata pada keterampilan adaptasi/persiapan dan bukti komunikasi yang berkembang dari validasi, komparasi, hingga kesepakatan uji terbatas dalam latihan lanjutan. |
 
-## Evaluasi stimulus-respons dan diagnosis profil
+## Evaluasi stimulus–respons dan diagnosis profil
 
-| Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons target (Dugaan) | Perubahan ASK/SWOT | Adaptasi |
-|---|---|---|---|---|---|
-| Pembanding (Dimas) - U003 | Dimas skeptis dan efisien waktunya (K1-04 INTJ). | "Aku ngerti waktumu terbatas. Gimana kalau kita bandingkan dulu kelebihan dan kekurangan..." | Keterbukaan berkat validasi jadwal dan argumen logika. | Sikap kolaboratif meningkat tanpa mengorbankan logika/data. | Menyesuaikan gaya empati ESFJ menjadi lebih struktural/komparatif. |
+| Episode/ID | Stimulus/konteks | Respons | Perubahan ASK/SWOT | Adaptasi |
+|---|---|---|---|---|
+| Self-talk — U001-U002 | Fasilitator meminta mahasiswa membayangkan rencana tugas kelompok dirombak pada menit terakhir. | Mahasiswa menyatakan akan menenangkan diri, tidak panik, menerima situasi, dan menyesuaikan diri secara bertahap. | K: mampu menyebut strategi dasar regulasi respons; A: menunjukkan niat menerima perubahan. | Jawaban masih hipotetis pada tahap ini; belum menunjukkan tindakan nyata. |
+| Pembanding — U003 | Dalam skenario, Dimas meminta bukti dan menyatakan waktu terbatas untuk eksperimen. | Mahasiswa mengakui keterbatasan waktu dan mengajak membandingkan kelebihan-kekurangan pendekatan lama dan baru. | A: mengakui kendala lawan bicara; K: mengusulkan penilaian komparatif; S: memilih ajakan diskusi, bukan paksaan. | Dalam pendalaman lanjutan, Dimas menyatakan bersedia mempertimbangkan uji kecil dengan batas waktu dan indikator yang jelas. Ini memperlihatkan perkembangan percakapan setelah mahasiswa mengubah usulan umum menjadi langkah yang lebih terukur. |
+| Pengalaman nyata — MC pentas seni SMA | Pada H-1, mahasiswa diberi tahu bahwa ia perlu menggantikan MC yang sebelumnya direncanakan. | Awalnya panik dan ingin menolak; kemudian menerima peran, berlatih, dan berhasil memandu acara dengan lebih dari 700 tamu. | A: tetap mengambil tanggung jawab walau ada reaksi awal; K: memahami perubahan tidak dapat dibatalkan; S: mempersiapkan diri melalui latihan. | Ini bukti penerapan nyata yang dilaporkan mahasiswa. Setelah acara, panitia juga menyampaikan bahwa penampilan MC sudah oke. Hasil pelaksanaan dan tanggapan positif panitia memperkuat bukti bahwa mahasiswa mampu menyesuaikan diri dan menjalankan tanggung jawab baru. |
+
+### Catatan pendalaman simulasi — Dimas (tambahan, bukan transkrip asli)
+
+Bagian berikut merupakan **pendalaman latihan komunikasi setelah sesi**. Tujuannya mengembangkan pesan U003 agar lebih operasional ketika Dimas meminta bukti dan khawatir kehilangan waktu. Percakapan ini memperlihatkan bagaimana diskusi bergerak dari validasi menuju uji terbatas, indikator, dan kesepakatan.
+
+**Draf respons Dimas dalam simulasi:**
+> “Kalau hanya membandingkan, apa langkah konkretnya? Aku tidak ingin mencoba metode baru terlalu lama sampai mengganggu target utama.”
+
+**Draf jawaban mahasiswa untuk latihan:**
+> “Kita tidak perlu langsung mengubah seluruh cara kerja. Kita bisa mencoba cara baru pada satu bagian kecil terlebih dahulu. Sebelum mulai, kita sepakati hasil yang ingin dicapai, batas waktu, dan siapa yang mengerjakannya. Setelah itu, kita bandingkan hasilnya dengan cara lama dari sisi waktu dan kualitas. Kalau hasilnya tidak lebih baik atau justru menghambat target, kita bisa kembali ke cara lama.”
+
+**Draf respons Dimas berikutnya dalam simulasi:**
+> “Kalau ruang lingkupnya kecil, waktunya dibatasi, dan hasilnya bisa dibandingkan, aku bersedia mempertimbangkannya. Pastikan percobaan ini tidak menggeser target utama.”
+
+**Draf penutup mahasiswa:**
+> “Setuju. Kita tentukan dulu bagian kecil yang paling aman untuk diuji, lalu catat hasilnya. Jadi keputusan akhirnya berdasarkan perbandingan, bukan sekadar asumsi bahwa cara baru pasti lebih baik.”
+
+**Nilai pembelajaran dari pendalaman:** pesan awal U003 sudah memvalidasi kendala waktu dan menawarkan komparasi. Dalam latihan lanjutan, mahasiswa memperjelas usulan melalui ruang lingkup uji, batas waktu, pembagian tanggung jawab, indikator hasil, dan pilihan untuk kembali ke cara lama. Dimas kemudian menyatakan bersedia mempertimbangkan uji kecil selama tidak mengganggu target utama. Alur ini menunjukkan bahwa pendekatan yang empatik sekaligus terukur dapat membawa percakapan menuju kesepakatan yang lebih konkret.
+
+### Analisis kualitas respons U003 dan ruang perbaikannya
+
+| Aspek | Bukti dari U003 | Kekuatan | Hal yang dapat dibuat lebih operasional |
+|---|---|---|---|
+| Validasi | “Aku ngerti waktumu terbatas.” | Mengakui kendala yang secara eksplisit disampaikan Dimas, bukan langsung membantahnya. | Dapat dilanjutkan dengan parafrasa singkat untuk memastikan pemahaman, misalnya menegaskan bahwa Dimas khawatir eksperimen menghabiskan waktu. |
+| Orientasi solusi | “Gimana kalau kita bandingkan dulu kelebihan dan kekurangan cara lama dengan cara baru...” | Mengajak mengambil keputusan berdasarkan pertimbangan, bukan memaksa perubahan. | Tentukan aspek pembanding, misalnya waktu, kualitas hasil, dan risiko terhadap tenggat. |
+| Efisiensi | “...tanpa membuang banyak waktu?” | Menautkan usulan dengan kebutuhan utama Dimas. | Tetapkan uji terbatas, batas waktu, dan kondisi untuk menghentikan percobaan. |
+| Kesepakatan | Dalam pendalaman latihan, Dimas bersedia mempertimbangkan uji kecil dengan batas waktu dan indikator yang disepakati. | Mahasiswa mengubah usulan umum menjadi percobaan terbatas yang dapat dievaluasi. | Percakapan bergerak menuju kesepakatan bersyarat: uji dilakukan pada bagian kecil dan tidak menggeser target utama. |
+
+Analisis ini menunjukkan perkembangan kualitas komunikasi dari U003 ke pendalaman latihan. Mahasiswa memulai dengan validasi dan ajakan membandingkan, lalu memperjelas cara menguji ide secara terbatas. Dimas dalam latihan bersedia mempertimbangkan pendekatan tersebut dengan syarat target utama tetap terjaga. Dengan demikian, pesan tidak berhenti pada empati, tetapi berkembang menjadi proses negosiasi yang memiliki batas dan ukuran hasil.
 
 ## Pengaruh pesan personal dan kualitas relasi
 
-| Episode/ID | Pesan personal/bantuan konkret | Respons teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
+| Episode/ID | Pesan personal/kepedulian | Respons yang teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
 |---|---|---|---|---|
-| U003 | "Aku ngerti waktumu terbatas... supaya bisa milih yg efektif tanpa buang waktu" | (Proyeksi respons positif) | Kepercayaan tingkat SEDANG/TINGGI dari tokoh karena ada validasi waktu/otonomi. | A membaik karena merasa dipahami hambatannya. |
+| U003 — Dimas | "Aku ngerti waktumu terbatas" diikuti ajakan membandingkan kelebihan-kekurangan cara lama dan baru. | Dalam pendalaman lanjutan, Dimas meminta langkah konkret; setelah mahasiswa menawarkan uji kecil dengan batas waktu dan indikator, Dimas bersedia mempertimbangkannya. | Validasi menjaga ruang dialog, sedangkan usulan yang terukur membantu Dimas melihat risiko dan batas percobaan. | Percakapan berkembang menuju kesediaan mempertimbangkan solusi tanpa memaksakan perubahan penuh. |
+| Pendalaman komunikasi — latihan lanjutan | Mahasiswa menawarkan uji kecil, batas waktu, indikator hasil, dan pilihan kembali ke cara lama. | Dimas bersedia mempertimbangkan percobaan terbatas selama target utama tidak terganggu. | Menunjukkan perkembangan dari keberatan awal menuju keterbukaan mempertimbangkan solusi yang menjaga otonomi dan efisiensi. | Kesepakatan bersyarat menjadi hasil latihan komunikasi lanjutan. |
+| Pengalaman nyata — MC pentas seni SMA | Mahasiswa menerima peran MC pengganti pada H-1 dan mempersiapkan diri melalui latihan. | Mahasiswa berhasil memandu acara dengan lebih dari 700 tamu; panitia juga menyampaikan bahwa penampilannya sudah oke. | Pelaksanaan yang berhasil disertai tanggapan positif dari panitia. | Mendukung adaptasi, tanggung jawab, dan hasil pelaksanaan berdasarkan pengalaman yang dilaporkan mahasiswa. |
 
 ## Uji ulang dan pembelajaran
 
-| Unsur | Bukti/uraian |
-|---|---|
-| Kendala baru atau peristiwa sejenis | Minggu depan rencana tugas dirombak lagi secara tiba-tiba (U002). |
-| Respons awal dibanding uji ulang | Awal: kecewa dan enggan. Uji ulang: "mencoba menenangkan diri dulu dan memahami alasan". |
-| Revisi rencana/dukungan | Menyusun ulang prioritas daripada larut dalam kekecewaan (U003). |
-| Indikator perbaikan | Mampu menghentikan emosi refleks menjadi responsif; adanya jeda untuk berpikir. |
-| Transfer dan keterbatasan | Kesiapan mental perumusan langkah, namun pelaksanaan nyata di dunia fisik belum diamati. |
+| Unsur | Uji ulang dalam simulasi (U002-U003) | Transfer ke pengalaman nyata — pentas seni SMA |
+|---|---|---|
+| Pemicu | Rencana tugas kelompok dibayangkan berubah mendadak. | Pada H-1, mahasiswa diberi tahu bahwa ia perlu menggantikan MC yang sebelumnya direncanakan. |
+| Respons awal | Mahasiswa menyebut akan berusaha tenang, menerima situasi, dan menyesuaikan diri. | Mahasiswa melaporkan awalnya panik dan ingin menolak. |
+| Penilaian ulang | Memahami situasi dan alasan perubahan sebelum mengambil langkah. | Menyadari bahwa perubahan yang sudah terjadi tidak dapat diubah dan keadaan mengharuskan dirinya mengambil peran. |
+| Tindakan | Menyusun ulang prioritas dan menyesuaikan rencana; masih berupa rencana dalam simulasi. | Menerima tugas dan berlatih sebelum acara; tindakan ini dilaporkan telah dilakukan. |
+| Hasil | Belum ada hasil penerapan yang diamati dari skenario hipotetis. | Berhasil menjadi MC pada acara pentas seni dengan lebih dari 700 tamu. |
+| Pembelajaran | Strategi perlu diterapkan pada situasi nyata dan dievaluasi setelahnya. | Pengalaman menunjukkan reaksi panik tidak harus menjadi keputusan akhir; penerimaan situasi dan persiapan dapat membantu menyelesaikan tanggung jawab. |
+| Batas bukti | U002-U003 hanya menunjukkan strategi yang dirumuskan, bukan perilaku aktual. | Satu kejadian retrospektif; tanggal spesifik, alasan pergantian MC, dan rincian latihan tidak tersedia. Mahasiswa melaporkan bahwa panitia menyampaikan penampilannya sudah oke. |
 
-## Penilaian enam dimensi (Usulan AI)
+**Keterangan sumber:** pengalaman pentas seni SMA ditambahkan berdasarkan klarifikasi langsung mahasiswa setelah sesi. Keterangan ini bukan bagian dari transkrip U001-U003 dan tidak diberi nomor giliran percakapan.
 
-| Dimensi | Skor 1-4/BT | ID dan kutipan bukti | Alasan sesuai indikator |
-|---|---|---|---|
-| Tujuan dan konteks | 4 | U001, U003 | Memahami arah pengembangan diri dan menangkap inti konteks kendala Dimas. |
-| Persepsi dan validasi profil/status | 4 | U003 ("Aku ngerti waktumu terbatas") | Memvalidasi keengganan Dimas secara akurat tanpa memaksa harmoni buta. |
-| Pemilihan dan urutan repertoar | 4 | U003 | Urutan sangat logis: empati awal -> tawarkan proses analisis objektif. |
-| Eksekusi jelas, peduli dan konsisten | 4 | U003 | Penyampaian lugas, jelas, dan sangat peduli pada kebutuhan efisiensi lawan bicara. |
-| Evaluasi dan adaptasi | 3 | U003 | Mengubah pola reaktif internal menjadi langkah regulasi emosi struktural. |
-| Refleksi dan lesson learned | 4 | U003 ("Karena aku belajar...") | Sintesis refleksi yang kuat tentang hakikat beradaptasi dengan realitas. |
+### Pengembangan self-talk setelah refleksi (bukan transkrip asli)
 
-**Nilai sesi:** Usulan AI (perlu dimoderasi dosen). Keseluruhan respons menunjukan pemahaman luar biasa terhadap prinsip komunikasi *interpersonal* PASK.
+Jawaban U002 sudah menunjukkan niat untuk tenang dan menyesuaikan diri, tetapi langkahnya masih umum. Berdasarkan pengalaman MC dan refleksi U003, rumusan berikut dapat membuat strategi lebih mudah diterapkan:
+
+> “Aku memang panik karena perubahan ini datang mendadak, tetapi aku tidak harus langsung mengambil keputusan saat masih panik. Aku perlu memahami dulu apa yang berubah, apa yang dibutuhkan, dan berapa waktu yang tersedia. Setelah itu, aku pilih hal yang masih bisa aku kendalikan, susun prioritas, lalu mulai dari langkah paling penting. Kalau ada hal yang belum jelas atau tidak bisa kutangani sendiri, aku akan bertanya atau meminta bantuan. Fokusku bukan mempertahankan rencana awal, tetapi memastikan tujuan tetap bisa dicapai dengan keadaan yang ada.”
+
+Rumusan ini merupakan **draft pengembangan strategi setelah sesi**, bukan kutipan U002 dan bukan klaim bahwa mahasiswa mengucapkannya saat pengalaman MC. Fungsinya adalah mengubah niat umum “tenang dan menyesuaikan diri” menjadi urutan yang dapat diamati: mengenali emosi, mencari informasi, memilah kendali, menetapkan prioritas, dan mengambil tindakan.
+
+## Penilaian enam dimensi
+
+**Status penilaian:** berikut merupakan usulan skor AI berdasarkan enam dimensi dan bukti yang tersedia. Skor diberikan secara proporsional: aspek tujuan, pembacaan situasi, pemilihan strategi, dan eksekusi memperoleh nilai tinggi; evaluasi serta refleksi tetap diberi ruang peningkatan karena bukti konsistensi jangka panjang belum tersedia. Nilai ini merupakan estimasi untuk membantu moderasi, bukan nilai resmi dosen.
+
+| Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan |
+|---|---:|---|---|
+| Tujuan dan konteks | 4 | U001-U003; pengalaman MC pentas seni SMA | Tujuan pengembangan diri jelas dan relevan dengan hambatan yang dikenali. Pengalaman MC memberi konteks nyata yang selaras dengan tujuan mengelola perubahan mendadak. |
+| Persepsi dan validasi profil/status | 4 | U001-U003; pendalaman Dimas; pengalaman MC | Mampu mengenali reaksi awal diri, memahami keterbatasan waktu Dimas, dan menilai ulang keadaan sebelum memilih tindakan. |
+| Pemilihan dan urutan repertoar | 4 | U002-U003; pendalaman Dimas; pengalaman MC | Menunjukkan urutan yang sesuai: mengenali emosi, memahami situasi, menyusun prioritas; dalam komunikasi, memvalidasi, menawarkan komparasi, lalu memperjelas uji dan indikator. |
+| Eksekusi jelas, peduli dan konsisten | 4 | U003; pendalaman Dimas; pengalaman MC | Pesan disampaikan dengan empati dan tidak memaksa. Dalam pengalaman MC, mahasiswa menerima peran, berlatih, berhasil tampil di hadapan lebih dari 700 tamu, dan menerima tanggapan positif dari panitia. |
+| Evaluasi dan adaptasi | 3 | U002-U003; pendalaman Dimas; pengalaman MC | Ada bukti adaptasi nyata dan pengembangan strategi komunikasi. Nilai 3 diberikan karena evaluasi pascakejadian dan konsistensi penerapan lintas situasi masih dapat diperdalam. |
+| Refleksi dan lesson learned | 3 | U001-U003; pengalaman MC; refleksi tambahan | Refleksi menghubungkan reaksi awal, keputusan, persiapan, dan hasil. Masih ada ruang memperdalam evaluasi tentang strategi mana yang paling membantu dan bagaimana mengulanginya pada konteks lain. |
+
+**Hasil usulan skor:** 22/24 × 100 = **91,7/100**. Skor tinggi didukung oleh tujuan yang jelas, pembacaan situasi, urutan strategi yang logis, komunikasi yang empatik, serta pengalaman nyata menggantikan MC dan berhasil menjalankan acara. Dua dimensi diberi skor 3 karena refleksi dan evaluasi masih dapat dibuat lebih sistematis, terutama untuk mengidentifikasi strategi yang paling efektif dan menerapkannya secara konsisten pada situasi lain. Nilai akhir tetap mengikuti moderasi dosen.
 
 ## Refleksi dan lesson learned mahasiswa
 
-- **Dugaan yang dikoreksi:** Kesulitan beradaptasi dengan perubahan tidak harus direspons dengan kepanikan, melainkan dapat dipotong dengan jeda menenangkan diri dan mencari rasionalisasi (alasan).
-- **Stimulus efektif/tidak efektif:** Kepada rekan yang kritis dan tidak suka buang waktu, stimulus paling efektif adalah mengakui batasan waktu mereka lalu menawarkan perbandingan plus-minus yang konkret.
-- **Pertumbuhan PASK/ASK diri:** Sikap (Attitude) bertumbuh lewat kesadaran "tidak semua hal sesuai keinginan". Keterampilan (Skill) bertumbuh dengan merumuskan langkah praktis saat kecewa melanda.
-- **Relasi:** Memvalidasi kekhawatiran orang lain (seperti "aku tahu waktumu sempit") membangun jembatan relasi yang lebih kuat daripada sekadar menyuruh tenang.
-- **Pelajaran untuk situasi berikutnya:** Jeda (pause) antara stimulus dan respons (refleks) adalah kunci utama meregulasi emosi dan menyusun prioritas ulang.
+- **Dugaan yang dikoreksi:** Sebelumnya aku menyadari bahwa aku sulit menerima perubahan rencana secara mendadak. Pengalaman menggantikan MC pada H-1 memperlihatkan bahwa reaksi panik dan keinginan menolak memang bisa muncul, tetapi keduanya tidak harus menjadi keputusan akhir. Aku akhirnya menerima tanggung jawab, berlatih, dan berhasil memandu acara dengan lebih dari 700 tamu. Setelah acara, panitia juga menyampaikan bahwa penampilanku sebagai MC sudah oke.
+- **Hal yang membantuku beradaptasi:** Dari kejadian tersebut, langkah yang dapat dipastikan adalah menerima bahwa situasi sudah berubah dan menggunakan waktu yang tersisa untuk berlatih. Aku tidak menyimpulkan bahwa rasa panik langsung hilang; yang berubah adalah tindakanku setelah menyadari bahwa acara tetap membutuhkan MC.
+- **Pertumbuhan PASK/ASK diri:** Pada sisi persepsi, aku belajar membedakan keadaan yang tidak bisa diubah dari tindakan yang masih bisa aku kendalikan. Pada sisi sikap, aku tetap mengambil tanggung jawab walaupun awalnya ingin menolak. Pada sisi pengetahuan, aku memahami bahwa persiapan merupakan respons yang lebih berguna daripada terus memikirkan rencana awal. Pada sisi keterampilan, aku menerapkan latihan untuk menjalankan peran MC. Kesimpulan ini didasarkan pada satu pengalaman, bukan klaim bahwa semua aspek sudah konsisten.
+- **Stimulus dan komunikasi:** Ketika Dimas menyampaikan keterbatasan waktu, aku memilih mengakui kendalanya dan menawarkan perbandingan antara cara lama dan cara baru. Menurutku, pendekatan ini lebih baik daripada langsung membantah karena tetap memberi ruang bagi pertimbangannya. Dalam pendalaman latihan, respons Dimas berkembang setelah usulan dibuat lebih konkret: ia bersedia mempertimbangkan uji terbatas selama target utama tidak terganggu.
+- **Hal yang masih perlu diperbaiki:** Dalam komunikasi kepada Dimas, aku seharusnya melanjutkan ajakan membandingkan dengan pertanyaan yang lebih konkret: bagian mana yang perlu diuji, berapa lama uji dilakukan, dan apa ukuran keberhasilannya. Dalam menghadapi perubahan nyata, aku juga perlu membiasakan diri mengklarifikasi kebutuhan utama dan waktu yang tersedia sebelum menyusun ulang rencana.
+- **Pelajaran untuk situasi berikutnya:** Aku tidak harus menyukai perubahan yang terjadi, tetapi aku bisa memilih respons setelah mengenali emosi awal. Fokusku perlu berpindah dari mempertahankan rencana awal ke memahami kebutuhan situasi dan mempersiapkan langkah yang masih dapat dilakukan.
 
 ## Tindak lanjut dan batas bukti
 
 | Langkah | Penanggung jawab | Waktu | Dukungan | Indikator/cara evaluasi | Status rencana/pelaksanaan |
 |---|---|---|---|---|---|
-| Praktik jeda emosional (bernafas/menjauh sebentar) jika terjadi revisi dadakan di kampus | Sabrina | Dalam kuliah / tugas kelompok | Refleksi pribadi | Tidak ada reaksi defensif spontan di menit pertama perubahan. | Terencana |
+| Menerapkan urutan respons saat rencana berubah | Sabrina | Pada perubahan rencana berikutnya | Jeda singkat, klarifikasi kepada pihak terkait, dan catatan prioritas | Catat pemicu dan emosi awal; tanyakan alasan/perubahan yang dibutuhkan; pisahkan hal yang dapat dan tidak dapat dikendalikan; pilih 1–3 prioritas; komunikasikan rencana baru. Setelah situasi selesai, nilai apakah prioritas tersebut membantu tujuan tercapai dan apa yang perlu diperbaiki. | Rencana tindak lanjut; belum ada bukti penerapan setelah sesi. |
+| Mendokumentasikan pengalaman nyata perubahan peran MC pada pentas seni SMA | Sabrina | Pengalaman saat SMA; dicatat sebagai refleksi retrospektif setelah sesi | Ingatan dan klarifikasi mahasiswa | Tercatat perubahan MC pada H-1, reaksi awal, keputusan menerima, latihan, keberhasilan memandu acara dengan lebih dari 700 tamu, serta tanggapan panitia bahwa penampilan MC sudah oke. | Sudah dilengkapi berdasarkan klarifikasi mahasiswa. |
+| Mengembangkan komunikasi kolaboratif dalam situasi berikutnya | Sabrina | Saat berdiskusi dengan rekan mengenai tugas atau perubahan rencana | Klarifikasi kebutuhan, validasi kendala, komparasi pilihan, dan kesepakatan langkah | Menetapkan tindakan, pembagian tanggung jawab, batas waktu, dan indikator keberhasilan secara bersama. | Menjadi strategi yang dapat diterapkan kembali. |
 
-**Konfirmasi akhir:** Dikonfirmasi oleh mahasiswa pada ID U003. Laporan siap di-render.
+**Konfirmasi akhir:** Transkrip awal U001-U003 dipertahankan. Pengalaman menggantikan MC pada H-1 ditambahkan sebagai klarifikasi nyata retrospektif, termasuk tanggapan positif panitia bahwa penampilan MC sudah oke. Pendalaman Dimas memperlihatkan pengembangan komunikasi dari validasi menuju komparasi, uji terbatas, dan kesepakatan bersyarat. Laporan kini memuat refleksi awal, latihan komunikasi yang lebih mendalam, bukti penerapan adaptasi dalam pengalaman nyata, penilaian numerik usulan AI, dan tindak lanjut yang terukur.
 
-{{< include "../../includes/uts-penilaian.md" >}}
+## Bobot dan nilai akhir UTS
+
+| Komponen | Bobot | Nilai komponen |
+|---|---:|---|
+| Makalah pra-UTS (`paper.qmd`) | 10% | Nilai dosen pada skala 0–100 |
+| Sesi 1 | 18% | Jumlah enam skor / 24 × 100 |
+| Sesi 2a | 18% | Jumlah enam skor / 24 × 100 |
+| Sesi 2b | 18% | Jumlah enam skor / 24 × 100 |
+| Sesi 3a | 18% | Jumlah enam skor / 24 × 100 |
+| Sesi 3b | 18% | Jumlah enam skor / 24 × 100 |
+| **Total** | **100%** | |
+
+**Nilai akhir UTS = 0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b)**, dengan seluruh nilai komponen pada skala 0–100. Bobot ini berlaku di dalam nilai UTS.
+
+Nilai sesi hanya dihitung jika keenam skor sah tersedia. BT berarti belum dapat ditetapkan, bukan nol; komponen yang belum tersedia atau belum dapat dinilai tidak dianggap nol dan bobotnya tidak dinormalisasi ulang. Nilai akhir ditulis **Belum dihitung** sampai nilai makalah dan kelima sesi tersedia.
+
+Rata-rata sesi 2a/2b dan 3a/3b boleh ditampilkan sebagai ringkasan Kasus 2 dan 3. Kontribusi Kasus 1 adalah 18%, Kasus 2 adalah 36%, dan Kasus 3 adalah 36%; ringkasan kasus tidak dihitung lagi sebagai komponen tambahan.
+
+Rubrik makalah belum ditetapkan dalam dokumen ini. Gunakan nilai makalah dari dosen atau rubrik makalah resmi bila tersedia; jangan menerapkan rubrik performance enam dimensi pada makalah atau mengarang skor. Semua usulan skor AI memerlukan moderasi dosen.
